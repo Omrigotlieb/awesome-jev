@@ -21838,10 +21838,7 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-09-24"
   },
@@ -24196,7 +24193,7 @@
    "discovered": "2026-09-25"
   },
   {
-   "name": "RSI-Jev",
+   "name": "RSI-Jev (Shanghua-Gao)",
    "url": "https://github.com/Shanghua-Gao/RSI-Jev",
    "desc": "Typed-decision models (noul / choice / score) trained by a self-improving loop of AI agents \u2014 checkpoints, the code that produced them, and every version that failed *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -41052,7 +41049,8 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "noul"
+    "noul",
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-10-07"
@@ -53787,10 +53785,7 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-16"
   },
@@ -66580,7 +66575,11 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-10-25"
   },
@@ -68688,8 +68687,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-26"
@@ -71080,6 +71079,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
+    "choice",
     "score"
    ],
    "extra_links": [],
@@ -72199,9 +72199,10 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "strong",
    "primitives": [
     "choice",
+    "noul",
     "score"
    ],
    "extra_links": [],
@@ -77753,9 +77754,13 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-11-02"
   },
@@ -84681,7 +84686,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "none",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-06"
@@ -97444,7 +97449,7 @@
    "discovered": "2026-11-15"
   },
   {
-   "name": "open-system-one",
+   "name": "open-system-one (zhlei07)",
    "url": "https://github.com/zhlei07/open-system-one",
    "desc": "An independent, reproducible benchmark of TypeSafe's Jev against open, CPU-only alternatives \u2014 10,000 decisions, all raw results published *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -98909,7 +98914,7 @@
    "discovered": "2026-11-17"
   },
   {
-   "name": "jev-system-one-survey",
+   "name": "jev-system-one-survey (ZZKeepCurious)",
    "url": "https://github.com/ZZKeepCurious/jev-system-one-survey",
    "desc": "System One \u51b3\u7b56\u6a21\u578b\uff08Jev\uff09\u6280\u672f\u8c03\u7814\uff1a\u5f62\u6001\u3001\u673a\u5236\u3001\u5b9e\u73b0\u8c31\u7cfb\u4e0e\u9009\u578b \u00b7 Technical survey of System One / typed-decision models: mechanism, implementation landscape, evaluation and selection (14 chapters + appendices, ~270k chars) *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -99898,9 +99903,11 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
    "extra_links": [],
    "discovered": "2026-11-18"
   },
@@ -100539,7 +100546,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "mentions",
    "primitives": [
     "noul",
     "score"
@@ -105915,8 +105922,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
+   "link_status": "ok",
+   "evidence": "mentions",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-23"
@@ -108446,7 +108453,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "mentions",
    "primitives": [
     "choice"
    ],
@@ -111592,7 +111599,8 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice"
+    "choice",
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-11-28"
@@ -111970,11 +111978,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-29"
   },
@@ -114003,8 +114009,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-01"
@@ -115395,7 +115401,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "none",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-02"
@@ -115530,8 +115536,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
+   "link_status": "ok",
+   "evidence": "strong",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-02"
@@ -115731,10 +115737,719 @@
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-02"
+  },
+  {
+   "name": "OpenStreetDrive",
+   "url": "https://github.com/BrendanH18/OpenStreetDrive",
+   "desc": "An open-source 3D driving simulator and benchmark built on OpenStreetMap. Compare rules, decision models, LLMs, and custom agents across twelve neighbourhoods in eleven Canadian cities, or drive the routes yourself *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "BrendanH18/OpenStreetDrive",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "jev-bigquery-cloudrun",
+   "url": "https://github.com/jeffonelson/jev-bigquery-cloudrun",
+   "desc": "Classify support tickets in BigQuery with Jev and Cloud Run *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jeffonelson/jev-bigquery-cloudrun",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "jev-revenue-forecaset",
+   "url": "https://github.com/Orcaset/jev-revenue-forecaset",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Orcaset/jev-revenue-forecaset",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "jev_calorie_checker",
+   "url": "https://github.com/ParsaBordbar/jev_calorie_checker",
+   "desc": "A simple Collery checker with similarity measure using the system one model Jev, this repo is an example usecase of a system one model *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ParsaBordbar/jev_calorie_checker",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "jev-system-one-survey (ZKeepCurious)",
+   "url": "https://github.com/ZKeepCurious/jev-system-one-survey",
+   "desc": "A technical breakdown and selection guide for System One decision models: whether Jev is a new model class or a decision readout layer, where calibration fails, and when it is worth deploying *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ZKeepCurious/jev-system-one-survey",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "BGZFLOW",
+   "url": "https://github.com/socialiserapp-design/BGZFLOW",
+   "desc": "10x Principal Engineer & full-company AI OS: mechanical Read-Before-Edit hooks, 15 specialist agents (Eng, Legal, Marketing, Security, ML, Finance), Jev 1.14 routing, Causal Safety & runnable CoT-Proxy/Sleep-Time LoRA trainer *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "socialiserapp-design/BGZFLOW",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "whatnot-giveaway-jev",
+   "url": "https://github.com/DevvGwardo/whatnot-giveaway-jev",
+   "desc": "Automated Whatnot giveaway monitor powered by TypeSafe AI Jev (Noul + Box) and ADB *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "DevvGwardo/whatnot-giveaway-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "JASCO",
+   "url": "https://github.com/Liuyiquan461/JASCO",
+   "desc": "Jev Cascade wtih error control *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Liuyiquan461/JASCO",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "nextwork-build-a-jev-gated-inbox-autopilot",
+   "url": "https://github.com/SFitz911/nextwork-build-a-jev-gated-inbox-autopilot",
+   "desc": "NextWork learning project (documented, not built yet): Build a Jev-Gated Inbox Autopilot. Needs an n8n account wired to Google OAuth; a Jev account; a Telegram bot; a Google Workspace account (Gmail, Calendar, Docs, Sheets) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "SFitz911/nextwork-build-a-jev-gated-inbox-autopilot",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "nextwork-build-a-jev-model-router-for-claude-code",
+   "url": "https://github.com/SFitz911/nextwork-build-a-jev-model-router-for-claude-code",
+   "desc": "NextWork learning project (documented, not built yet): Build a Jev Model Router for Claude Code. Needs Claude Code, which needs a signed-in Anthropic (Claude) account; a Jev account and API key *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "SFitz911/nextwork-build-a-jev-model-router-for-claude-code",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "nextwork-route-ai-requests-with-litellm",
+   "url": "https://github.com/SFitz911/nextwork-route-ai-requests-with-litellm",
+   "desc": "NextWork learning project (documented): Deploy a LiteLLM gateway that routes Gemini requests with Jev on Google Cloud. | Learning > AI Solutions Engineering *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "SFitz911/nextwork-route-ai-requests-with-litellm",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "hyde-align",
+   "url": "https://github.com/Shadibuchanan/hyde-align",
+   "desc": "A constraint-aware RAG pipeline using Jev to check HyDE query alignment and select compatible evidence *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Shadibuchanan/hyde-align",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "jev-mcp",
+   "url": "https://github.com/StoneHub/jev-mcp",
+   "desc": "Hardened Ruby stdio MCP server wrapping TypeSafe Jev (System One) for calibrated fact-checking, fixed-rubric worth_building gates, and disk-backed minimalist code review *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "StoneHub/jev-mcp",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "RSI-JEV (Wings-Of-Disaster)",
+   "url": "https://github.com/Wings-Of-Disaster/RSI-JEV",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Wings-Of-Disaster/RSI-JEV",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "docpilot",
+   "url": "https://github.com/adarshshukla4312/docpilot",
+   "desc": "Production Agentic RAG over SEC 10-K filings: hybrid BM25 + FAISS + RRF + Cross-Encoder reranking, TypeSafe Jev routing, LangGraph Corrective-RAG, AST calculator, FastAPI SSE, and React 19 UI *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "adarshshukla4312/docpilot",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "clef-airy",
+   "url": "https://github.com/ajdunn2/clef-airy",
+   "desc": "Mac/Win Electron app for testing Jev, System One, and similar decision APIs inc. local models like Clef with Ollama. Build requests using forms or JSON and explore structured responses. Made with NativePHP *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ajdunn2/clef-airy",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "what-would-jev-wear",
+   "url": "https://github.com/arjunatharvagupta-sys/what-would-jev-wear",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "arjunatharvagupta-sys/what-would-jev-wear",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "ark-plugins",
+   "url": "https://github.com/ark-cloud-repo/ark-plugins",
+   "desc": "Official Ark Cloud OS plugins: External DNS/DHCP, Kata Serverless FaaS, and Jev MCP Ghost Blueprint compiler *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ark-cloud-repo/ark-plugins",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "jevTest",
+   "url": "https://github.com/ayakase/jevTest",
+   "desc": "TypeSafe AI Jev (System One) JS demo with OpenRouter Decisions API, use cases, benchmarks, and complex reasoning tests *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ayakase/jevTest",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "open-systemone (collinrijock)",
+   "url": "https://github.com/collinrijock/open-systemone",
+   "desc": "Open-source multimodal System One decision model (Qwen3.5 + single-pass bilinear PointerHead + drop-in /v1/systemone server) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "collinrijock/open-systemone",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "Project-FlyGate",
+   "url": "https://github.com/dr-jun/Project-FlyGate",
+   "desc": "Connectome-routed pharmacovigilance agent: Jev System-1 reflexes, NVIDIA Nemotron System-2, MaleCNS fly brain routing, FAERS warehouse *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "dr-jun/Project-FlyGate",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "RSS-DecisionRanking4Science",
+   "url": "https://github.com/dylanfesta/RSS-DecisionRanking4Science",
+   "desc": "[Alpha / Untested] Multi-platform Tauri v2 scientific journal RSS reader and relevance ranker powered by OpenRouter TypeSafe Jev & 29+ AI providers *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "dylanfesta/RSS-DecisionRanking4Science",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "model-evals",
+   "url": "https://github.com/grassclaw/model-evals",
+   "desc": "Zero-dependency four-axis empirical evaluation harness for System 1 models, LLMs, and deterministic baselines (accuracy, repeatability, cost/latency, calibration) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "grassclaw/model-evals",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "ddx",
+   "url": "https://github.com/hemanth/ddx",
+   "desc": "DDx \u2014 Differential: Science-Baked Clinical Differential Diagnosis & Bedside Triage Studio (QMR-DT + Phrank IC + TypeSafe System One + OpenJev Qwen3.5-4B) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "hemanth/ddx",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "jev-triagem-chamados.",
+   "url": "https://github.com/herickhoelscher/jev-triagem-chamados.",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "herickhoelscher/jev-triagem-chamados.",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "pi-herdr-jev",
+   "url": "https://github.com/itc-steve/pi-herdr-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "itc-steve/pi-herdr-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "jev-2048-arcade",
+   "url": "https://github.com/jevplay-games/jev-2048-arcade",
+   "desc": "2048 duel between a human and Jev on separate boards, with a TypeSafe adapter, Discord identity and analytics *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jevplay-games/jev-2048-arcade",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "jev-dots-and-boxes",
+   "url": "https://github.com/jevplay-games/jev-dots-and-boxes",
+   "desc": "Dots and Boxes against a server-side Jev opponent, with deterministic replays and exportable analytics *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jevplay-games/jev-dots-and-boxes",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "jev-factorio-mission-control",
+   "url": "https://github.com/jevplay-games/jev-factorio-mission-control",
+   "desc": "Snapshot of the OBS overlay for the Jev Factorio stream as deployed, traced to its upstream source commit *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jevplay-games/jev-factorio-mission-control",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "jev-minesweeper",
+   "url": "https://github.com/jevplay-games/jev-minesweeper",
+   "desc": "Two-board Minesweeper race against Jev with deterministic replays, verified leaderboards and replay analytics *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jevplay-games/jev-minesweeper",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "jev-tic-tac-toe",
+   "url": "https://github.com/jevplay-games/jev-tic-tac-toe",
+   "desc": "Tic-tac-toe against Jev with an authoritative backend, verified leaderboards and exhaustive rules-space analytics *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jevplay-games/jev-tic-tac-toe",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "apwinusb",
+   "url": "https://github.com/jkoebel/apwinusb",
+   "desc": "A compatibility shim to connect an Audio Precision System One to ApWin 2.24 via the AP USB-APIB Adapter *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jkoebel/apwinusb",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "Databricks-Jev-Showcase",
+   "url": "https://github.com/joshua-schuessler/Databricks-Jev-Showcase",
+   "desc": "This project shows me utilizing Databricks with Jev to categorize incident tickets *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "joshua-schuessler/Databricks-Jev-Showcase",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "jev-stac-explorer",
+   "url": "https://github.com/jz0204/jev-stac-explorer",
+   "desc": "Search public STAC catalogs in plain language and preview satellite imagery on the map *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jz0204/jev-stac-explorer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "SemanticDialer",
+   "url": "https://github.com/monstercameron/SemanticDialer",
+   "desc": "100% offline-only Android smart dialer with on-device Parakeet STT, Jev-Style-2B triage, Gemma 4 E2B summaries, live call screening, and Android 16 AppFunctions *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "monstercameron/SemanticDialer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "dsh-plugin-jev-mcp",
+   "url": "https://github.com/olegedly/dsh-plugin-jev-mcp",
+   "desc": "Jev decision models (TypeSafe System One) as always-available MCP tools for DeepSeek Harness, over an OpenCode Go subscription *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "olegedly/dsh-plugin-jev-mcp",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "goodhunch",
+   "url": "https://github.com/onlydole/goodhunch",
+   "desc": "Deterministic proof first, a calibrated good hunch second. Open source maintainer tools built on TypeSafe AI's Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "onlydole/goodhunch",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "claude-tools",
+   "url": "https://github.com/ooo07q/claude-tools",
+   "desc": "Jev-powered Claude Code plugins (model-auto-switch, jev-tools-filter) and an LLM Wiki template for Obsidian *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ooo07q/claude-tools",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "author-tools",
+   "url": "https://github.com/pawel-debik/author-tools",
+   "desc": "Sublime text plugin that uses Jev AI via OpenRouter to show the KAV cycle, telescoping, mood, show/tell balance, and tension in the status bar, and more *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "pawel-debik/author-tools",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
+  },
+  {
+   "name": "JEV-WAM",
+   "url": "https://github.com/primorLee/JEV-WAM",
+   "desc": "JEV-WAM: In-Context Learning from Human Ego Demonstrations *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "primorLee/JEV-WAM",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-03"
   }
  ],
  "meta": {
-  "audited": "2026-12-02",
+  "audited": "2026-12-03",
   "source_lists": 9,
   "source_list_urls": [
    "[yibie/awesome-jev](https://github.com/yibie/awesome-jev)",
@@ -115749,6 +116464,6 @@
    "[madewithjev.com](https://madewithjev.com) (community directory, cross-referenced)"
   ],
   "method": "Entries merged from the source lists above, deduplicated by normalised URL. Every GitHub repository README fetched directly from raw.githubusercontent.com to check link liveness and Jev evidence. Screenshots captured live in a real browser.",
-  "last_discovery": "2026-12-02"
+  "last_discovery": "2026-12-03"
  }
 }
