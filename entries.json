@@ -72421,8 +72421,7 @@
    "evidence": "strong",
    "primitives": [
     "choice",
-    "noul",
-    "score"
+    "noul"
    ],
    "extra_links": [],
    "discovered": "2026-10-29"
@@ -117874,7 +117873,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "strong",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-05"
@@ -119530,10 +119529,280 @@
    ],
    "extra_links": [],
    "discovered": "2026-12-06"
+  },
+  {
+   "name": "browser-use-permission-layer",
+   "url": "https://github.com/49Agents/browser-use-permission-layer",
+   "desc": "Browser use permission layer for agents: your agent browses freely, but asks before it pays, sends, deletes or uploads *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "49Agents/browser-use-permission-layer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "interfaze-system-one-extraction-challenge",
+   "url": "https://github.com/curious1n/interfaze-system-one-extraction-challenge",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "curious1n/interfaze-system-one-extraction-challenge",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "studytracker",
+   "url": "https://github.com/Lazuli05/studytracker",
+   "desc": "Local Windows study tracker: screen + optional webcam, classified by Jev, with an honest focus dashboard *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Lazuli05/studytracker",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "token-radar-01",
+   "url": "https://github.com/ShepherdessAnne/token-radar-01",
+   "desc": "Pre-token protocol launch radar with Jev-calibrated novelty. Built by an AI agent for make.fun's \u201cBuild the best token launch radar\u201d bounty, $1,325 in USDC *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ShepherdessAnne/token-radar-01",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "koopman-jev",
+   "url": "https://github.com/WSongMath/koopman-jev",
+   "desc": "Reproducible Koopman EDMDc and Jev benchmark for uncertainty-aware action selection \u00b7 \u53ef\u590d\u73b0\u7684 Koopman + Jev \u7814\u7a76\u9879\u76ee *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "WSongMath/koopman-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "adnihilator",
+   "url": "https://github.com/alohatracker/adnihilator",
+   "desc": "Chrome extension that hides Facebook feed ads. Reads Facebook's own ad label; optional Jev and Claude classifiers with your own keys *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "alohatracker/adnihilator",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "questionator",
+   "url": "https://github.com/erseco/questionator",
+   "desc": "Feed it context. Break the quiz. A privacy-first, browser-only questionnaire assistant powered by JEV *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "erseco/questionator",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "living-hermes",
+   "url": "https://github.com/henocdejesusferreirafarias/living-hermes",
+   "desc": "Always-on proactivity and configurable autonomy plugin for Hermes Agent powered by compiled deterministic probes and Jev System One decision models *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "henocdejesusferreirafarias/living-hermes",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "active-memory",
+   "url": "https://github.com/kmad/active-memory",
+   "desc": "Live, goal-conditioned working-context shaper (TracePress + Shape + RLM SQLite/FTS5 + TypeSafe Jev) evaluated on Live DB/Log, Who&When, and Terminal-Bench 2.0 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "kmad/active-memory",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "modular-agent-jev",
+   "url": "https://github.com/modular-agent/modular-agent-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "modular-agent/modular-agent-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "ruby-jev-triz-innovation-cli",
+   "url": "https://github.com/nisakrkmz/ruby-jev-triz-innovation-cli",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "nisakrkmz/ruby-jev-triz-innovation-cli",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "jev-trade",
+   "url": "https://github.com/renewable33/jev-trade",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "renewable33/jev-trade",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "scalping-benchmark",
+   "url": "https://github.com/tideline-sh/scalping-benchmark",
+   "desc": "Sequential 1-minute capability & probability calibration benchmark for System One Decision Models *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "tideline-sh/scalping-benchmark",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "jev-skill-router",
+   "url": "https://github.com/ydmw74/jev-skill-router",
+   "desc": "TypeSafe cookbook skill suggestion (Jev) as a stdio MCP server for Hermes: one Choice call ranks the roster + gates, a second reranks the top-3; suggests at most one skill *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ydmw74/jev-skill-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-07"
+  },
+  {
+   "name": "privyscope-llm-local",
+   "url": "https://github.com/zafrem/privyscope-llm-local",
+   "desc": "Used Open-jev(used Local LLM) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "zafrem/privyscope-llm-local",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-07"
   }
  ],
  "meta": {
-  "audited": "2026-12-06",
+  "audited": "2026-12-07",
   "source_lists": 9,
   "source_list_urls": [
    "[yibie/awesome-jev](https://github.com/yibie/awesome-jev)",
@@ -119548,6 +119817,6 @@
    "[madewithjev.com](https://madewithjev.com) (community directory, cross-referenced)"
   ],
   "method": "Entries merged from the source lists above, deduplicated by normalised URL. Every GitHub repository README fetched directly from raw.githubusercontent.com to check link liveness and Jev evidence. Screenshots captured live in a real browser.",
-  "last_discovery": "2026-12-06"
+  "last_discovery": "2026-12-07"
  }
 }
