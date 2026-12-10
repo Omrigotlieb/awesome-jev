@@ -26382,7 +26382,7 @@
    "discovered": "2026-09-27"
   },
   {
-   "name": "tidy",
+   "name": "tidy (abhibansal60)",
    "url": "https://github.com/abhibansal60/tidy",
    "desc": "Clean up Gmail and YouTube with AI, safely: Jev judges each email or channel, plain code sets the limits, you approve. pipx install tidy-ai *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -32316,7 +32316,10 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "choice",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-10-01"
   },
@@ -36583,11 +36586,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-04"
   },
@@ -63334,12 +63335,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "boolean",
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-22"
   },
@@ -72114,12 +72112,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-29"
   },
@@ -76258,7 +76253,7 @@
    "discovered": "2026-11-01"
   },
   {
-   "name": "minecraft-jev-agent",
+   "name": "minecraft-jev-agent (souta-lab)",
    "url": "https://github.com/souta-lab/minecraft-jev-agent",
    "desc": "Embodied Minecraft Java agent: a Typed Decision Plane (Jev / Liquid d1) chooses among grounded transitions, leases and VERIFY, and Mineflayer is the motor layer. Bun-only *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -90837,13 +90832,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-11"
   },
@@ -94245,7 +94236,7 @@
    "discovered": "2026-11-13"
   },
   {
-   "name": "system-one-mcp",
+   "name": "system-one-mcp (ferrousaurus)",
    "url": "https://github.com/ferrousaurus/system-one-mcp",
    "desc": "An MCP server that allows Agents to interact with System One models such as Jev *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -96997,7 +96988,7 @@
    "discovered": "2026-11-15"
   },
   {
-   "name": "jev-browser",
+   "name": "jev-browser (anandrajaram21)",
    "url": "https://github.com/anandrajaram21/jev-browser",
    "desc": "Jev integrated with agent-browser *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -99173,7 +99164,7 @@
    "discovered": "2026-11-17"
   },
   {
-   "name": "jev-holdem",
+   "name": "jev-holdem (lawsirlawsir-png)",
    "url": "https://github.com/lawsirlawsir-png/jev-holdem",
    "desc": "Heads-up no-limit Texas hold'em against TypeSafe Jev. The local engine deals and settles; Jev answers typed questions, and code composes the bet *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -115430,9 +115421,7 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [
-    "choice"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-02"
   },
@@ -117194,7 +117183,7 @@
    "link_status": "ok",
    "evidence": "none",
    "primitives": [
-    "score"
+    "choice"
    ],
    "extra_links": [],
    "discovered": "2026-12-04"
@@ -122487,8 +122476,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
+   "link_status": "ok",
+   "evidence": "none",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-10"
@@ -122560,7 +122549,10 @@
    ],
    "link_status": "ok",
    "evidence": "mentions",
-   "primitives": [],
+   "primitives": [
+    "noul",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-10"
   },
@@ -122579,6 +122571,700 @@
    "primitives": [
     "choice"
    ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "jev-browser (polku-learning)",
+   "url": "https://github.com/polku-learning/jev-browser",
+   "desc": "One grounded Jev/Playwright core: typed SDK, persistent CLI, and MCP server with native browser operations and deterministic assertions *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "polku-learning/jev-browser",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "Jev-Agent-auto-Orchestration",
+   "url": "https://github.com/ysu7120-lab/Jev-Agent-auto-Orchestration",
+   "desc": "JAO - Jev Agent Auto-Orchestration: Korean-first intent routing standard and Claude Code plugin that decides where each request runs, on which model tier and at what effort *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ysu7120-lab/Jev-Agent-auto-Orchestration",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "Jev-Heartstone",
+   "url": "https://github.com/Gwen-Rick/Jev-Heartstone",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Gwen-Rick/Jev-Heartstone",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "gepa-capability",
+   "url": "https://github.com/PAAG-Ebicys/gepa-capability",
+   "desc": "Capacidad GEPA instalable: motor, CLI, servidor MCP y skills para optimizar skills y pol\u00edticas JEV desde un agente *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "PAAG-Ebicys/gepa-capability",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "jev-adaptive-rag",
+   "url": "https://github.com/ichichikin/jev-adaptive-rag",
+   "desc": "Can a decision model tune RAG retrieval per question? Jev (zero-shot) and Kev + LoRA pick BM25/vector, recency, doc type and HyDE, compared with a plain regression. Demo + full experiment *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ichichikin/jev-adaptive-rag",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "decision-model-code-audit",
+   "url": "https://github.com/Alexander390370/decision-model-code-audit",
+   "desc": "\u51b3\u7b56\u6a21\u578b\u80fd\u4e0d\u80fd\u505a\u4ee3\u7801\u5ba1\u8ba1\uff1fLaya / Kev / Clef / Jev \u56db\u6a21\u578b\u6a2a\u5411\u5b9e\u6d4b\uff1aAUC 0.921 vs 0.547 vs 0.445 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Alexander390370/decision-model-code-audit",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "JEV-System-One-Model-in-Business-Intent-Classification",
+   "url": "https://github.com/Applied-AI-Research-Lab/JEV-System-One-Model-in-Business-Intent-Classification",
+   "desc": "JEV System One Model in Business Intent Classification: Benchmarking Zero-Shot Performance Against Large Language Models *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Applied-AI-Research-Lab/JEV-System-One-Model-in-Business-Intent-Classification",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "reboot-jev-app",
+   "url": "https://github.com/Builder-Akhil/reboot-jev-app",
+   "desc": "Customer support desk: form, ticket dashboard, and Supabase-backed tickets *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Builder-Akhil/reboot-jev-app",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "jev-model-watch",
+   "url": "https://github.com/DesignIntelStudio/jev-model-watch",
+   "desc": "Weekly public check of the pinned OpenRouter model listing. No secrets, no issues *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "DesignIntelStudio/jev-model-watch",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "EdgeBench-Core",
+   "url": "https://github.com/JxyCarles/EdgeBench-Core",
+   "desc": "C++20 \u4ece\u96f6\u624b\u5199\u7aef\u4fa7 Transformer \u63a8\u7406\u5f15\u64ce\u4e0e\u6027\u80fd\u5b9e\u9a8c\u5ba4\uff1aAVX2/FMA \u4e0e Q8/Q4 \u878d\u5408\u5185\u6838\u3001\u5757\u6c60\u5316 INT8 KV Cache\u3001FSM \u53d7\u9650\u89e3\u7801\u3001Jev \u8303\u5f0f System One \u51b3\u7b56\u5f15\u64ce\u4e0e WASM \u6d4f\u89c8\u5668\u5b9e\u8dd1 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "JxyCarles/EdgeBench-Core",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "deKide",
+   "url": "https://github.com/Kiriketsuki/deKide",
+   "desc": "deKide: extensible zero-dependency CLI and library for calibrated decision models (Gemini Decision 1, TypeSafe Jev, custom providers) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Kiriketsuki/deKide",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "Jev",
+   "url": "https://github.com/Pragati-1-7/Jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Pragati-1-7/Jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "Minecraft-jev-agent (RohanthRK)",
+   "url": "https://github.com/RohanthRK/Minecraft-jev-agent",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "RohanthRK/Minecraft-jev-agent",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "JEV-Decision-App",
+   "url": "https://github.com/Shubham-Bansod/JEV-Decision-App",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Shubham-Bansod/JEV-Decision-App",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "dsh-tool-systemone",
+   "url": "https://github.com/TwotwoPiggy/dsh-tool-systemone",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "TwotwoPiggy/dsh-tool-systemone",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "tidy (Utkarsh736)",
+   "url": "https://github.com/Utkarsh736/tidy",
+   "desc": "Safe, local-first CLI for cleaning messy directories \u2014 heuristic + Jev + LLM classification with dry-run, quarantine, and undo *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Utkarsh736/tidy",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "bb-plugin-arc",
+   "url": "https://github.com/VKirill/bb-plugin-arc",
+   "desc": "ARC (Auto-Reload & Compact): BB plugin for English thread summaries, Jev auto-compact, and AGENTS.md reload *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "VKirill/bb-plugin-arc",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "humanity-vs-jev",
+   "url": "https://github.com/akorda-software/humanity-vs-jev",
+   "desc": "Humanity vs Jev \u2014 duelo de patrones contra una IA que predice tu pr\u00f3xima jugada *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "akorda-software/humanity-vs-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "opencode-decision-model",
+   "url": "https://github.com/akrowbat/opencode-decision-model",
+   "desc": "An OpenCode plugin to autoapprove non-destructive commands using Jev-style decision models *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "akrowbat/opencode-decision-model",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "AACT_Graph",
+   "url": "https://github.com/angellicodigo/AACT_Graph",
+   "desc": "A Python pipeline that extracts clinical trials from AACT flat-file exports, resolves and scores their drug interventions against RxNorm and RxClass using the RxNav API and an offline Gemma 4 (\"Jev\") decision engine, and exports the resulting clinical trial knowledge graph to Parquet files *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "angellicodigo/AACT_Graph",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "playwright-decide",
+   "url": "https://github.com/blunderdome/playwright-decide",
+   "desc": "A toDecide() matcher for Playwright: natural-language assertions backed by decision APIs (TypeSafe Jev, OpenAI Decisions, or your own) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "blunderdome/playwright-decide",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "systemone-mcp (borealBytes)",
+   "url": "https://github.com/borealBytes/systemone-mcp",
+   "desc": "Typed decision models (choice/noul/score) with probabilities from your existing local inference server, over standard MCP + SKILL.md. Engines are configuration *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "borealBytes/systemone-mcp",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "jev-holdem (clumsy-goose)",
+   "url": "https://github.com/clumsy-goose/jev-holdem",
+   "desc": "Heads-up no-limit Texas hold'em against TypeSafe Jev. The local engine deals and settles; Jev answers typed questions, and code composes the bet *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "clumsy-goose/jev-holdem",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "jevotator",
+   "url": "https://github.com/colin-fraser/jevotator",
+   "desc": "Simple config-based framework for conditional text annotation batteries (Decisions API / Jev, Chat API, and custom backends) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "colin-fraser/jevotator",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "00.Jev_Router",
+   "url": "https://github.com/gary3207/00.Jev_Router",
+   "desc": "Hermes jev-router plugin: per-task model choice with TypeSafe Jev and user-chosen candidate models, bundled skill and reinstall guide *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gary3207/00.Jev_Router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "decision-model-leaderboard",
+   "url": "https://github.com/huytieu/decision-model-leaderboard",
+   "desc": "The decision-model list to give your coding agent: which model to call for each classify, route, gate, score or moderate job. Live benchmarks, 2,000+ projects, MCP server, Claude Code plugin *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "huytieu/decision-model-leaderboard",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "jev-latent-loop",
+   "url": "https://github.com/innova-1/jev-latent-loop",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "innova-1/jev-latent-loop",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "skill-funnel",
+   "url": "https://github.com/joslynSmall/skill-funnel",
+   "desc": "Three-tier lazy skill and deferred MCP router plugin for ZCode (L1 path/subdir, L2 triggers, L3 BM25 + TypeSafe Jev / local LLM) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "joslynSmall/skill-funnel",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "llm-crypto-trader",
+   "url": "https://github.com/kohari0125/llm-crypto-trader",
+   "desc": "PoC of LLM/Jev-like hybrid orchestration for crypto trading *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "kohari0125/llm-crypto-trader",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "final-review-bot",
+   "url": "https://github.com/mazzdevs/final-review-bot",
+   "desc": "Evidence-grounded PR explanations and task-based Jev reviews for Flux *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "mazzdevs/final-review-bot",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "sydney-atc-vanilla",
+   "url": "https://github.com/nerdsane/sydney-atc-vanilla",
+   "desc": "Sydney Air Traffic Control (Vanilla: Next.js + Neon Postgres + Vercel AI SDK ToolLoopAgent + Jev + Datadog DEN) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "nerdsane/sydney-atc-vanilla",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "frontdesk-ai-agent",
+   "url": "https://github.com/pingpongtable/frontdesk-ai-agent",
+   "desc": "Open-source AI front desk agent that answers from your knowledge base, books appointments and hands off to staff. Uses Jev for fast typed decisions (routing, safety, fact-checks), Pydantic AI with model fallback via OpenRouter, RAG on pgvector, 5 languages, admin inbox and usage tracking. FastAPI + React *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "pingpongtable/frontdesk-ai-agent",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "jevCabin",
+   "url": "https://github.com/ranpin/jevCabin",
+   "desc": "\u8f66\u8f7d\u5ea7\u8231\u4eba\u5458/\u8eab\u4efd/\u5ea7\u4f4d\u4fe1\u606f\u63d0\u53d6\u2014\u2014Jev \u7c7b\u578b\u5316\u51b3\u7b56\u6a21\u578b\uff08Laya \u540e\u7aef\uff09\u66ff\u4ee3\u5de8\u578b LLM prompt\uff0c\u96f6\u6837\u672c F1 0.916\u3001\u5355\u6761 44ms\u3001\u7eaf\u672c\u5730 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ranpin/jevCabin",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "jev-shit",
+   "url": "https://github.com/reesick/jev-shit",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "reesick/jev-shit",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "pe-activity-tagger",
+   "url": "https://github.com/rkirkendall/pe-activity-tagger",
+   "desc": "Tag private equity work activity to deals, portfolio companies, funds and firm ops: rules first, then a typed decision model (Jev) with probabilities *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "rkirkendall/pe-activity-tagger",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "duckdb-jev",
+   "url": "https://github.com/thunderduck-io/duckdb-jev",
+   "desc": "Private mirror of judoaseeta/duckdb-jev (MIT) - DuckDB community extension used by Thunderduck *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "thunderduck-io/duckdb-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "jev-ads-audit",
+   "url": "https://github.com/tjkimcloud/jev-ads-audit",
+   "desc": "Collects public ads from LinkedIn, Meta, Google and ChatGPT and has Jev grade every element. Work in progress *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "tjkimcloud/jev-ads-audit",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "jev-site-auditor",
+   "url": "https://github.com/tjkimcloud/jev-site-auditor",
+   "desc": "Score every page on your site against your own brand/AEO rules, combining free regex checks with Jev (TypeSafe AI) semantic judgment calls. Point it at your own site with your own brand rules and OpenRouter key *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "tjkimcloud/jev-site-auditor",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "pi-bash-stuck-guard",
+   "url": "https://github.com/tututuhehehe/pi-bash-stuck-guard",
+   "desc": "Pi extension that interrupts likely-stuck bash commands: after 90s without an explicit timeout, a classifier model (Jev) judges whether the command is hung and decides whether to kill it now, wait, or let it run *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "tututuhehehe/pi-bash-stuck-guard",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-10"
+  },
+  {
+   "name": "haru-jev",
+   "url": "https://github.com/udohchuks/haru-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "udohchuks/haru-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-10"
   }
