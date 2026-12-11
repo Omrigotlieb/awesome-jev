@@ -2297,7 +2297,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "choice"
+   ],
    "extra_links": []
   },
   {
@@ -8317,7 +8319,7 @@
    ]
   },
   {
-   "name": "jevex",
+   "name": "jevex (jvsteiner)",
    "url": "https://github.com/jvsteiner/jevex",
    "desc": "Minimal agent loop where Jev directs control flow and a LangChain chat model writes argument values and the final response",
    "category": "agent-decisions",
@@ -34353,7 +34355,8 @@
    "evidence": "mentions",
    "primitives": [
     "boolean",
-    "choice"
+    "choice",
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-10-02"
@@ -63846,7 +63849,7 @@
    "discovered": "2026-10-23"
   },
   {
-   "name": "agentBrowser",
+   "name": "agentBrowser (ahub-robotics)",
    "url": "https://github.com/ahub-robotics/agentBrowser",
    "desc": "Multi Agent Browser Jev + GPT Coordinator *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -99337,7 +99340,7 @@
    "discovered": "2026-11-17"
   },
   {
-   "name": "risk-gate",
+   "name": "risk-gate (tadeodonegana)",
    "url": "https://github.com/tadeodonegana/risk-gate",
    "desc": "Human approval for pull requests, scaled by risk. Path rules and the Jev decision model set the number of approvals *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -103666,8 +103669,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "none",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-21"
@@ -103906,7 +103909,7 @@
    "discovered": "2026-11-21"
   },
   {
-   "name": "sift",
+   "name": "sift (nihirdhamecha)",
    "url": "https://github.com/nihirdhamecha/sift",
    "desc": "Resume shortlisting on TypeSafe's Jev. Names hidden from the AI, kept in the recruiter's browser. Deploys to Vercel *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -116163,6 +116166,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
+    "boolean",
     "choice"
    ],
    "extra_links": [],
@@ -116953,9 +116957,7 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [
-    "score"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-03"
   },
@@ -120615,9 +120617,12 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [
+    "choice",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-08"
   },
@@ -122664,9 +122669,13 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-10"
   },
@@ -123090,7 +123099,11 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "boolean",
+    "choice",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-10"
   },
@@ -123422,13 +123435,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-11"
   },
@@ -123592,6 +123601,438 @@
    "link_status": "ok",
    "evidence": "mentions",
    "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "sift (AmadeusITGroup)",
+   "url": "https://github.com/AmadeusITGroup/sift",
+   "desc": "SIFT (Smart Intelligent Finding Triaging) is an innovative AI-powered tool to automatically analyze GitLeaks security findings using Large Language Models (LLM). This tool helps reduce false positives and provides intelligent analysis of potential secrets detected in your codebase *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "AmadeusITGroup/sift",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [
+    "boolean",
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "jev-code-reviewer",
+   "url": "https://github.com/TiagoSantos16/jev-code-reviewer",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "TiagoSantos16/jev-code-reviewer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "agent-browser (caglarkc)",
+   "url": "https://github.com/caglarkc/agent-browser",
+   "desc": "Agent browser research runtime: JEV typed decisions + Lightpanda DOM. Measured live benchmarks, independent verification, and reproducible experiments *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "caglarkc/agent-browser",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "jev-xiangqi-lab",
+   "url": "https://github.com/zty2004/jev-xiangqi-lab",
+   "desc": "Self-trained Jev-style Xiangqi decision model with legal-move probabilities search opening data and reproducible benchmarks *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "zty2004/jev-xiangqi-lab",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "decision1-router",
+   "url": "https://github.com/8prct/decision1-router",
+   "desc": "Route each Claude Code / Codex turn to the cheapest model and effort level that can do it, using Microsoft-Decision-1 or Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "8prct/decision1-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "risk-gate (Flwn-io)",
+   "url": "https://github.com/Flwn-io/risk-gate",
+   "desc": "A fail-closed gate for AI agent tool calls: allow, park for a human, or deny. Judges for Azure Microsoft-Decision-1.1 and TypeSafe Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Flwn-io/risk-gate",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "jev-sayfa-kurucu",
+   "url": "https://github.com/HakanKoco/jev-sayfa-kurucu",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "HakanKoco/jev-sayfa-kurucu",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "project_zomboid_jev",
+   "url": "https://github.com/JackChoiJournal/project_zomboid_jev",
+   "desc": "use typesafe ai Jev and Claude to play Project Zomboid *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "JackChoiJournal/project_zomboid_jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "system-one-rad-racer-driver",
+   "url": "https://github.com/biczomate/system-one-rad-racer-driver",
+   "desc": "Lets a System One model play Rad Racer (NES) in the FCEUX emulator *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "biczomate/system-one-rad-racer-driver",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "turnpilot",
+   "url": "https://github.com/chicogong/turnpilot",
+   "desc": "Provider-neutral voice turn-taking decisions and causal evaluation for real-time agents *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "chicogong/turnpilot",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "turing-agent-skill",
+   "url": "https://github.com/frederico-kluser/turing-agent-skill",
+   "desc": "Escrita human-like em portugu\u00eas brasileiro para agentes: gera, audita com 3 lentes read-only + linter determin\u00edstico e edita s\u00f3 o que precisa. Benchmark JEV: 61% -> 12,75% de texto percebido como IA em 10 cen\u00e1rios *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "frederico-kluser/turing-agent-skill",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "kopuk-not",
+   "url": "https://github.com/godakvolkan/kopuk-not",
+   "desc": "YZM379 Vaka #22: Cevrimdisi not uygulamasi cakisma simulatoru (Ruby 3.4 + TRIZ + Jev) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "godakvolkan/kopuk-not",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "jev-decision-model-poc",
+   "url": "https://github.com/iam-games/jev-decision-model-poc",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "iam-games/jev-decision-model-poc",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "jev-box-demo",
+   "url": "https://github.com/kjaymiller/jev-box-demo",
+   "desc": "Jev 1.14 Box visual localization demo on a Fly.io Sprite, via OpenRouter *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "kjaymiller/jev-box-demo",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "laotoule-rsi",
+   "url": "https://github.com/kkkkawayi/laotoule-rsi",
+   "desc": "\u8001\u5934\u4e50\uff1a\u8001\u4eba\u7b2c\u4e00\u4eba\u79f0\u5e72\u9884\u89c6\u9891\u4e0e Jev \u8bad\u7ec3\u6570\u636e\u5408\u6210\u6d41\u6c34\u7ebf\uff08RSI\uff1b\u542b MiniMax H3 vs Seedance \u5bf9\u6bd4\uff09 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "kkkkawayi/laotoule-rsi",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "Qwen-Jev",
+   "url": "https://github.com/majesus/Qwen-Jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "majesus/Qwen-Jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "polish-law-lean",
+   "url": "https://github.com/mateuszkardas/polish-law-lean",
+   "desc": "Agent pipeline (Savant, Snap, Jev, Qwen, Claude) that read all Polish statutes in force and found drafting defects; selected findings checked in Lean 4 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "mateuszkardas/polish-law-lean",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "jevex (mbilskilets)",
+   "url": "https://github.com/mbilskilets/jevex",
+   "desc": "A small Convex component that uses Jev to build a semantic index over your tables *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "mbilskilets/jevex",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "openjevstice",
+   "url": "https://github.com/moonbrv/openjevstice",
+   "desc": "JEV based decision checker *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "moonbrv/openjevstice",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "Grounded",
+   "url": "https://github.com/namanrana16/Grounded",
+   "desc": "Check AI support replies against a policy, with cited evidence, offline rules, optional Jev and a local review playground *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "namanrana16/Grounded",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "resolve",
+   "url": "https://github.com/rafaemush/resolve",
+   "desc": "Automated resolution infrastructure API for long-tail prediction markets (Cloudflare Workers + Supabase + TypeSafe Jev) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "rafaemush/resolve",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "jev-confidence-drives-abstention",
+   "url": "https://github.com/rdji20/jev-confidence-drives-abstention",
+   "desc": "Replication of Kumaran et al. (2026), Phases 1-2, on TypeSafe's Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "rdji20/jev-confidence-drives-abstention",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "jev-control-room",
+   "url": "https://github.com/thisisjorge/jev-control-room",
+   "desc": "Visual control room for typed AI evaluations, structured decision-making, and confidence-aware policy gating using Next.js 16, TypeScript, and Vercel AI SDK *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "thisisjorge/jev-control-room",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-11"
+  },
+  {
+   "name": "storytelling-with-jev",
+   "url": "https://github.com/yoonoolee/storytelling-with-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "yoonoolee/storytelling-with-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-11"
   }
