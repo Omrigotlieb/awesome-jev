@@ -3167,7 +3167,7 @@
    "extra_links": []
   },
   {
-   "name": "decider",
+   "name": "decider (Mapika)",
    "url": "https://github.com/Mapika/decider",
    "desc": "Open models: reproduces the System One shape with a Qwen3.5-2B fine-tune that emits typed decisions with calibrated probabilities in one pass",
    "category": "calibration-reproductions",
@@ -56307,7 +56307,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "score"
+    "choice"
    ],
    "extra_links": [],
    "discovered": "2026-10-18"
@@ -116769,9 +116769,12 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-03"
   },
@@ -123862,12 +123865,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-11"
   },
@@ -123939,7 +123939,10 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "choice",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-11"
   },
@@ -123956,8 +123959,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice",
-    "score"
+    "choice"
    ],
    "extra_links": [],
    "discovered": "2026-12-11"
@@ -124035,10 +124037,251 @@
    ],
    "extra_links": [],
    "discovered": "2026-12-11"
+  },
+  {
+   "name": "croma-jev",
+   "url": "https://github.com/croma-labs/croma-jev",
+   "desc": "Plantilla Croma + TypeSafe AI: decisiones sobre datos p\u00fablicos de Colombia con Jev, para el GovTech Hackathon 2026 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "croma-labs/croma-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "wardrobe-ai",
+   "url": "https://github.com/Allison0802/wardrobe-ai",
+   "desc": "Local-first AI-assisted wardrobe with Gemini metadata, JEV purchase evaluation, and outfit ranking *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Allison0802/wardrobe-ai",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "control-forge",
+   "url": "https://github.com/Mikky574/control-forge",
+   "desc": "ControlForge (\u63a7\u4ef6\u5de5\u574a) \u2014 Web CDP & Windows UIA dual-mode control collector, local JEV classifier, cross-tab/background automation & ZCode service delivery *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Mikky574/control-forge",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "diverge-jev-unofficial",
+   "url": "https://github.com/WiggidyW/diverge-jev-unofficial",
+   "desc": "An unofficial Diverge agent for Jev: structured decisions answered by TypeSafe's Jev, with your own API key *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "WiggidyW/diverge-jev-unofficial",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "JEV-MINI-LAB",
+   "url": "https://github.com/andervrz/JEV-MINI-LAB",
+   "desc": "test JEV System One *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "andervrz/JEV-MINI-LAB",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "Fork",
+   "url": "https://github.com/fabcode246/Fork",
+   "desc": "A decision maker that helps you to make decisions using Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "fabcode246/Fork",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "Jev-Router",
+   "url": "https://github.com/haebich/Jev-Router",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "haebich/Jev-Router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "email-phishing-detector",
+   "url": "https://github.com/iolabige/email-phishing-detector",
+   "desc": "Python phishing analysis for .eml files and a Mailpit inbox, with optional TypeSafe Jev review *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "iolabige/email-phishing-detector",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "trisketch",
+   "url": "https://github.com/nordicnode/trisketch",
+   "desc": "Fast local System-One decision engine: sub-millisecond calibrated decisions on modest CPU, optional Ettin-32M tier. Beats Jev/Laya specialist benchmarks at a fraction of the latency *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "nordicnode/trisketch",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "decider (sentien-io)",
+   "url": "https://github.com/sentien-io/decider",
+   "desc": "Check claims against evidence with Decider Small and Medium by Sentien\u2122. Single and batch inference, JSON output and local Jev-style scoring. Apache 2.0 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sentien-io/decider",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "watermelon",
+   "url": "https://github.com/shashwatc12/watermelon",
+   "desc": "Green on the outside, red on the inside. Jev checks whether a weekly program status update's claimed status matches the facts it describes *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "shashwatc12/watermelon",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "oss1",
+   "url": "https://github.com/skillrepos/oss1",
+   "desc": "Repository for Open Source System One Models Workshop *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "skillrepos/oss1",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "omni-docling-rag",
+   "url": "https://github.com/soul667/omni-docling-rag",
+   "desc": "0.7516 nDCG@5 on ViDoRe v2 Economics (4-lang): 3-Stage Visual Document RAG with WeMM-Omni-0.9B, On-Demand Granite-Docling V2, and Interleaved jev-1.14 (+9.37 pts over 9B SOTA at $0.001/query) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "soul667/omni-docling-rag",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "jev-voice-agent",
+   "url": "https://github.com/wekalop/jev-voice-agent",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "wekalop/jev-voice-agent",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
   }
  ],
  "meta": {
-  "audited": "2026-12-11",
+  "audited": "2026-12-12",
   "source_lists": 9,
   "source_list_urls": [
    "[yibie/awesome-jev](https://github.com/yibie/awesome-jev)",
@@ -124053,6 +124296,6 @@
    "[madewithjev.com](https://madewithjev.com) (community directory, cross-referenced)"
   ],
   "method": "Entries merged from the source lists above, deduplicated by normalised URL. Every GitHub repository README fetched directly from raw.githubusercontent.com to check link liveness and Jev evidence. Screenshots captured live in a real browser.",
-  "last_discovery": "2026-12-11"
+  "last_discovery": "2026-12-12"
  }
 }
