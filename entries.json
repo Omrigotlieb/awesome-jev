@@ -24794,9 +24794,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice",
-    "noul",
-    "score"
+    "choice"
    ],
    "extra_links": [],
    "discovered": "2026-09-26"
@@ -41910,7 +41908,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "choice"
+   ],
    "extra_links": [],
    "discovered": "2026-10-07"
   },
@@ -64791,9 +64791,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice",
-    "noul",
-    "score"
+    "choice"
    ],
    "extra_links": [],
    "discovered": "2026-10-24"
@@ -66768,6 +66766,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
+    "noul",
     "score"
    ],
    "extra_links": [],
@@ -73816,13 +73815,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-30"
   },
@@ -84637,7 +84632,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "strong",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-06"
@@ -86488,8 +86483,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-08"
@@ -91829,9 +91824,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice",
-    "noul",
-    "score"
+    "choice"
    ],
    "extra_links": [],
    "discovered": "2026-11-12"
@@ -99544,7 +99537,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "none",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-17"
@@ -109949,7 +109942,7 @@
    "discovered": "2026-11-27"
   },
   {
-   "name": "jev-playground",
+   "name": "jev-playground (cktang88)",
    "url": "https://github.com/cktang88/jev-playground",
    "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -112438,7 +112431,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "noul"
+   ],
    "extra_links": [],
    "discovered": "2026-11-29"
   },
@@ -117153,10 +117148,7 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-04"
   },
@@ -118169,6 +118161,7 @@
    "evidence": "strong",
    "primitives": [
     "choice",
+    "noul",
     "score"
    ],
    "extra_links": [],
@@ -122610,7 +122603,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "noul"
+   ],
    "extra_links": [],
    "discovered": "2026-12-10"
   },
@@ -123047,7 +123042,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "none",
+   "evidence": "mentions",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-10"
@@ -124276,6 +124271,518 @@
    "primitives": [
     "score"
    ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "dasheng",
+   "url": "https://github.com/wquguru/dasheng",
+   "desc": "\u5927\u58f0\u8bfb \u2014 R2T2 \u6d41\u5f0f ASR \u542c\uff0cJev \u9010\u8bcd\u5224\uff0c\u82f1\u6587\u6717\u8bfb\u8bc4\u5206 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "wquguru/dasheng",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "hipocampo",
+   "url": "https://github.com/carrasquelalex1/hipocampo",
+   "desc": "Sistema de Memoria Dual MCP con B\u00fasqueda H\u00edbrida (SSC/BIRE) \u2014 PostgreSQL + pgvector + pg_trgm + embeddings locales (Ollama) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "carrasquelalex1/hipocampo",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "home-assistant-typesafe",
+   "url": "https://github.com/allenporter/home-assistant-typesafe",
+   "desc": "Home Assistant conversation integration powered by the Jev / TypeSafe AI API for fast, structured intent routing and device control *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "allenporter/home-assistant-typesafe",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "Vi-Guard",
+   "url": "https://github.com/int-wc/Vi-Guard",
+   "desc": "Vi-Guard \u00b7 \u9762\u5411 AI \u5e94\u7528\u7684\u51fa\u7ad9\u6d41\u91cf\u5ba1\u8ba1\u62a4\u680f\u3002\u7ed3\u5408\u672c\u5730\u89c4\u5219\u548c Jev \u8bed\u4e49\u5224\u5b9a\uff0c\u62e6\u622a\u9ad8\u98ce\u9669\u5199\u5165\uff0c\u8bb0\u5f55\u51b3\u7b56\u5e76\u5b9e\u65f6\u5c55\u793a\u670d\u52a1\u72b6\u6001\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "int-wc/Vi-Guard",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "llm-fingerprint",
+   "url": "https://github.com/raj-aryan25/llm-fingerprint",
+   "desc": "Which LLM wrote this passage? Authorship attribution ensemble and a small System One two-step decision model *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "raj-aryan25/llm-fingerprint",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "jev-mcp",
+   "url": "https://github.com/tphakala/jev-mcp",
+   "desc": "MCP server exposing TypeSafe's Jev typed-decision model over the TypeSafe API or OpenRouter *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "tphakala/jev-mcp",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "typed-ai-decision-gateway",
+   "url": "https://github.com/Athilaf/typed-ai-decision-gateway",
+   "desc": "Typed decision gateway inspired by the Jev pattern: Choice/Score/Noul, the model judges, the code controls *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Athilaf/typed-ai-decision-gateway",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "agent-tree",
+   "url": "https://github.com/LameGz/agent-tree",
+   "desc": "\u540c\u4e00\u4e2a\u9879\u76ee\uff0c\u4e0d\u540c\u7684\u5f00\u53d1\u8005\u548c\u7f16\u7a0b\u667a\u80fd\u4f53\u3002Agent Tree \u5bf9\u6bd4\u72ec\u7acb\u5ba1\u8ba1\u62a5\u544a\uff0c\u81ea\u52a8\u53d1\u73b0\u8ba4\u77e5\u5206\u6b67\uff0c\u6807\u51fa\u5171\u8bc6\u548c\u7f3a\u5931\u7684\u4ee3\u7801\u8bc1\u636e\u3002\u7528 Git \u534f\u8c03\u5206\u5de5\u3001\u9a8c\u6536\u548c\u53d8\u66f4\u590d\u6838\uff0c\u6ca1\u88c5\u5de5\u5177\u7684\u961f\u53cb\u4e5f\u80fd\u53c2\u4e0e\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "LameGz/agent-tree",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "lodestar-vs-jev-benchmark",
+   "url": "https://github.com/Lodestar-Inference/lodestar-vs-jev-benchmark",
+   "desc": "Public reproduction scripts and recorded results for the Lodestar S1 vs TypeSafe AI Jev benchmark (lodestar.so/vs/jev) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Lodestar-Inference/lodestar-vs-jev-benchmark",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "koumen-consumer",
+   "url": "https://github.com/TiTiKeLi/koumen-consumer",
+   "desc": "\u62a0\u95e8\u6d88\u8d39\u8005 \u2014\u2014 \u7ed9\u7f16\u7801 Agent \u88c5\u4e00\u4e2a\u62a0\u95e8\u7684\u7ba1\u5bb6\uff1a\u4e09\u7aef\u5171\u7528 MCP + \u5b9a\u65f6\u4efb\u52a1/JEV \u76d1\u7ba1/\u5b9a\u91cf\u7279\u5316/\u4e0a\u4e0b\u6587\u53cd\u5411\u4f18\u5316 + \u53cc\u89d2\u8272\u8131\u654f\u6d41\u6c34\u7ebf *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "TiTiKeLi/koumen-consumer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "Parliament",
+   "url": "https://github.com/Vuiora/Parliament",
+   "desc": "Parliament\uff08\u8bae\u4f1a\uff09\u662f\u57fa\u4e8e OpenRouter \u7684\u672c\u5730\u591a\u6a21\u578b\u5de5\u4f5c\u53f0\uff0c\u652f\u6301 Jev \u51b3\u7b56\u3001\u63d0\u6848\u8fa9\u8bba\u3001\u52a0\u6743\u8868\u51b3\u3001\u5e76\u884c\u4ee3\u7801\u65b9\u6848\u3001\u9694\u79bb\u6d4b\u8bd5\u548c\u4eba\u5de5\u786e\u8ba4\u5199\u5165\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Vuiora/Parliament",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "Jev-toolkit-FactCheck",
+   "url": "https://github.com/Wrenik/Jev-toolkit-FactCheck",
+   "desc": "Fact checker with hover evidence: verbatim quotes located in the source, a judge rates support, static HTML report. Experimental *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Wrenik/Jev-toolkit-FactCheck",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "Jev-toolkit-Sources",
+   "url": "https://github.com/Wrenik/Jev-toolkit-Sources",
+   "desc": "Source restriction for LLM answers: an allowlist policy enforced before and after the model; every rejection names the rule. Experimental *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Wrenik/Jev-toolkit-Sources",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "ai-search-fanout-audit",
+   "url": "https://github.com/anaverse/ai-search-fanout-audit",
+   "desc": "FanOut: see which sub-questions AI search asks about your topic your site answers, half-answers or misses. Built on Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "anaverse/ai-search-fanout-audit",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "shopify-catalog-organizer",
+   "url": "https://github.com/anaverse/shopify-catalog-organizer",
+   "desc": "Breadcrumb: suggests the right category for every product with a probability you can check, and you approve each move. Built on Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "anaverse/shopify-catalog-organizer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "der-jev",
+   "url": "https://github.com/boredom1234/der-jev",
+   "desc": "Android app that scans text and answers multiple-choice questions with on-device OCR and Jev via OpenRouter *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "boredom1234/der-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "moongate",
+   "url": "https://github.com/brickfrog/moongate",
+   "desc": "moonbit CI gate with jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "brickfrog/moongate",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "gen-detect",
+   "url": "https://github.com/eforus-overseer/gen-detect",
+   "desc": "AI-generated image detection with decision models (Jev, Perplexity Decider, Cloudflare Clef) via OpenRouter's Decisions API: Rust detector + web UI, benchmarked on 7 datasets with P/R/F1 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "eforus-overseer/gen-detect",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "jev-chromium",
+   "url": "https://github.com/kolawong/jev-chromium",
+   "desc": "AI-native Electron browser that plans, browses, and verifies collection tasks against page evidence *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "kolawong/jev-chromium",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "jev-playground (menonakhilmenon)",
+   "url": "https://github.com/menonakhilmenon/jev-playground",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "menonakhilmenon/jev-playground",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "gillestugan-mot-jev",
+   "url": "https://github.com/mikamikaze/gillestugan-mot-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "mikamikaze/gillestugan-mot-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "felkonteringsdetektiven",
+   "url": "https://github.com/mynsta123/felkonteringsdetektiven",
+   "desc": "Gille xmas hack 2026. Demo hur anv\u00e4nda JEV baserat p\u00e5 \u00f6ppen data \u00f6ver leverant\u00f6rsfakturor fr\u00e5n S\u00f6dert\u00e4lje kommun *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "mynsta123/felkonteringsdetektiven",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "jev-village",
+   "url": "https://github.com/onlynextstep/jev-village",
+   "desc": "A Minecraft Java 1.21.1 village simulation on Fabric. Observe work, hunger and emerald trade with a live HUD, local play and optional Jev + DeepSeek decisions *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "onlynextstep/jev-village",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "corpus-noticias-2022",
+   "url": "https://github.com/oscarhtb/corpus-noticias-2022",
+   "desc": "Corpus de 1.000 textos eleitorais curtos usado na avalia\u00e7\u00e3o do JEV sobre as elei\u00e7\u00f5es brasileiras de 2022 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "oscarhtb/corpus-noticias-2022",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "experimento-jev-noticias-2022",
+   "url": "https://github.com/oscarhtb/experimento-jev-noticias-2022",
+   "desc": "Resultados e sa\u00eddas do Jev no experimento sobre as elei\u00e7\u00f5es brasileiras de 2022 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "oscarhtb/experimento-jev-noticias-2022",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "jev-recommender",
+   "url": "https://github.com/rohittiwari-dev/jev-recommender",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "rohittiwari-dev/jev-recommender",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "intelligent-browsing",
+   "url": "https://github.com/rooschristopher/intelligent-browsing",
+   "desc": "A Cinch product. Stay on task while browsing: paste a task prompt, and JEV screens every page fail-closed via an unblockable Chromium extension *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "rooschristopher/intelligent-browsing",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "jev-inspired-spam-triage",
+   "url": "https://github.com/scallion7/jev-inspired-spam-triage",
+   "desc": "\u57fa\u4e8e Qwen3.5 \u7684\u5f02\u5e38\u6d88\u606f\u51b3\u7b56\u6d41\u6c34\u7ebf\u300227B \u6559\u5e08\u4e0e SmolLM3-3B \u590d\u6838\u8bad\u7ec3\u6807\u7b7e\uff0c9B \u6a21\u578b\u5728\u4e00\u6b21\u524d\u5411\u8ba1\u7b97\u4e2d\u5224\u65ad\u5185\u5bb9\u98ce\u9669\u548c\u5904\u7f6e\u52a8\u4f5c\uff0c\u652f\u6301\u9519\u4f8b\u56de\u8bad\u3001\u8de8\u57df\u8bc4\u6d4b\u4e0e\u5355\u5361 BF16/INT4 \u4e03\u6863\u9884\u7b97\u63a8\u7406\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "scallion7/jev-inspired-spam-triage",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-12"
+  },
+  {
+   "name": "swm-find",
+   "url": "https://github.com/starkwm/swm-find",
+   "desc": "Natural language window search for swm, powered by Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "starkwm/swm-find",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-12"
   }
