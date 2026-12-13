@@ -16975,7 +16975,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "mentions",
    "primitives": [
     "choice",
     "score"
@@ -30712,7 +30712,7 @@
    "discovered": "2026-09-30"
   },
   {
-   "name": "JevTrace",
+   "name": "JevTrace (123wwwa)",
    "url": "https://github.com/123wwwa/JevTrace",
    "desc": "An MCP server that cuts coding-agent token usage by retrieving only the relevant JS/TS code using the TypeScript compiler and Jev *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -58185,8 +58185,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-19"
@@ -59694,7 +59694,7 @@
    "discovered": "2026-10-20"
   },
   {
-   "name": "jev-decision-engine",
+   "name": "jev-decision-engine (Rajoria82)",
    "url": "https://github.com/Rajoria82/jev-decision-engine",
    "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -61756,7 +61756,7 @@
    "discovered": "2026-10-21"
   },
   {
-   "name": "Jevchrome",
+   "name": "Jevchrome (TrivelaAS)",
    "url": "https://github.com/TrivelaAS/Jevchrome",
    "desc": "Real-time BS & Rage-Bait Firewall Chrome Extension for X, Facebook, and LinkedIn powered by Jev (TypeSafe System One) typed judgments *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -93399,7 +93399,9 @@
    ],
    "link_status": "ok",
    "evidence": "mentions",
-   "primitives": [],
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-11-13"
   },
@@ -101187,7 +101189,6 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "boolean",
     "choice",
     "noul",
     "score"
@@ -103132,7 +103133,9 @@
    ],
    "link_status": "ok",
    "evidence": "mentions",
-   "primitives": [],
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-11-20"
   },
@@ -107686,8 +107689,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-25"
@@ -109483,8 +109486,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
+   "link_status": "ok",
+   "evidence": "strong",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-27"
@@ -113948,7 +113951,7 @@
    "discovered": "2026-12-01"
   },
   {
-   "name": "jev-ai",
+   "name": "jev-ai (etha09)",
    "url": "https://github.com/etha09/jev-ai",
    "desc": "Jev AI decision model playground and API *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -114116,7 +114119,7 @@
    "discovered": "2026-12-01"
   },
   {
-   "name": "myjev",
+   "name": "myjev (plmxx)",
    "url": "https://github.com/plmxx/myjev",
    "desc": "Calibrated typed-decision models in one forward pass (Jev-style System One): data, MLX/PyTorch training, eval, calibration, serving. Weights: https://huggingface.co/zhangleibj/myjev-4b-decision *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -114639,7 +114642,7 @@
    "discovered": "2026-12-02"
   },
   {
-   "name": "system-one",
+   "name": "system-one (civic-tech-pioneer)",
    "url": "https://github.com/civic-tech-pioneer/system-one",
    "desc": "A watane mod that hosts decision-making models (System One, Jev first) and offers them to other mods under a grant *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -115463,10 +115466,7 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-02"
   },
@@ -119496,8 +119496,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice",
-    "score"
+    "choice"
    ],
    "extra_links": [],
    "discovered": "2026-12-06"
@@ -124338,8 +124337,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-12"
@@ -124463,8 +124462,11 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [],
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-12"
   },
@@ -124862,7 +124864,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-13"
   },
@@ -125071,6 +125075,684 @@
    "primitives": [
     "score"
    ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "Phoenix-MCP-Pro",
+   "url": "https://github.com/leecaochang/Phoenix-MCP-Pro",
+   "desc": "Phoenix MCP without the Marketplace's limits. Lets AI agents edit YAML and ESPHome files and change core settings, with the same permissions, guardrails and approvals *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "leecaochang/Phoenix-MCP-Pro",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jevci",
+   "url": "https://github.com/sumant1122/jevci",
+   "desc": "Sub-second code diff, commit, and doc quality gate powered by TypeSafe AI Jev SystemOne *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sumant1122/jevci",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "god-llm-decisions",
+   "url": "https://github.com/surajvs2710-stack/god-llm-decisions",
+   "desc": "Fuses two System-1 decision models (Laya + Jev) into one auditable verdict \u2014 confidence-weighted fusion, disagreement escalation to a local adjudicator, append-only JSON decision logs *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "surajvs2710-stack/god-llm-decisions",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-ai (0xSufi)",
+   "url": "https://github.com/0xSufi/jev-ai",
+   "desc": "A reproduction of TypeSafe's Jev (\"System One\") decision model *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "0xSufi/jev-ai",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "kampanya-kuponu-jev",
+   "url": "https://github.com/Abdulrahman-Akkash/kampanya-kuponu-jev",
+   "desc": "YZM379 Vaka #18: Kampanya kuponu \u2014 d\u00f6n\u00fc\u015f\u00fcm \u2194 k\u00e2r marj\u0131 \u00e7eli\u015fkisi, Jev (System 1) + TRIZ, Ruby 3.4 CLI *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Abdulrahman-Akkash/kampanya-kuponu-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "kargo-jev-triz",
+   "url": "https://github.com/Ali8183/kargo-jev-triz",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Ali8183/kargo-jev-triz",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "aftertone",
+   "url": "https://github.com/Emanon4/aftertone",
+   "desc": "\u4f59\u97f3 Aftertone\uff5cJev \u8f85\u52a9\u7b5b\u9009\u7684\u5f00\u6e90\u97f3\u4e50\u53d1\u73b0\u7f51\u7ad9\uff1a\u4ece\u559c\u6b22\u7684\u4e00\u9996\uff0c\u627e\u5230\u4e0b\u4e00\u7ec4\u4e03\u9996\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Emanon4/aftertone",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-decision-engine (Raffy0-1)",
+   "url": "https://github.com/Raffy0-1/jev-decision-engine",
+   "desc": "A lightweight AI decision and tool-orchestration engine with adaptive routing, local LLM integration, RAG, web search, and reproducible evaluations *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Raffy0-1/jev-decision-engine",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "MyJev (allen716)",
+   "url": "https://github.com/allen716/MyJev",
+   "desc": "ava & Python dual-language demo for AI Agent Jev (System One decision layer) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "allen716/MyJev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "systemone (artlaskavyi)",
+   "url": "https://github.com/artlaskavyi/systemone",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "artlaskavyi/systemone",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev",
+   "url": "https://github.com/cosmosapien200/jev",
+   "desc": "JEV: lightweight browser execution engine for big-model agents (prototype) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "cosmosapien200/jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jane-sim-lab",
+   "url": "https://github.com/couplet-physical-ai/jane-sim-lab",
+   "desc": "The simulated materials lab and episode harness Jane ran in: lab twin (USD), scripted controls layer, chaos/randomization, referee, Jev client, MuJoCo dynamics lab. Apache-2.0 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "couplet-physical-ai/jane-sim-lab",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "openclaw-jev-openrouter",
+   "url": "https://github.com/digitalfrost84/openclaw-jev-openrouter",
+   "desc": "OpenClaw plugin: TypeSafe AI Jev System One via OpenRouter decisions endpoint (fork of jason-allen-oneal/openclaw-plugin-typesafe-ai) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "digitalfrost84/openclaw-jev-openrouter",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "browser-driven-harness",
+   "url": "https://github.com/dinhlongit1998/browser-driven-harness",
+   "desc": "Browser agent and inspector with TypeSafe Jev and local browser backends *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "dinhlongit1998/browser-driven-harness",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "airbyte-jev",
+   "url": "https://github.com/gbesse/airbyte-jev",
+   "desc": "Community TypeSafe Jev semantic decision integration for airbyte *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/airbyte-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "argo-jev",
+   "url": "https://github.com/gbesse/argo-jev",
+   "desc": "Community TypeSafe Jev semantic decision integration for argo *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/argo-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "catalog-repair",
+   "url": "https://github.com/gbesse/catalog-repair",
+   "desc": "Review WooCommerce catalog anomalies with StateBridge, MatchGraph, ExceptionOS and Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/catalog-repair",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "dagster-jev",
+   "url": "https://github.com/gbesse/dagster-jev",
+   "desc": "Dagster asset checks with TypeSafe Jev semantic decisions *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/dagster-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "decision-claim-card",
+   "url": "https://github.com/gbesse/decision-claim-card",
+   "desc": "Put provenance and limits beside a decision-model benchmark number *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/decision-claim-card",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "forgejo-jev-issues",
+   "url": "https://github.com/gbesse/forgejo-jev-issues",
+   "desc": "Jev + Forgejo : tri des issues / issue triage / clasificaci\u00f3n de incidencias *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/forgejo-jev-issues",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "formbricks-jev",
+   "url": "https://github.com/gbesse/formbricks-jev",
+   "desc": "Community TypeSafe Jev semantic decision integration for formbricks *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/formbricks-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "harbor-jev-exceptions",
+   "url": "https://github.com/gbesse/harbor-jev-exceptions",
+   "desc": "Revue des exceptions Harbor avec Jev / Harbor exception review with Jev / Revisi\u00f3n de excepciones Harbor con Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/harbor-jev-exceptions",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-air-episode-context",
+   "url": "https://github.com/gbesse/jev-air-episode-context",
+   "desc": "Explique un \u00e9pisode de pollution atmosph\u00e9rique \u00e0 partir de mesures r\u00e9glementaires sans recalculer les seuils officiels *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-air-episode-context",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-banc-francais",
+   "url": "https://github.com/gbesse/jev-banc-francais",
+   "desc": "\u00c9value des d\u00e9cisions d\u2019IA typ\u00e9es sur des cas annot\u00e9s en langue fran\u00e7aise *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-banc-francais",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-catalog-truth",
+   "url": "https://github.com/gbesse/jev-catalog-truth",
+   "desc": "Revue du catalogue Backstage / Backstage catalog review / Revisi\u00f3n del cat\u00e1logo Backstage *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-catalog-truth",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-datagouv-schema-drift",
+   "url": "https://github.com/gbesse/jev-datagouv-schema-drift",
+   "desc": "Qualifie les \u00e9volutions de sch\u00e9ma et de ressources d\u2019un jeu de donn\u00e9es r\u00e9f\u00e9renc\u00e9 sur data.gouv.fr *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-datagouv-schema-drift",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-dlq-triage",
+   "url": "https://github.com/gbesse/jev-dlq-triage",
+   "desc": "Tri des erreurs Kafka Connect / Kafka Connect DLQ triage / Clasificaci\u00f3n de errores Kafka Connect *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-dlq-triage",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-minimis-watch",
+   "url": "https://github.com/gbesse/jev-minimis-watch",
+   "desc": "Pr\u00e9pare la revue des cumuls d\u2019aides de minimis \u00e0 partir d\u2019\u00e9l\u00e9ments sourc\u00e9s *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-minimis-watch",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-naf25-review",
+   "url": "https://github.com/gbesse/jev-naf25-review",
+   "desc": "V\u00e9rifie le futur code NAF 2025 d\u2019une entreprise \u00e0 partir de preuves d\u2019activit\u00e9 et des notes officielles *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-naf25-review",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-trace (gbesse)",
+   "url": "https://github.com/gbesse/jev-trace",
+   "desc": "Generate a reviewable requirements-to-code-and-tests matrix with coverage and change impact *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-trace",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-utility",
+   "url": "https://github.com/gbesse/jev-utility",
+   "desc": "Turn calibrated probabilities and explicit mistake costs into thresholds, escalation bands and action rankings *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-utility",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "kestra-jev",
+   "url": "https://github.com/gbesse/kestra-jev",
+   "desc": "Community TypeSafe Jev semantic decision integration for kestra *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/kestra-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "mastodon-jev-report-triage",
+   "url": "https://github.com/gbesse/mastodon-jev-report-triage",
+   "desc": "Tri des signalements Mastodon avec Jev / Mastodon report triage with Jev / Clasificaci\u00f3n de denuncias Mastodon con Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/mastodon-jev-report-triage",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "node-red-contrib-jev-decisions",
+   "url": "https://github.com/gbesse/node-red-contrib-jev-decisions",
+   "desc": "Native Node-RED nodes for versioned Jev decisions, review routing and provenance *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/node-red-contrib-jev-decisions",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "qgis-jev-review",
+   "url": "https://github.com/gbesse/qgis-jev-review",
+   "desc": "Exact-feature typed Jev review for QGIS *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/qgis-jev-review",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "reflex-godot",
+   "url": "https://github.com/gbesse/reflex-godot",
+   "desc": "Godot 4.7 addon for guarded finite NPC decisions, a playable market and replay checks *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/reflex-godot",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "saleor-jev-catalog-review",
+   "url": "https://github.com/gbesse/saleor-jev-catalog-review",
+   "desc": "Jev decision review for Saleor product webhooks *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/saleor-jev-catalog-review",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "seatunnel-jev",
+   "url": "https://github.com/gbesse/seatunnel-jev",
+   "desc": "Community TypeSafe Jev semantic decision integration for seatunnel *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/seatunnel-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "zammad-jev-triage",
+   "url": "https://github.com/gbesse/zammad-jev-triage",
+   "desc": "Signed Zammad ticket triage with Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/zammad-jev-triage",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-chrome (gordilovvv)",
+   "url": "https://github.com/gordilovvv/jev-chrome",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gordilovvv/jev-chrome",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-13"
   }
