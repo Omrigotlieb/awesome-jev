@@ -21819,7 +21819,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "score"
+    "choice"
    ],
    "extra_links": [],
    "discovered": "2026-09-24"
@@ -48813,11 +48813,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "none",
-   "primitives": [
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-13"
   },
@@ -65284,6 +65282,7 @@
    "primitives": [
     "boolean",
     "choice",
+    "noul",
     "score"
    ],
    "extra_links": [],
@@ -87357,7 +87356,7 @@
    "discovered": "2026-11-08"
   },
   {
-   "name": "Jev-Notes",
+   "name": "Jev-Notes (serhiiur)",
    "url": "https://github.com/serhiiur/Jev-Notes",
    "desc": "Notes and example on using Jev *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -101231,7 +101230,7 @@
    "discovered": "2026-11-19"
   },
   {
-   "name": "Jev-chess",
+   "name": "Jev-chess (shihabalratul)",
    "url": "https://github.com/shihabalratul/Jev-chess",
    "desc": "\u265e Can a decision model play chess? The Jev decision model picks every move and Luna reads the board, with no chess engine. Chrome extension + Lichess bot. Watch Jev play in the live demo *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -106493,7 +106492,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "none",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-24"
@@ -112465,13 +112464,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-29"
   },
@@ -115717,7 +115712,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "score"
+    "choice"
    ],
    "extra_links": [],
    "discovered": "2026-12-03"
@@ -117076,11 +117071,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-04"
   },
@@ -122317,8 +122310,9 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "none",
    "primitives": [
+    "boolean",
     "choice",
     "noul",
     "score"
@@ -124785,10 +124779,304 @@
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-12"
+  },
+  {
+   "name": "cupellum",
+   "url": "https://github.com/githubsouf/cupellum",
+   "desc": "Fire-assay for language models: versioned benchmarks, deterministic checks, opt-in LLM judge, SQLite history and a CI regression gate. Part of Project Hephaestus *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "githubsouf/cupellum",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "systemone-gateway",
+   "url": "https://github.com/EDKarlsson/systemone-gateway",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "EDKarlsson/systemone-gateway",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-auto-allow",
+   "url": "https://github.com/Emasoft/jev-auto-allow",
+   "desc": "Claude Code mod that answers permission asks so an unattended session keeps working *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Emasoft/jev-auto-allow",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "Osa-jev",
+   "url": "https://github.com/HazEOskA/Osa-jev",
+   "desc": "JEV ROUTING TEST *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "HazEOskA/Osa-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-explorer",
+   "url": "https://github.com/amuldowney/jev-explorer",
+   "desc": "Goal-directed website exploration with Jev and Playwright, screenshot and HTML evidence, and an offline Pi review skill *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "amuldowney/jev-explorer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-flight-deck",
+   "url": "https://github.com/cosmosapien200/jev-flight-deck",
+   "desc": "JEV Flight Deck: recorded runs of the JEV browser MCP server (replay) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "cosmosapien200/jev-flight-deck",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "JevCheckers",
+   "url": "https://github.com/diluteoxygen/JevCheckers",
+   "desc": "JevCheckers \u2014 architectural board game against TypeSafe JEV System One *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "diluteoxygen/JevCheckers",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "JevChess (diluteoxygen)",
+   "url": "https://github.com/diluteoxygen/JevChess",
+   "desc": "JevChess \u2014 architectural board game against TypeSafe JEV System One *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "diluteoxygen/JevChess",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-devx",
+   "url": "https://github.com/jev-devx/jev-devx",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jev-devx/jev-devx",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "zhaoxuanti",
+   "url": "https://github.com/lihuithe/zhaoxuanti",
+   "desc": "\u627e\u9009\u9898 \u00b7 \u77e5\u4e4e\u9996\u9875\u91c7\u96c6 Chrome \u63d2\u4ef6\u4e0e\u57fa\u4e8e Jev \u7684\u672c\u5730 Node.js \u89c6\u9891\u9009\u9898\u5206\u6790\u5de5\u5177 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "lihuithe/zhaoxuanti",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "sandboxwars",
+   "url": "https://github.com/pandemicsyn/sandboxwars",
+   "desc": "Compare AI sandbox providers in a browser arcade fighter. Real pricing, real feature data, deeply unserious finishing moves *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "pandemicsyn/sandboxwars",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "JEV-Notes (schrolemons)",
+   "url": "https://github.com/schrolemons/JEV-Notes",
+   "desc": "Jev\u4e2d\u6587\u8c03\u7814\u7b14\u8bb0\u3001\u67b6\u6784\u56fe\u4e0eOpenJev-4B\u672c\u673a\u5b9e\u8dd1\u8bb0\u5f55\u3002\u7528\u540c\u4e00\u5f20\u5de5\u5355\u6bd4\u8f83\u5019\u9009\u6362\u5e8f\u548c\u5171\u4eab\u524d\u7f00\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "schrolemons/JEV-Notes",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "ai4industry-2026-hit",
+   "url": "https://github.com/tung51652-alt/ai4industry-2026-hit",
+   "desc": "AI4Industry Challenge 2026 \u2014 Offline RAG JEV-Hybrid (<= 7B params) \u2014 Team HIT - 3 Claude - 2 Codex *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "tung51652-alt/ai4industry-2026-hit",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "opencode2-jev-router",
+   "url": "https://github.com/vkkotha/opencode2-jev-router",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "vkkotha/opencode2-jev-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "pi-jev-picks",
+   "url": "https://github.com/wayne930242/pi-jev-picks",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "wayne930242/pi-jev-picks",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-demo-edfi-descriptors",
+   "url": "https://github.com/zachary-walters/jev-demo-edfi-descriptors",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "zachary-walters/jev-demo-edfi-descriptors",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
+  },
+  {
+   "name": "jev-demo-pii-gate",
+   "url": "https://github.com/zachary-walters/jev-demo-pii-gate",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "zachary-walters/jev-demo-pii-gate",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-13"
   }
  ],
  "meta": {
-  "audited": "2026-12-12",
+  "audited": "2026-12-13",
   "source_lists": 9,
   "source_list_urls": [
    "[yibie/awesome-jev](https://github.com/yibie/awesome-jev)",
@@ -124803,6 +125091,6 @@
    "[madewithjev.com](https://madewithjev.com) (community directory, cross-referenced)"
   ],
   "method": "Entries merged from the source lists above, deduplicated by normalised URL. Every GitHub repository README fetched directly from raw.githubusercontent.com to check link liveness and Jev evidence. Screenshots captured live in a real browser.",
-  "last_discovery": "2026-12-12"
+  "last_discovery": "2026-12-13"
  }
 }
