@@ -18230,6 +18230,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
+    "boolean",
     "choice",
     "noul",
     "score"
@@ -30673,7 +30674,7 @@
    "discovered": "2026-09-30"
   },
   {
-   "name": "jev-decision-layer",
+   "name": "jev-decision-layer (qualixar)",
    "url": "https://github.com/qualixar/jev-decision-layer",
    "desc": "Open-source AI agent decision layer for Codex, Claude Code, Hermes, Antigravity and VS Code. TypeSafe Jev MCP routing, 38 recipes, local gates and receipts; optional Laya-MLX on Apple Silicon *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -60225,7 +60226,7 @@
    "discovered": "2026-10-20"
   },
   {
-   "name": "quiz-jev",
+   "name": "quiz-jev (Guilhermeb-Ferrarezi)",
    "url": "https://github.com/Guilhermeb-Ferrarezi/quiz-jev",
    "desc": "Extens\u00e3o de navegador que responde a quest\u00e3o de m\u00faltipla escolha selecionada na tela, com um modelo r\u00e1pido e escalonamento para um LLM quando a confian\u00e7a \u00e9 baixa *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -98930,7 +98931,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "choice"
+   ],
    "extra_links": [],
    "discovered": "2026-11-17"
   },
@@ -109125,6 +109128,7 @@
    "link_status": "ok",
    "evidence": "mentions",
    "primitives": [
+    "choice",
     "score"
    ],
    "extra_links": [],
@@ -110159,7 +110163,6 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "boolean",
     "choice",
     "noul",
     "score"
@@ -123679,13 +123682,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "none",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-11"
   },
@@ -128499,6 +128498,416 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "paper-radar",
+   "url": "https://github.com/Eliot5566/paper-radar",
+   "desc": "Turn research interests or paper links into a ranked reading list in Claude. Retrieve public abstracts, keep reasons and sources, and export HTML/CSV/JSON/RSS. Uploadable skill; no separate model API key. CLI and scheduled Jev/Claude workflows also included *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Eliot5566/paper-radar",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "octa",
+   "url": "https://github.com/thorstenfoltz/octa",
+   "desc": "Fast native desktop app for exploring 20+ data formats like Parquet, DuckDB, CSV, Excel, Arrow, GeoJSON, Jupyter and more, plus connections to Postgres, Snowflake, BigQuery, GCS, S3 and more. DuckDB SQL, charts, schema diffs, and an MCP server so AI agents query the same data *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "thorstenfoltz/octa",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "x-filter",
+   "url": "https://github.com/dfolloni82/x-filter",
+   "desc": "Extens\u00e3o do Chrome que oculta da timeline do X os posts que n\u00e3o s\u00e3o do seu interesse, usando o Jev da TypeSafe *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "dfolloni82/x-filter",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "laya-windows",
+   "url": "https://github.com/Zuhair-01/laya-windows",
+   "desc": "Windows port of Laya typed-decision AI (ONNX Runtime + DirectML) \u2014 Core ML/Apple Neural Engine alternative with first-class Arabic support. No text generation, no hallucination, runs on any DX12 GPU *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Zuhair-01/laya-windows",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "production-agentic-ai-dotnet-react",
+   "url": "https://github.com/rahulsahay19/production-agentic-ai-dotnet-react",
+   "desc": "Build a production-ready agentic AI platform with .NET 10 and React\u2014evolving NexaStore from e-commerce to local Ollama, RAG, tools, MCP, Jev, multi-agent orchestration, AG-UI, Azure AI Foundry, Docker, and AKS *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "rahulsahay19/production-agentic-ai-dotnet-react",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "JEV-27B-Desktop",
+   "url": "https://github.com/JEV-27B/JEV-27B-Desktop",
+   "desc": "JEV-27B-Desktop local GGUF runner and Q4/Q8 VRAM quant planner for JEV 27B instruct and vision-language sessions via Ollama *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "JEV-27B/JEV-27B-Desktop",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "jev-sandbox",
+   "url": "https://github.com/amr05008/jev-sandbox",
+   "desc": "Test bench for TypeSafe's Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "amr05008/jev-sandbox",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "systemoneprompts",
+   "url": "https://github.com/svilupp/systemoneprompts",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "svilupp/systemoneprompts",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "jev-ad-budget-decision-engine",
+   "url": "https://github.com/KulkarniSristi/jev-ad-budget-decision-engine",
+   "desc": "Python-based advertising budget decision engine with JevModel API integration, safety policies, mock testing and automated validation *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "KulkarniSristi/jev-ad-budget-decision-engine",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "wsn-fog-slm-jev",
+   "url": "https://github.com/PeriklisL/wsn-fog-slm-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "PeriklisL/wsn-fog-slm-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "RETECO-SemEval2027-1a",
+   "url": "https://github.com/aryan757/RETECO-SemEval2027-1a",
+   "desc": "RETECO (SemEval-2027 Task 1) sub-task 1a: temporal retrieval pipelines with Qwen3 embeddings, FAISS HNSW and a Jev reranker *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "aryan757/RETECO-SemEval2027-1a",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "jev-ops-bench",
+   "url": "https://github.com/cklxx/jev-ops-bench",
+   "desc": "Storage Jev/RLCD+ Decision Models & RCAEval Multi-Modal Alert Triage Benchmark (Inkling-2-Mini-Base) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "cklxx/jev-ops-bench",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "dexter-ux",
+   "url": "https://github.com/fjfok/dexter-ux",
+   "desc": "Screenshot-based UI testing for Codex and Terminal on Apple silicon. Local Dexter, JEV and Qwen3-VL models with HTML and JSON reports *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "fjfok/dexter-ux",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "quiz-jev (gacktomo)",
+   "url": "https://github.com/gacktomo/quiz-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gacktomo/quiz-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "naukari-jev-chrome-extension",
+   "url": "https://github.com/kundalik-dev/naukari-jev-chrome-extension",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "kundalik-dev/naukari-jev-chrome-extension",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "jev-build-to-find",
+   "url": "https://github.com/maxtarno/jev-build-to-find",
+   "desc": "Find the TypeSafe logo with Jev by building it: draw the logo edge by edge and let Jev's running pick lock onto the real mark *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "maxtarno/jev-build-to-find",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "jev-dj-router",
+   "url": "https://github.com/panchicore/jev-dj-router",
+   "desc": "Learning TypeSafe AI's Jev evaluation model fast by building a /play request router for a DJ chatbot *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "panchicore/jev-dj-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "HangmanGame",
+   "url": "https://github.com/sergeville/HangmanGame",
+   "desc": "Rust desktop Hangman with 200 words, progressive levels, an offline Odds solver, and optional JeV or local Kev duels *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sergeville/HangmanGame",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "jev-decision-layer (sh4i-yurei)",
+   "url": "https://github.com/sh4i-yurei/jev-decision-layer",
+   "desc": "Shared client, questions, decisions log and measurement harness for typed decision-model checks *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sh4i-yurei/jev-decision-layer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "openjev-qwen4",
+   "url": "https://github.com/tu95/openjev-qwen4",
+   "desc": "Zero-NVFP4-loss System-1 decision model & pure C++20/CUDA inference engine for Qwen4-35B-A3B (output_tokens = 0, Jev /v1/systemone & /v1/decisions wire-compatible) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "tu95/openjev-qwen4",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "jev-tripwire",
+   "url": "https://github.com/unclejobs-ai/jev-tripwire",
+   "desc": "Jev Tripwire \u2014 one deterministic, fail-closed PreToolUse guard for coding agents *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "unclejobs-ai/jev-tripwire",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "yev",
+   "url": "https://github.com/xyspacedev/yev",
+   "desc": "yev: open System One decision models - data pipeline, training, evaluation and /v1/systemone serving *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "xyspacedev/yev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "language-detection-using-jev",
+   "url": "https://github.com/ycruzb/language-detection-using-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ycruzb/language-detection-using-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-16"
