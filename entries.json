@@ -25497,10 +25497,7 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-09-26"
   },
@@ -49198,7 +49195,9 @@
    ],
    "link_status": "ok",
    "evidence": "none",
-   "primitives": [],
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-10-13"
   },
@@ -126720,9 +126719,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice",
-    "noul",
-    "score"
+    "noul"
    ],
    "extra_links": [],
    "discovered": "2026-12-15"
@@ -127489,8 +127486,6 @@
    "link_status": "ok",
    "evidence": "mentions",
    "primitives": [
-    "choice",
-    "noul",
     "score"
    ],
    "extra_links": [],
@@ -127658,11 +127653,8 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul"
-   ],
+   "evidence": "none",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-15"
   },
@@ -127908,9 +127900,11 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "noul"
+   ],
    "extra_links": [],
    "discovered": "2026-12-16"
   },
@@ -128180,6 +128174,332 @@
     "noul",
     "score"
    ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "can-jev-bayes",
+   "url": "https://github.com/TomRichner/can-jev-bayes",
+   "desc": "Jev Bayes, No? Testing TypeSafe AI's Jev against Bayesian-optimal strategies, and testing if Jev can effectivly use Bayesian priors *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "TomRichner/can-jev-bayes",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "awesome-jev",
+   "url": "https://github.com/Awesome-llms-labs/awesome-jev",
+   "desc": "Awesome list for Jev \u2014 TypeSafe AI's decision-only System One model: typed decisions (Choice, Score, Noul) with calibrated probabilities. Guides, recipes, runnable examples, honest benchmarks, community projects *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Awesome-llms-labs/awesome-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "jarvismodelo",
+   "url": "https://github.com/inematds/jarvismodelo",
+   "desc": "JEV Reflex: cinco decis\u00f5es antes da resposta. Base reutiliz\u00e1vel para criar assistentes Jarvis com ferramentas, aprova\u00e7\u00e3o e idempot\u00eancia *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "inematds/jarvismodelo",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "code-search-jev",
+   "url": "https://github.com/voxmenthe/code-search-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "voxmenthe/code-search-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "codex-decision-layer",
+   "url": "https://github.com/anthony-maio/codex-decision-layer",
+   "desc": "Shadow-mode evidence selection for Codex with Jev, local Eve FP32, and Q8 GGUF. CLI, MCP server, plugin, and reproducible evaluations *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "anthony-maio/codex-decision-layer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "jev-swot",
+   "url": "https://github.com/anyran/jev-swot",
+   "desc": "jev \u6216\u8005\u5927\u6a21\u578b\u9a71\u52a8\u7684\u5c0f\u9547\u505a\u9898\u5bb6 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "anyran/jev-swot",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "system1-decision-models",
+   "url": "https://github.com/apartin2/system1-decision-models",
+   "desc": "Jev-style typed System-1 decision models vs. zero-shot classifiers and calibrated probes on CLINC150 (CPU) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "apartin2/system1-decision-models",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [
+    "boolean",
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "mv-comment-dashboard",
+   "url": "https://github.com/cleanstar123/mv-comment-dashboard",
+   "desc": "K-pop MV YouTube comments analyzed with Jev AI \u2014 heatmap, member trends, controversy detection, and cross-MV comparison (React + TypeScript + MSW) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "cleanstar123/mv-comment-dashboard",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "decisions-jev",
+   "url": "https://github.com/inematds/decisions-jev",
+   "desc": "OpenAI Decisions API \u00d7 Jev: compara\u00e7\u00e3o com fontes e ponte Python entre os dois formatos (PT/EN/ES) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "inematds/decisions-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "jev-gw",
+   "url": "https://github.com/inematds/jev-gw",
+   "desc": "Gateway de decisao para o Jev: teto de gasto, cache, falha conservadora e registro de custo. Biblioteca, servico HTTP e CLI em Python stdlib *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "inematds/jev-gw",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "dsh-jev-grep",
+   "url": "https://github.com/jipika/dsh-jev-grep",
+   "desc": "Search-flood adjudication plugin for DeepSeek Harness: ripgrep + TypeSafe Jev typed judgments (noul/choice) so the agent reads ~30 calibrated rows instead of hundreds. Configurable provider (OpenCode Zen free tier / TypeSafe / OpenRouter), degrades to raw grep when offline. Zero deps, cross-platform *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jipika/dsh-jev-grep",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "jev-logo-count",
+   "url": "https://github.com/maxtarno/jev-logo-count",
+   "desc": "Find the TypeSafe logo with Jev, and count how many there are from how Choice splits its probability *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "maxtarno/jev-logo-count",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "codex-jev-integration",
+   "url": "https://github.com/monkey1sai/codex-jev-integration",
+   "desc": "Bounded advisory Jev MCP integration for Codex CLI and App *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "monkey1sai/codex-jev-integration",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "feed-sieve",
+   "url": "https://github.com/nebanche/feed-sieve",
+   "desc": "Screen X posts before they appear with local rules or Jev. Review hidden posts in a searchable local archive *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "nebanche/feed-sieve",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "tailor",
+   "url": "https://github.com/rawsab/tailor",
+   "desc": "Chrome extension that uses Jev to pick which resume version to send for a job posting *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "rawsab/tailor",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "jev-market-radar",
+   "url": "https://github.com/shubhamjoshipromail-svg/jev-market-radar",
+   "desc": "Checks breaking news against the written rules of live prediction markets, then keeps score. The trading idea lost money in simulation, and the README shows why *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "shubhamjoshipromail-svg/jev-market-radar",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "second-judge",
+   "url": "https://github.com/xenstar/second-judge",
+   "desc": "Fast, cheap, typed judgments from TypeSafe's Jev model, as MCP tools *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "xenstar/second-judge",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-16"
+  },
+  {
+   "name": "dsh-todo-audit",
+   "url": "https://github.com/xz-dev/dsh-todo-audit",
+   "desc": "DSH port of rpiv-todo and pi-jev-todo-audit *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "xz-dev/dsh-todo-audit",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-16"
   }
