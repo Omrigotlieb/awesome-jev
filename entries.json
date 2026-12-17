@@ -33130,7 +33130,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "choice"
+   ],
    "extra_links": [],
    "discovered": "2026-10-01"
   },
@@ -71648,7 +71650,6 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice",
     "score"
    ],
    "extra_links": [],
@@ -117227,8 +117228,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
+   "link_status": "ok",
+   "evidence": "mentions",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-04"
@@ -129820,6 +129821,154 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "decision-layer",
+   "url": "https://github.com/qualixar/decision-layer",
+   "desc": "Open-source decision layer for AI agents. Typed task, tool, skill and review routing through TypeSafe Jev, with local policy gates and auditable receipts *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "qualixar/decision-layer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "cua-decision",
+   "url": "https://github.com/ZephyrDeng/cua-decision",
+   "desc": "A macOS agent skill for bounded window automation with Pi, Jev, Gemini Decision and Cua Driver *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ZephyrDeng/cua-decision",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "jev",
+   "url": "https://github.com/haibt163/jev",
+   "desc": "Jev Playground 2.0 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "haibt163/jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "subq-vs-jev",
+   "url": "https://github.com/jcarlosrodicio/subq-vs-jev",
+   "desc": "Reproducible test of two decision models, SubQ Snap and Jev, from 2K to 360K tokens of context *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jcarlosrodicio/subq-vs-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "compozy-ext-jev-labels",
+   "url": "https://github.com/compozy/compozy-ext-jev-labels",
+   "desc": "CompozyOS extension: Jev sets the Type and On me labels of a session after each agent turn *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "compozy/compozy-ext-jev-labels",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "AlertRecheck",
+   "url": "https://github.com/henaixin/AlertRecheck",
+   "desc": "AlertRecheck MCP\uff1a\u9762\u5411\u5de5\u4e1a\u5b89\u9632\u573a\u666f\u7684\u591a\u5382\u5546\u544a\u8b66\u63a5\u5165\u4e0e AI \u4e8c\u6b21\u590d\u6838\u670d\u52a1\u3002\u652f\u6301\u83b7\u53d6\u544a\u8b66\u4fe1\u606f\u53ca\u56fe\u7247/\u56fe\u7247\u94fe\u63a5\uff0c\u9002\u914d\u4e0d\u540c\u5382\u5bb6 API\uff0c\u901a\u8fc7\u591a\u6a21\u6001\u5927\u6a21\u578b\u5b8c\u6210\u4e8b\u4ef6\u7406\u89e3\uff0c\u5e76\u7ed3\u5408 TypeSafe/Jev \u8fdb\u884c\u7ed3\u6784\u5316\u5224\u5b9a\u3001\u7f6e\u4fe1\u5ea6\u8bc4\u4f30\u4e0e\u590d\u6838\u7ed3\u679c\u56de\u5199 CRIP \u5e73\u53f0\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "henaixin/AlertRecheck",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "decision-models-jev-gemini",
+   "url": "https://github.com/miguelcotrinaia/decision-models-jev-gemini",
+   "desc": "Comparaci\u00f3n pr\u00e1ctica entre LLMs y Decision Models: Jev, Gemini Decision 2 y Gemini Flash-Lite. Benchmark reproducible con 500 solicitudes de atenci\u00f3n al cliente *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "miguelcotrinaia/decision-models-jev-gemini",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "jev-model-router",
+   "url": "https://github.com/shark2202/jev-model-router",
+   "desc": "DSH plugin: route each new user turn to a configured model with TypeSafe's Jev decision model *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "shark2202/jev-model-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
    "extra_links": [],
    "discovered": "2026-12-17"
   }
