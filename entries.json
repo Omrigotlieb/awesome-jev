@@ -24673,7 +24673,7 @@
    "discovered": "2026-09-26"
   },
   {
-   "name": "jev-drive",
+   "name": "jev-drive (VennIntelligence)",
    "url": "https://github.com/VennIntelligence/jev-drive",
    "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -98913,8 +98913,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
+   "link_status": "ok",
+   "evidence": "none",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-17"
@@ -104130,7 +104130,7 @@
    "discovered": "2026-11-21"
   },
   {
-   "name": "jev-lint",
+   "name": "jev-lint (schalkneethling)",
    "url": "https://github.com/schalkneethling/jev-lint",
    "desc": "An experiment with semantic code linting using Jev from TypeSafe AI *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -109549,6 +109549,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
+    "boolean",
     "score"
    ],
    "extra_links": [],
@@ -117428,7 +117429,8 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice"
+    "choice",
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-12-04"
@@ -118520,7 +118522,7 @@
    "discovered": "2026-12-05"
   },
   {
-   "name": "jev-radar",
+   "name": "jev-radar (yomi202703)",
    "url": "https://github.com/yomi202703/jev-radar",
    "desc": "Company-indexed AI news radar *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -119563,7 +119565,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "none",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-07"
@@ -124812,9 +124814,11 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
    "extra_links": [],
    "discovered": "2026-12-13"
   },
@@ -126718,6 +126722,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
+    "choice",
     "noul"
    ],
    "extra_links": [],
@@ -128243,10 +128248,7 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-16"
   },
@@ -128911,10 +128913,409 @@
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-16"
+  },
+  {
+   "name": "my-stars-atlas",
+   "url": "https://github.com/sametcn99/my-stars-atlas",
+   "desc": "A generated catalog of starred GitHub repositories, grouped into stable categories *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sametcn99/my-stars-atlas",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "jevlint (Fox-Islam)",
+   "url": "https://github.com/Fox-Islam/jevlint",
+   "desc": "A linting tool combining static analysis and Jev queries to help improve... Jev queries *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Fox-Islam/jevlint",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "typesafe_api_sdk",
+   "url": "https://github.com/nshkrdotcom/typesafe_api_sdk",
+   "desc": "Minimal Elixir client and HTTP/wire SDK for TypeSafe System One API, featuring OpenAPI-driven operations, bearer authentication, typed wire structs (Noul, Choice, Score), and normalized retry semantics over Pristine *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "nshkrdotcom/typesafe_api_sdk",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "garimpo",
+   "url": "https://github.com/AislanDS2000/garimpo",
+   "desc": "Pesquisador de bolso no Raspberry Pi: coleta em fontes p\u00fablicas, triagem calibrada com o Jev (TypeSafe), segunda opini\u00e3o do Gemini Decision 2 e entrega via MCP *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "AislanDS2000/garimpo",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "open-skydive",
+   "url": "https://github.com/AzizMuminov/open-skydive",
+   "desc": "Control your Mac by voice: every action decided by TypeSafe's Jev decision model (prototype) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "AzizMuminov/open-skydive",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "jev-doodle-search",
+   "url": "https://github.com/EventumAI/jev-doodle-search",
+   "desc": "Draw the TypeSafe logo by hand; Jev finds the real one among 1,451 symbols. 20 Jev calls, about 6 seconds *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "EventumAI/jev-doodle-search",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "rag-eval-control-tower",
+   "url": "https://github.com/Ganda15/rag-eval-control-tower",
+   "desc": "RAG Eval Control Tower - Hybrid RAG, MCP, Text-to-SQL, multi-agent, JEV judge, Langfuse evaluation *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Ganda15/rag-eval-control-tower",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "jev-dna",
+   "url": "https://github.com/arihantbansal/jev-dna",
+   "desc": "Interpretable 16-trait visual embeddings and trait-space explorer built on TypeSafe Jev noul probabilities *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "arihantbansal/jev-dna",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "jev-radar (arihantbansal)",
+   "url": "https://github.com/arihantbansal/jev-radar",
+   "desc": "Zero-segmentation visual locator using an overlapping UCB quadtree, all 4 TypeSafe Jev primitives, and counterfactual blackout *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "arihantbansal/jev-radar",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "jevdrive (awesamarth)",
+   "url": "https://github.com/awesamarth/jevdrive",
+   "desc": "Cheap, fast computer use for any AI agent, powered by TypeSafe Jev and built on Cua Driver *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "awesamarth/jevdrive",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "reflex",
+   "url": "https://github.com/blueqwertz/reflex",
+   "desc": "macOS Computer-Use-Agent: Claude plant (System 2), Jev handelt (System 1) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "blueqwertz/reflex",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "choiceladder-benchmark",
+   "url": "https://github.com/bturkoglu/choiceladder-benchmark",
+   "desc": "ChoiceLadder: When Do Typed Decision Models Outperform Generative LLMs? Coded corpus of 704 studies, benchmark code, predictions and DM-10 checklist *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "bturkoglu/choiceladder-benchmark",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "leet-a2a",
+   "url": "https://github.com/copyleftdev/leet-a2a",
+   "desc": "ProjectDiscovery tool orchestration in Rust. Trace Subfinder and httpx observations through A2A specialist handoffs into a JSON-LD evidence graph *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "copyleftdev/leet-a2a",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "jev-agent-judge",
+   "url": "https://github.com/crzyc0d3r/jev-agent-judge",
+   "desc": "Evaluate support-agent traces with typed Jev judgments (grounding, honesty, relevance, helpfulness) and log them as Opik experiments *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "crzyc0d3r/jev-agent-judge",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "jev-rag-evidence-gate",
+   "url": "https://github.com/crzyc0d3r/jev-rag-evidence-gate",
+   "desc": "RAG with a typed evidence gate: hybrid retrieval, one-request relevance scoring with Jev, thresholds and answerability checks in code *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "crzyc0d3r/jev-rag-evidence-gate",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "multimodal-decision-router",
+   "url": "https://github.com/crzyc0d3r/multimodal-decision-router",
+   "desc": "Route image-backed decisions through validated Jev choices and explicit confidence thresholds *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "crzyc0d3r/multimodal-decision-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "jev-playlist-bucketer",
+   "url": "https://github.com/gdsmith1/jev-playlist-bucketer",
+   "desc": "Categorize your spotify playlist into buckets using Jev! *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gdsmith1/jev-playlist-bucketer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "hinge-automation",
+   "url": "https://github.com/hirusha-adi/hinge-automation",
+   "desc": "Automating hinge with modern system one models over ADB *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "hirusha-adi/hinge-automation",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "s1-irrlab-c",
+   "url": "https://github.com/irr/s1-irrlab-c",
+   "desc": "S1 LLM router in C: a System One decision model (clef-flash) picks the top or the flash model for every request from OpenAI and Anthropic-compatible API *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "irr/s1-irrlab-c",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "jev-qwen-lean",
+   "url": "https://github.com/northtwilight/jev-qwen-lean",
+   "desc": "One Frame Early \u2022 An interactive subtitle experiment with Qwen, Jev and Lean 4. Replay six real model outputs without API keys *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "northtwilight/jev-qwen-lean",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "latent_investigator",
+   "url": "https://github.com/nshkrdotcom/latent_investigator",
+   "desc": "Deterministic epistemic investigation core, causal hypothesis exploration engine, and strategic-network benchmark evaluating structured causal reasoning against monolithic LLM baselines *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "nshkrdotcom/latent_investigator",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-17"
+  },
+  {
+   "name": "seamless",
+   "url": "https://github.com/vedladha/seamless",
+   "desc": "Reassembles shuffled image puzzles using global layout search, pixel-edge matching and the Jev vision model *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "vedladha/seamless",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-17"
   }
  ],
  "meta": {
-  "audited": "2026-12-16",
+  "audited": "2026-12-17",
   "source_lists": 9,
   "source_list_urls": [
    "[yibie/awesome-jev](https://github.com/yibie/awesome-jev)",
@@ -128929,6 +129330,6 @@
    "[madewithjev.com](https://madewithjev.com) (community directory, cross-referenced)"
   ],
   "method": "Entries merged from the source lists above, deduplicated by normalised URL. Every GitHub repository README fetched directly from raw.githubusercontent.com to check link liveness and Jev evidence. Screenshots captured live in a real browser.",
-  "last_discovery": "2026-12-16"
+  "last_discovery": "2026-12-17"
  }
 }
