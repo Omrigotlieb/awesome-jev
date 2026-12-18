@@ -17712,6 +17712,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
+    "boolean",
     "choice",
     "noul",
     "score"
@@ -36022,7 +36023,9 @@
    ],
    "link_status": "ok",
    "evidence": "none",
-   "primitives": [],
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-10-03"
   },
@@ -47283,7 +47286,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "choice"
+   ],
    "extra_links": [],
    "discovered": "2026-10-11"
   },
@@ -52218,7 +52223,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-10-15"
   },
@@ -54940,7 +54947,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "boolean"
+   ],
    "extra_links": [],
    "discovered": "2026-10-17"
   },
@@ -56011,7 +56020,11 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-10-17"
   },
@@ -57034,7 +57047,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "strong",
    "primitives": [
     "boolean",
     "choice",
@@ -87253,11 +87266,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-08"
   },
@@ -90203,11 +90214,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-10"
   },
@@ -97674,7 +97683,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "none",
    "primitives": [
     "choice"
    ],
@@ -126715,7 +126724,8 @@
    "evidence": "strong",
    "primitives": [
     "choice",
-    "noul"
+    "noul",
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-12-15"
@@ -127480,10 +127490,8 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "score"
-   ],
+   "evidence": "strong",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-15"
   },
@@ -128240,7 +128248,10 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "choice",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-16"
   },
@@ -128830,7 +128841,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "strong",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-16"
@@ -129955,7 +129966,7 @@
    "discovered": "2026-12-17"
   },
   {
-   "name": "jev-model-router",
+   "name": "jev-model-router (shark2202)",
    "url": "https://github.com/shark2202/jev-model-router",
    "desc": "DSH plugin: route each new user turn to a configured model with TypeSafe's Jev decision model *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -129971,10 +129982,434 @@
    ],
    "extra_links": [],
    "discovered": "2026-12-17"
+  },
+  {
+   "name": "dsh-myintent",
+   "url": "https://github.com/angel291592/dsh-myintent",
+   "desc": "See and correct the AI's understanding during long conversations, then check results against the same intent *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "angel291592/dsh-myintent",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "openjev9b",
+   "url": "https://github.com/huxiaohai123/openjev9b",
+   "desc": "Open-Jev-9B FP8 \u63a8\u7406\u670d\u52a1\u955c\u50cf\uff08\u5355\u5361 4090 \u8c03\u4f18\uff0c4.65 RPS\uff09 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "huxiaohai123/openjev9b",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "relay-support",
+   "url": "https://github.com/its-bismay/relay-support",
+   "desc": "Multilingual AI support agent with Jev-based triage, RAG-powered response generation, and human escalation using LangGraph, Gemini, FastAPI, and pgvector *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "its-bismay/relay-support",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "ts-semantic-lint",
+   "url": "https://github.com/0451-software/ts-semantic-lint",
+   "desc": "Configurable TypeScript semantic linter powered by Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "0451-software/ts-semantic-lint",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "automation-playwright-steel-jev",
+   "url": "https://github.com/Baybordi/automation-playwright-steel-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Baybordi/automation-playwright-steel-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "jev-acting-in-trading-agents",
+   "url": "https://github.com/LeGenAI/jev-acting-in-trading-agents",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "LeGenAI/jev-acting-in-trading-agents",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "open-jev",
+   "url": "https://github.com/NarasimhaSaladi/open-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "NarasimhaSaladi/open-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "colmeia-ai-agents",
+   "url": "https://github.com/TommDaniel/colmeia-ai-agents",
+   "desc": "Colmeia \u2014 multi-agent AI platform with an explicit harness: Rust (Laravel for Rust) API, React + Tailwind UI, OpenRouter LLMs + JEV routing, RAG with pgvector, human-in-the-loop approvals and Playwright-tested end to end *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "TommDaniel/colmeia-ai-agents",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "jev-model-router (alaborderie)",
+   "url": "https://github.com/alaborderie/jev-model-router",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "alaborderie/jev-model-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "vokie-dive",
+   "url": "https://github.com/anyshu/vokie-dive",
+   "desc": "Vokie Dive \u2014 Real-time continuous-voice & live-screen macOS computer-use agent (OpenAI Skydive replication with Qwen-Audio-Jev, ScreenCaptureKit SCStream & vLLM/MLX) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "anyshu/vokie-dive",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "jev-classify-poc",
+   "url": "https://github.com/chauvoluuhuong/jev-classify-poc",
+   "desc": "Try TypeSafe's Jev classification model on your own context, questions and messages, and see decision, confidence, probabilities, latency, tokens and cost. Local Node server, no dependencies *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "chauvoluuhuong/jev-classify-poc",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "model-tools",
+   "url": "https://github.com/elricfd/model-tools",
+   "desc": "Claude tooling: claude-pressure, sci-hub-mcp-server, jev-routing *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "elricfd/model-tools",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "dsh-jev",
+   "url": "https://github.com/gjy1992/dsh-jev",
+   "desc": "DeepSeek Harness plugin: Jev (TypeSafe System One) as an injectable ctx.jev service, plus a jev_ask tool *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gjy1992/dsh-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "theseus",
+   "url": "https://github.com/joeharris76/theseus",
+   "desc": "Theseus is a pull-request (PR) reviewer that utilizes the Jev to choose the review effort needed, OMP to safely run the review with your Claude/Codex subscription usage *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "joeharris76/theseus",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "jevkit-core",
+   "url": "https://github.com/keltokhy/jevkit-core",
+   "desc": "Shared Python infrastructure for the JevKit tools *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "keltokhy/jevkit-core",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "jev-bendi-moxing-ban",
+   "url": "https://github.com/li95-crypto/jev-bendi-moxing-ban",
+   "desc": "Windows local-model edition of jev chat assistant: Laya judge + Qwen drafter, offline, fill-only *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "li95-crypto/jev-bendi-moxing-ban",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "jev-goutoujuns-baodian",
+   "url": "https://github.com/li95-crypto/jev-goutoujuns-baodian",
+   "desc": "jev-\u56fd\u4ea7\u604b\u7231\u5b9d\u5178 \u00b7 Windows \u5728\u7ebf\u6a21\u578b\u7248\uff1a\u5224\u65ad\u6a21\u578b + \u6765\u6e90\u5316\u8bdd\u672f\u5305\u7684\u684c\u9762\u804a\u5929\u56de\u590d\u8f85\u52a9\uff0c\u53ea\u586b\u5165\u4e0d\u53d1\u9001 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "li95-crypto/jev-goutoujuns-baodian",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "uipath-fault-triage",
+   "url": "https://github.com/marcelocruzrpa/uipath-fault-triage",
+   "desc": "UiPath Maestro flow that decides what to do with a faulted job: a task for the right person, or a code fix by uipath-autofix *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "marcelocruzrpa/uipath-fault-triage",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "jev-novel-style-check",
+   "url": "https://github.com/moeum-apps/jev-novel-style-check",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "moeum-apps/jev-novel-style-check",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "sklint",
+   "url": "https://github.com/novarii/sklint",
+   "desc": "Zero-dependency Go SKILL.md sanitizer using swappable System-One decision models + deterministic code circuits *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "novarii/sklint",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "focuslog",
+   "url": "https://github.com/piyush97/focuslog",
+   "desc": "Mindful study-time tracking for Hyprland and Omarchy Quattro. Jev classification, local dashboard, native bar widget *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "piyush97/focuslog",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "policy_checker",
+   "url": "https://github.com/prjla35/policy_checker",
+   "desc": "A simple webscraping policy checker of sites using Typesafe's jev classifier model *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "prjla35/policy_checker",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "wiz-browser",
+   "url": "https://github.com/sakamoto66/wiz-browser",
+   "desc": "Claude \u3068 Jev \u304c\u5f79\u5272\u3092\u5206\u62c5\u3059\u308b\u30d6\u30e9\u30a6\u30b6\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sakamoto66/wiz-browser",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "jev-forest",
+   "url": "https://github.com/sam-cp-test/jev-forest",
+   "desc": "Using JEV to walk a 3D forest of symbols and find its own logo. Entries for TypeSafe AI's challenge *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sam-cp-test/jev-forest",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
   }
  ],
  "meta": {
-  "audited": "2026-12-17",
+  "audited": "2026-12-18",
   "source_lists": 9,
   "source_list_urls": [
    "[yibie/awesome-jev](https://github.com/yibie/awesome-jev)",
@@ -129989,6 +130424,6 @@
    "[madewithjev.com](https://madewithjev.com) (community directory, cross-referenced)"
   ],
   "method": "Entries merged from the source lists above, deduplicated by normalised URL. Every GitHub repository README fetched directly from raw.githubusercontent.com to check link liveness and Jev evidence. Screenshots captured live in a real browser.",
-  "last_discovery": "2026-12-17"
+  "last_discovery": "2026-12-18"
  }
 }
