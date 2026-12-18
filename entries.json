@@ -17712,7 +17712,6 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "boolean",
     "choice",
     "noul",
     "score"
@@ -34184,7 +34183,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "none",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-02"
@@ -53762,7 +53761,7 @@
    "discovered": "2026-10-16"
   },
   {
-   "name": "gavel",
+   "name": "gavel (shivanathd)",
    "url": "https://github.com/shivanathd/gavel",
    "desc": "Governed AI judgments for Salesforce. Works with TypeSafe Jev *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -81495,11 +81494,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-04"
   },
@@ -84985,11 +84982,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-07"
   },
@@ -124783,7 +124778,7 @@
    "discovered": "2026-12-13"
   },
   {
-   "name": "systemone-gateway",
+   "name": "systemone-gateway (EDKarlsson)",
    "url": "https://github.com/EDKarlsson/systemone-gateway",
    "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -129772,12 +129767,8 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "evidence": "mentions",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-17"
   },
@@ -129874,7 +129865,7 @@
    "discovered": "2026-12-17"
   },
   {
-   "name": "jev",
+   "name": "jev (haibt163)",
    "url": "https://github.com/haibt163/jev",
    "desc": "Jev Playground 2.0 *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -130403,6 +130394,311 @@
    "primitives": [
     "choice",
     "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "ego-decision",
+   "url": "https://github.com/xenstar/ego-decision",
+   "desc": "Tag @ego-decision and say the goal. Jev 1.16 runs every browser step automatically *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "xenstar/ego-decision",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "n8n-nodes-jevmodel",
+   "url": "https://github.com/ACs-del/n8n-nodes-jevmodel",
+   "desc": "Declarative n8n community node & triage template for JevModel System One decision routing API (zsh output tokens) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ACs-del/n8n-nodes-jevmodel",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "llm-routing-lab",
+   "url": "https://github.com/DeluxeRaph/llm-routing-lab",
+   "desc": "Compare an IR3DE-inspired Rust router with TypeSafe Jev on LLMRouterBench and Terminal-Bench 2.0. Replay the results without an API key *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "DeluxeRaph/llm-routing-lab",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "jev-private",
+   "url": "https://github.com/MinjaeKIM753/jev-private",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "MinjaeKIM753/jev-private",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "flide-ascend",
+   "url": "https://github.com/OmniJev/flide-ascend",
+   "desc": "Fast decision inference on Huawei Ascend with Flide. Share the prefix across questions in text and audio *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "OmniJev/flide-ascend",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "ak-jev",
+   "url": "https://github.com/ak--47/ak-jev",
+   "desc": "Node.js bindings for TypeSafe's Jev \u2014 the System One model. Typed decisions, probabilities and confidence, with no text generation and no parsing *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ak--47/ak-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "saber",
+   "url": "https://github.com/clairehucodes/saber",
+   "desc": "A real-time human vs. Jev AI drawing competition *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "clairehucodes/saber",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "saber-duel",
+   "url": "https://github.com/clairehucodes/saber-duel",
+   "desc": "A real-time human vs. Jev AI drawing competition *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "clairehucodes/saber-duel",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "gavel (copyleftdev)",
+   "url": "https://github.com/copyleftdev/gavel",
+   "desc": "Pipes that judge: jif, a grep-like Unix filter that asks Jev a typed question about each record *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "copyleftdev/gavel",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "orderdesk",
+   "url": "https://github.com/devanshupathak9/orderdesk",
+   "desc": "Security-hardened e-commerce customer support & refund triage agent built with LangGraph, TypeSafe Jev (Noul), QueryRail AST SQL guardrails, FastAPI, async PostgreSQL, and React *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "devanshupathak9/orderdesk",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "sprungjob",
+   "url": "https://github.com/ekoepplin/sprungjob",
+   "desc": "Job-Portal f\u00fcr Quereinsteiger - Hilft bei der Jobsuche *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ekoepplin/sprungjob",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "jev (huangyedi2012)",
+   "url": "https://github.com/huangyedi2012/jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "huangyedi2012/jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "jev-hybrid-search-benchmark",
+   "url": "https://github.com/kotikkonstantin/jev-hybrid-search-benchmark",
+   "desc": "FiQA retrieval with BM25 and MiniLM: a paired evaluation of Jev 1.16 and a cross-encoder *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "kotikkonstantin/jev-hybrid-search-benchmark",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "hermes-snap-judge",
+   "url": "https://github.com/openCoreEMR/hermes-snap-judge",
+   "desc": "Hermes Agent plugin: smart-approval verdicts from SubQ Snap or TypeSafe Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "openCoreEMR/hermes-snap-judge",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "systemone-gateway (ushabti-io)",
+   "url": "https://github.com/ushabti-io/systemone-gateway",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ushabti-io/systemone-gateway",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "signalbench",
+   "url": "https://github.com/vale-dinap/signalbench",
+   "desc": "Benchmarking AI models as trading-signal sources: LLM decision models vs time-series foundation models (TimesFM), scored on calibrated probabilistic forecasts across asset classes *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "vale-dinap/signalbench",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-18"
+  },
+  {
+   "name": "calibrated-janitor",
+   "url": "https://github.com/willificent/calibrated-janitor",
+   "desc": "Calibrated decision-model comment moderation: spam/approve cutoffs fit on labeled data, zero human in the loop. Clef/Jev-family decision engine (Ollama /v1/systemone) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "willificent/calibrated-janitor",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul",
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-12-18"
