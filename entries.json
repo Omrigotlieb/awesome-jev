@@ -46325,7 +46325,9 @@
    ],
    "link_status": "ok",
    "evidence": "none",
-   "primitives": [],
+   "primitives": [
+    "choice"
+   ],
    "extra_links": [],
    "discovered": "2026-10-11"
   },
@@ -50173,7 +50175,7 @@
    "discovered": "2026-10-13"
   },
   {
-   "name": "unridden",
+   "name": "unridden (potto007)",
    "url": "https://github.com/potto007/unridden",
    "desc": "Fast, System One-inspired local AI decisions without text generation. One E4B Tetris snapshot game averaged 33.3 ms per request on an RTX 5090. Open source *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -85392,12 +85394,8 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "boolean",
-    "choice",
-    "score"
-   ],
+   "evidence": "none",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-07"
   },
@@ -111131,7 +111129,9 @@
    ],
    "link_status": "ok",
    "evidence": "mentions",
-   "primitives": [],
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-11-28"
   },
@@ -116601,11 +116601,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-03"
   },
@@ -117732,7 +117730,7 @@
    "discovered": "2026-12-05"
   },
   {
-   "name": "jev-cli",
+   "name": "jev-cli (fiale-plus)",
    "url": "https://github.com/fiale-plus/jev-cli",
    "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -127162,12 +127160,8 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "evidence": "none",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-15"
   },
@@ -130891,8 +130885,7 @@
    "evidence": "mentions",
    "primitives": [
     "choice",
-    "noul",
-    "score"
+    "noul"
    ],
    "extra_links": [],
    "discovered": "2026-12-19"
@@ -130996,6 +130989,182 @@
     "noul",
     "score"
    ],
+   "extra_links": [],
+   "discovered": "2026-12-19"
+  },
+  {
+   "name": "jev-cli (Salv4d)",
+   "url": "https://github.com/Salv4d/jev-cli",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Salv4d/jev-cli",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-19"
+  },
+  {
+   "name": "unridden (OttoOps)",
+   "url": "https://github.com/OttoOps/unridden",
+   "desc": "Fast, System One-inspired local AI decisions without text generation. One E4B Tetris snapshot game averaged 33.3 ms per request on an RTX 5090. Open source *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "OttoOps/unridden",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-19"
+  },
+  {
+   "name": "canvastty-plugin-assistant",
+   "url": "https://github.com/BIackFIame/canvastty-plugin-assistant",
+   "desc": "CanvasTTY plugin (preview): System One (Jev, Laya, Eikos) and Ollama assistant, command review, launch triage *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "BIackFIame/canvastty-plugin-assistant",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-19"
+  },
+  {
+   "name": "jobscout-lite",
+   "url": "https://github.com/HarshitJ1207/jobscout-lite",
+   "desc": "On-demand job search: fetch jobs from public ATS feeds, filter, score with Jev, review. Node, CLI + Claude Code skills *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "HarshitJ1207/jobscout-lite",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-19"
+  },
+  {
+   "name": "plugin-context-guardian",
+   "url": "https://github.com/Vantaloom/plugin-context-guardian",
+   "desc": "Vantaloom \u5b98\u65b9\u4e0a\u4e0b\u6587\u5b88\u62a4\u63d2\u4ef6\uff0c\u652f\u6301 VM \u4e0e Pi \u7684\u4e0a\u4e0b\u6587\u63d0\u9192\u3001\u4e3b\u52a8\u53ca\u81ea\u52a8\u538b\u7f29\u548c VM \u7684 JEV \u91cd\u8bfb\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Vantaloom/plugin-context-guardian",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-19"
+  },
+  {
+   "name": "plugin-vmh",
+   "url": "https://github.com/Vantaloom/plugin-vmh",
+   "desc": "VMH \u5b98\u65b9\u4e91\u7aef\u805a\u5408\u5305 \u2014 \u767b\u5f55 Hub \u540e\u81ea\u52a8\u6302\u8f7d VMH \u6a21\u578b\u805a\u5408\u6e20\u9053\u3001\u4e91\u7aef\u8054\u7f51\u641c\u7d22\u4e0e JEV \u98ce\u9669\u5224\u5b98 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Vantaloom/plugin-vmh",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-19"
+  },
+  {
+   "name": "system-one-model",
+   "url": "https://github.com/bishnu-dutta/system-one-model",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "bishnu-dutta/system-one-model",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-19"
+  },
+  {
+   "name": "connection-scorer",
+   "url": "https://github.com/hdaguerre/connection-scorer",
+   "desc": "Score any LinkedIn contact list against a sender's positioning. Next.js + Jev (TypeSafe.ai) + n8n/Claude *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "hdaguerre/connection-scorer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-19"
+  },
+  {
+   "name": "rift",
+   "url": "https://github.com/jakecyr/rift",
+   "desc": "Faster coding agent that uses Jev for tool decision making and frontier models for reasoning and code generation *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jakecyr/rift",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-19"
+  },
+  {
+   "name": "jev-car-game",
+   "url": "https://github.com/programmerftw/jev-car-game",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "programmerftw/jev-car-game",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-19"
   }
