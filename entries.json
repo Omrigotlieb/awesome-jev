@@ -34833,7 +34833,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "none",
    "primitives": [
     "score"
    ],
@@ -72384,9 +72384,13 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-10-29"
   },
@@ -118497,8 +118501,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-05"
@@ -123838,13 +123842,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-11"
   },
@@ -128264,7 +128264,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "mentions",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-16"
@@ -131282,7 +131282,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "none",
+   "evidence": "strong",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-20"
@@ -131608,6 +131608,262 @@
    ],
    "link_status": "ok",
    "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "jevnav",
+   "url": "https://github.com/dtduc-git/jevnav",
+   "desc": "Page truth for browser agents \u2014 and decisions that replay, test and audit. Jev picks the element, risky actions are gated, every run replays offline in CI *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "dtduc-git/jevnav",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "le-innovate",
+   "url": "https://github.com/strontiumg/le-innovate",
+   "desc": "Solve hard problems with AI agents using 100 distinct analytical roles, primary-source research, adversarial review & independent verification. Drop-in skill for Antigravity, Claude Code, Codex & Cursor \u2014 includes a Rust core (NEON/AVX-512F), Jev decision contract & 30 benchmarks *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "strontiumg/le-innovate",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "DeLLMa-Jev",
+   "url": "https://github.com/EgorFarafonov367578/DeLLMa-Jev",
+   "desc": "Repository for exploring the use of JEV in Delema *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "EgorFarafonov367578/DeLLMa-Jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "pi-omp-pass",
+   "url": "https://github.com/MercuriusDream/pi-omp-pass",
+   "desc": "Stencil Cloud (omp pass) provider extension for pi: OAuth/API-key auth, live model discovery, fast/ultrafast lanes, web search, Jev judges, usage and banked resets *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "MercuriusDream/pi-omp-pass",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "stellar-gufo-decider-lora",
+   "url": "https://github.com/cacan/stellar-gufo-decider-lora",
+   "desc": "Per-request ~11 MB F16 LoRA for Qwen4-35B-A3B on GUFO + zero-dependency SystemOne bridge *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "cacan/stellar-gufo-decider-lora",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "hermes-sys1",
+   "url": "https://github.com/cbmd/hermes-sys1",
+   "desc": "System One implementation to used in slots *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "cbmd/hermes-sys1",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "jevbox",
+   "url": "https://github.com/g-h-miles/jevbox",
+   "desc": "Make and amend drum grooves with Jev. Five kits, four bars, and MIDI export *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "g-h-miles/jevbox",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "lucina-jev",
+   "url": "https://github.com/gvitolocs/lucina-jev",
+   "desc": "Type-safe Jev decision client in Rust with quota breaker and usage logging *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gvitolocs/lucina-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "rog-flow-z13-strix-halo-ai",
+   "url": "https://github.com/kaka86mm/rog-flow-z13-strix-halo-ai",
+   "desc": "ROG Flow Z13 (Strix Halo 128GB, gfx1151 + XDNA2 NPU) Linux tuning, heterogeneous Qwen4/Muse/Jev smart router, libosmos v0.33.0 gfx1151 patchset & PyQt6 Command Center *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "kaka86mm/rog-flow-z13-strix-halo-ai",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "jev-decision-dashboard",
+   "url": "https://github.com/ninestonelee/jev-decision-dashboard",
+   "desc": "JEV \ud310\ub2e8 \ub178\ub4dc A/B \uc2e4\ud5d8 \u00b7 36\uac74 \ud310\uc815 \ube44\uad50 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ninestonelee/jev-decision-dashboard",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "jev-handoff",
+   "url": "https://github.com/notix3333/jev-handoff",
+   "desc": "Jev \u2014 \u043a\u043e\u0433\u0434\u0430 \u0432 \u0447\u0430\u0442\u0435 \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u0430 \u043d\u0443\u0436\u0435\u043d \u043c\u0435\u043d\u0435\u0434\u0436\u0435\u0440? \u041f\u0440\u043e\u0442\u043e\u0442\u0438\u043f \u0438 \u044d\u043a\u0441\u043f\u0435\u0440\u0438\u043c\u0435\u043d\u0442 \u043d\u0430 \u0441\u0438\u043d\u0442\u0435\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u0434\u0438\u0430\u043b\u043e\u0433\u0430\u0445 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "notix3333/jev-handoff",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "antigravity-systemone",
+   "url": "https://github.com/sarayutbit58/antigravity-systemone",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sarayutbit58/antigravity-systemone",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "bev-decisions-pypi",
+   "url": "https://github.com/sathiskumarjothi0-oss/bev-decisions-pypi",
+   "desc": "Beveridge: System One decision models with open weights. Typed yes/no, choice and score decisions with calibrated probabilities, on your own machines. pip install bev-decisions *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sathiskumarjothi0-oss/bev-decisions-pypi",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-20"
+  },
+  {
+   "name": "jev-kube-scheduler",
+   "url": "https://github.com/weiDaXinXin/jev-kube-scheduler",
+   "desc": "A Jev-powered Kubernetes scheduler that replaces traditional scheduling plugins with lightweight AI-driven decisions for GPU workloads *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "weiDaXinXin/jev-kube-scheduler",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
    "primitives": [
     "choice",
     "score"
