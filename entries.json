@@ -52742,7 +52742,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "strong",
    "primitives": [
     "choice",
     "score"
@@ -66659,7 +66659,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "none",
+   "evidence": "mentions",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-25"
@@ -68094,7 +68094,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-10-26"
   },
@@ -72809,7 +72811,9 @@
    ],
    "link_status": "ok",
    "evidence": "mentions",
-   "primitives": [],
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-10-29"
   },
@@ -79073,13 +79077,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "none",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-03"
   },
@@ -92395,11 +92395,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-12"
   },
@@ -93807,8 +93805,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
+   "link_status": "ok",
+   "evidence": "none",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-13"
@@ -123695,8 +123693,11 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [],
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
    "extra_links": [],
    "discovered": "2026-12-11"
   },
@@ -124026,7 +124027,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "none",
+   "evidence": "mentions",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-12"
@@ -128171,7 +128172,7 @@
    "discovered": "2026-12-16"
   },
   {
-   "name": "awesome-jev",
+   "name": "awesome-jev (Awesome-llms-labs)",
    "url": "https://github.com/Awesome-llms-labs/awesome-jev",
    "desc": "Awesome list for Jev \u2014 TypeSafe AI's decision-only System One model: typed decisions (Choice, Score, Noul) with calibrated probabilities. Guides, recipes, runnable examples, honest benchmarks, community projects *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -131701,11 +131702,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-20"
   },
@@ -132778,6 +132777,516 @@
    "desc": "Trading bot with the all new TypeSafe AI's first system one model named as Jev \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
    "repo": "vergeseniorshack/wuefmo",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "jcol",
+   "url": "https://github.com/keltokhy/jcol",
+   "desc": "Apply natural-language codebooks to tables: a CLI and Python API with resumable annotation, exports, and label evaluation *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "keltokhy/jcol",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "JevDive",
+   "url": "https://github.com/DrGekoz/JevDive",
+   "desc": "JevDive - a desktop agent driven by System One decision models through CUA Driver *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "DrGekoz/JevDive",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "topjournal-fig-workflow",
+   "url": "https://github.com/cjnlyr/topjournal-fig-workflow",
+   "desc": "Anti-convergence scientific figure workflow & AI Agent Skill: 5,600 verified CC-BY top-journal figures, 6 composite styles, 3-tier hybrid critic (5ms PyMuPDF + 48d neural net + Visual Jev 4B) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "cjnlyr/topjournal-fig-workflow",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "sable-echo",
+   "url": "https://github.com/derryanna/sable-echo",
+   "desc": "SillyTavern extension: hands-on ban list for repeated phrases and rhetorical patterns, with Jev sensors *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "derryanna/sable-echo",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "ocsyku",
+   "url": "https://github.com/CrossProductionSense/ocsyku",
+   "desc": "JEV/this-that decision loop for Lighter.xyz BTC and ETH perps with a BUY/SELL web blotter \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "CrossProductionSense/ocsyku",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "OmniVideo-Jev_ProjectPage",
+   "url": "https://github.com/Danielxu0208/OmniVideo-Jev_ProjectPage",
+   "desc": "Project page for OmniVideo-Jev: A Fast and Accurate Decision Model for Omni-Modal Video Grounding and Understanding *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Danielxu0208/OmniVideo-Jev_ProjectPage",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "ccwwyg",
+   "url": "https://github.com/Decicliraise/ccwwyg",
+   "desc": "Read-only trading journal and review harness: Jev typed judgments, agent integration, and a reproducible finance benchmark. No orders, no advice. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Decicliraise/ccwwyg",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "jev-cape",
+   "url": "https://github.com/Evan-Moss/jev-cape",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Evan-Moss/jev-cape",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "jtxlhs",
+   "url": "https://github.com/Forcechelocate/jtxlhs",
+   "desc": "Backtest Jev (TypeSafe) as a BUY/SELL/HOLD trader on NQ L10 order-book data \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Forcechelocate/jtxlhs",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "Roadview-JEV",
+   "url": "https://github.com/Fraser233/Roadview-JEV",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Fraser233/Roadview-JEV",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "awesome-jev (Gavinmorran)",
+   "url": "https://github.com/Gavinmorran/awesome-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Gavinmorran/awesome-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "win-cua-mcp",
+   "url": "https://github.com/HanboyLee/win-cua-mcp",
+   "desc": "High-speed, deterministic Windows Computer Use MCP server powered by UIA bulk cache diff, TypeSafe Jev, and hardware Raw Input preemption *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "HanboyLee/win-cua-mcp",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "cxsntd",
+   "url": "https://github.com/HiddenDestroyer/cxsntd",
+   "desc": "JEV-powered market decision bot for stocks, crypto and memes. State in, BUY/SELL/HOLD/AVOID out, paper by default \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "HiddenDestroyer/cxsntd",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "URL-sifter",
+   "url": "https://github.com/RobertKHawley/URL-sifter",
+   "desc": "Cross-browser URL screener powered by TypeSafe Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "RobertKHawley/URL-sifter",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "slop-limiter",
+   "url": "https://github.com/Shikhar2562/slop-limiter",
+   "desc": "slop checking using jev and supabase *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Shikhar2562/slop-limiter",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "SafeLine",
+   "url": "https://github.com/ZJUICSR/SafeLine",
+   "desc": "Safety and securty decision guardrail training using JEV decision model *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ZJUICSR/SafeLine",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "mpsif-fi-jev",
+   "url": "https://github.com/aj4348-eng/mpsif-fi-jev",
+   "desc": "MPSIF Fixed Income: book sync, stop-loss tracker and Fed watch *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "aj4348-eng/mpsif-fi-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "jev-voice",
+   "url": "https://github.com/chickenyoung1019/jev-voice",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "chickenyoung1019/jev-voice",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "A01-Qwen-JEV-Classification",
+   "url": "https://github.com/hlcys/A01-Qwen-JEV-Classification",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "hlcys/A01-Qwen-JEV-Classification",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "Jev",
+   "url": "https://github.com/lujunlin-cn/Jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "lujunlin-cn/Jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "khxxdc",
+   "url": "https://github.com/mixedfoalvoid/khxxdc",
+   "desc": "Multilingual Jev trading dashboard with real-time Kuru and Hyperliquid market data, simulated trading, and model decision guides. Live website: https://jev-trader.com \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "mixedfoalvoid/khxxdc",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "klbjbc",
+   "url": "https://github.com/mixedfoalvoid/klbjbc",
+   "desc": "Polymarket trading bot driven by Jev (TypeSafe AI) via OpenRouter \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "mixedfoalvoid/klbjbc",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "jev-hr-router",
+   "url": "https://github.com/ndowler/jev-hr-router",
+   "desc": "Sorts HR inbox messages with TypeSafe's Jev and sends anything sensitive or unclear to a person *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ndowler/jev-hr-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "HR_Assits",
+   "url": "https://github.com/rajverma-deloitte/HR_Assits",
+   "desc": "AI-powered customer support platform using JEV for intent classification, designed to reduce token usage and response time. Built with React, FastAPI, and SQLite, featuring role-based authentication, historical retrieval, AI replies, and an admin dashboard *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "rajverma-deloitte/HR_Assits",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "food-price-forecast",
+   "url": "https://github.com/ramdhanhdy/food-price-forecast",
+   "desc": "Two-week food price risk in Indonesia: 5,508 forecasts, time-aware backtesting and paired comparisons with Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ramdhanhdy/food-price-forecast",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "jev-checkkit",
+   "url": "https://github.com/s-hiraoku/jev-checkkit",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "s-hiraoku/jev-checkkit",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "hugging-infra-910B-jev",
+   "url": "https://github.com/sicw1111/hugging-infra-910B-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sicw1111/hugging-infra-910B-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "wyjuof",
+   "url": "https://github.com/vergeseniorshack/wyjuof",
+   "desc": "Multilingual Jev trading dashboard with real-time Kuru and Hyperliquid market data, simulated trading, and model decision guides. Live website: https://jev-trader.com \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "vergeseniorshack/wyjuof",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-22"
+  },
+  {
+   "name": "jev-like-Qwen2.5-0.5B-Instruct",
+   "url": "https://github.com/wc3118816/jev-like-Qwen2.5-0.5B-Instruct",
+   "desc": "Jev \u98ce\u683c Qwen2.5-0.5B-Instruct \u5206\u7c7b\u6a21\u578b *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "wc3118816/jev-like-Qwen2.5-0.5B-Instruct",
    "lists": 0,
    "sources": [
     "auto-discovery"
