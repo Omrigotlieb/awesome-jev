@@ -17710,7 +17710,6 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "boolean",
     "choice",
     "noul",
     "score"
@@ -19926,9 +19925,7 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [
-    "noul"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-09-22"
   },
@@ -22277,7 +22274,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice"
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-09-24"
@@ -48836,7 +48833,7 @@
    "discovered": "2026-10-13"
   },
   {
-   "name": "jev-fighter",
+   "name": "jev-fighter (Jose-Sabater)",
    "url": "https://github.com/Jose-Sabater/jev-fighter",
    "desc": "A stick-figure fighting game where AI models fight, and a benchmark of how they decide *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -77248,13 +77245,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-01"
   },
@@ -93931,7 +93924,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "mentions",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-13"
@@ -98126,7 +98119,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "mentions",
    "primitives": [
     "choice",
     "noul",
@@ -113253,12 +113246,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-30"
   },
@@ -134786,7 +134776,7 @@
    "discovered": "2026-12-23"
   },
   {
-   "name": "jev-seo",
+   "name": "jev-seo (AgriciDaniel)",
    "url": "https://github.com/AgriciDaniel/jev-seo",
    "desc": "Live SEO audit for any website from one homepage URL, judged by Jev. PDF, XLSX and Markdown reports *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -135344,6 +135334,375 @@
    "primitives": [
     "boolean",
     "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "jev-creature-forge",
+   "url": "https://github.com/Amine-LG/jev-creature-forge",
+   "desc": "Describe any creature, or only an idea, and it comes alive in 3D. Jev decides what you meant, code builds it *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Amine-LG/jev-creature-forge",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "jev-mario",
+   "url": "https://github.com/4esv/jev-mario",
+   "desc": "TypeSafe Jev plays Super Mario Bros *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "4esv/jev-mario",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "jev-quiz",
+   "url": "https://github.com/found-cake/jev-quiz",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "found-cake/jev-quiz",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "jev-joust",
+   "url": "https://github.com/4esv/jev-joust",
+   "desc": "Two TypeSafe Jevs duel in NES Joust *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "4esv/jev-joust",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "pi-codemode-review",
+   "url": "https://github.com/G0-0000/pi-codemode-review",
+   "desc": "Pre-execution review, deterministic normalization, JEV judging, LLM repair, and guarded call-replay sidecar for Pi codemode scripts *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "G0-0000/pi-codemode-review",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "boolean"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "Presentation-Sensitivity-in-Typed-Decision-Models-for-Subjective-Text-Evaluation",
+   "url": "https://github.com/J10Official/Presentation-Sensitivity-in-Typed-Decision-Models-for-Subjective-Text-Evaluation",
+   "desc": "Audit of presentation effects and biases in Jev, Clef Flash, and Perplexity Decider across humor, helpfulness, and summarization. Includes 702,000 recorded judgments and offline reproduction *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "J10Official/Presentation-Sensitivity-in-Typed-Decision-Models-for-Subjective-Text-Evaluation",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "NotifyMe",
+   "url": "https://github.com/Kartik11082/NotifyMe",
+   "desc": "A Firefox extension that watches public webpages and records when a condition described in natural language becomes true. Each user supplies their own AI provider: local Ollama or the TypeSafe Jev API *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Kartik11082/NotifyMe",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "realtime-dictionary",
+   "url": "https://github.com/RoboCat-ll/realtime-dictionary",
+   "desc": "\u9762\u5411\u804a\u5929\u4e0e\u5916\u8bed\u4f1a\u8bae\u7684 Windows \u5b9e\u65f6\u5b57\u5178\uff1a\u8bc6\u522b\u5bf9\u8bdd\u4e2d\u7684\u4e13\u4e1a\u672f\u8bed\uff0c\u63d0\u4f9b\u53ef\u70b9\u51fb\u9ad8\u4eae\u3001\u4e2d\u6587\u89e3\u91ca\u4e0e\u9012\u5f52\u67e5\u8bcd\uff0c\u5e76\u652f\u6301\u4f1a\u8bae\u5b57\u5e55\u3001\u5386\u53f2\u8bb0\u5f55\u548c\u672c\u5730\u65e5\u7a0b\u63d0\u9192\u3002\u91c7\u7528 OCR\u3001Jev \u8bed\u4e49\u5224\u65ad\u4e0e\u751f\u6210\u5f0f\u6a21\u578b\u534f\u4f5c\uff0c\u7528\u6237\u81ea\u884c\u914d\u7f6e API Key\u3002\u76ee\u524d\u5904\u4e8e Beta \u9636\u6bb5\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "RoboCat-ll/realtime-dictionary",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "dsh-witness",
+   "url": "https://github.com/SSSHHHTTTUUUR/dsh-witness",
+   "desc": "Deterministic verification harness and Rust acceptance kernel for DeepSeek Harness (DSH), with structured checks and optional Jev judging *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "SSSHHHTTTUUUR/dsh-witness",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "lvkuiu",
+   "url": "https://github.com/SeniorOvercome/lvkuiu",
+   "desc": "Rust crypto trading bot that reads the news with Jev: news strategy, order-flow scalper, settlement scoring, backtests, monitoring dashboard \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "SeniorOvercome/lvkuiu",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "JevAssistant-iOS",
+   "url": "https://github.com/fully356/JevAssistant-iOS",
+   "desc": "iOS \u975e\u8d8a\u72f1\u804a\u5929\u56de\u590d\u52a9\u624b\uff1a\u5206\u4eab\u6269\u5c55 / OCR \u91c7\u96c6\u3001Jev \u5224\u65ad\u4e0e\u6392\u5e8f\u3001\u77e5\u8bc6\u5e93\u3001\u514d\u8d39 Apple ID \u53ef\u7528\u7684 App Group \u952e\u76d8\u76f4\u586b *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "fully356/JevAssistant-iOS",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "VectTauri",
+   "url": "https://github.com/ganymede7890-del/VectTauri",
+   "desc": "Cleaned-up fork of Samsli69/VectTauri (long-term memory for TauriTavern/SillyTavern): Jev optional as decision model, vLLM relabeled Custom, StoryArc custom endpoint support *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ganymede7890-del/VectTauri",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "tiny-axe",
+   "url": "https://github.com/hightowerbuilds/tiny-axe",
+   "desc": "A BEAM terminal UI that helps small local models handle code, text and file tasks, with a Jev-style decision layer and crash-safe file operations *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "hightowerbuilds/tiny-axe",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "jev-seo (jalalje)",
+   "url": "https://github.com/jalalje/jev-seo",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jalalje/jev-seo",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "prompt-coach",
+   "url": "https://github.com/sfrieson/prompt-coach",
+   "desc": "Live feedback on agent prompts as you type, judged by TypeSafe's Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sfrieson/prompt-coach",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "rogoff-prompt",
+   "url": "https://github.com/sfrieson/rogoff-prompt",
+   "desc": "Check a Claude goal prompt against a seven-part checklist with TypeSafe's Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sfrieson/rogoff-prompt",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "lemur-language",
+   "url": "https://github.com/shakstzy/lemur-language",
+   "desc": "Watches and listens to lemurs, tracks what they do, and predicts what they do next, using TypeSafe's Jev on video frames and spectrograms *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "shakstzy/lemur-language",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "iron-vow",
+   "url": "https://github.com/snowu/iron-vow",
+   "desc": "Directional 3D melee combat prototype with server-side JEV enemy decisions *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "snowu/iron-vow",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "jev-fighter (snowu)",
+   "url": "https://github.com/snowu/jev-fighter",
+   "desc": "1v1 3D weapon fighter whose AI opponents think with TypeSafe's Jev (prototype) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "snowu/jev-fighter",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "jevcommunity",
+   "url": "https://github.com/syrex1013/jevcommunity",
+   "desc": "Local Jev-compatible System One decision server for Apple Silicon (Kev-0.8B / MLX) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "syrex1013/jevcommunity",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-24"
+  },
+  {
+   "name": "decisions-plugin-agy",
+   "url": "https://github.com/theJingqiZhou/decisions-plugin-agy",
+   "desc": "Antigravity plugin: ask OpenRouter decision models (Jev, GPT-6 Luna Decisions, ...) typed questions with calibrated probabilities *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "theJingqiZhou/decisions-plugin-agy",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-12-24"
