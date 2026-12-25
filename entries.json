@@ -44241,7 +44241,7 @@
    "discovered": "2026-10-09"
   },
   {
-   "name": "jev-clone",
+   "name": "jev-clone (capitaharlock)",
    "url": "https://github.com/capitaharlock/jev-clone",
    "desc": "Open-source Jev clone: a local System One decision model for fast, calibrated, typed decisions with dynamic options, shared-state inference and zero autoregressive decoding. Runs on Apple Silicon and CUDA *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -60458,9 +60458,13 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-10-20"
   },
@@ -72609,11 +72613,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-29"
   },
@@ -90566,7 +90568,7 @@
    "discovered": "2026-11-11"
   },
   {
-   "name": "loom",
+   "name": "loom (yldm-tech)",
    "url": "https://github.com/yldm-tech/loom",
    "desc": "Generate a landing page from one sentence: an LLM writes the copy, Jev makes the judgement calls, code owns the rules *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -109832,9 +109834,13 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-11-27"
   },
@@ -128961,10 +128967,7 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-17"
   },
@@ -133991,7 +133994,9 @@
    ],
    "link_status": "ok",
    "evidence": "mentions",
-   "primitives": [],
+   "primitives": [
+    "choice"
+   ],
    "extra_links": [],
    "discovered": "2026-12-23"
   },
@@ -134840,9 +134845,7 @@
    ],
    "link_status": "ok",
    "evidence": "none",
-   "primitives": [
-    "score"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-24"
   },
@@ -135706,10 +135709,450 @@
    ],
    "extra_links": [],
    "discovered": "2026-12-24"
+  },
+  {
+   "name": "cyber-jev-bench",
+   "url": "https://github.com/inclusionAI/cyber-jev-bench",
+   "desc": "Benchmarking AI decision-making across seven core cybersecurity domains and beyond, with interactive text and vision leaderboards, model comparisons, and offline scoring tools *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "inclusionAI/cyber-jev-bench",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "proofgate",
+   "url": "https://github.com/atharvb7/proofgate",
+   "desc": "ProofGate is a decision engine for live web search that uses SerpApi to discover candidates, an LLM to semantically select the best match, and Jev to verify it against the user's requirements before returning a result *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "atharvb7/proofgate",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "Cognexa",
+   "url": "https://github.com/Premanshu-Kumar/Cognexa",
+   "desc": "Cognexa is a domain-specific Q&A chatbot built to answer questions using a user\u2019s private knowledge base instead of relying only on general model knowledge. It uses Retrieval-Augmented Generation (RAG), embeddings, and document retrieval to provide grounded, source-backed responses, with future JEV-based orchestration planned for smarter, agentic *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Premanshu-Kumar/Cognexa",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "jev-clone (alitrack)",
+   "url": "https://github.com/alitrack/jev-clone",
+   "desc": "Local, contract-compatible System One decision server (typed questions -> calibrated probabilities, zero generation). Independent reimplementation; not affiliated with TypeSafe *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "alitrack/jev-clone",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "loom (yldm-ai)",
+   "url": "https://github.com/yldm-ai/loom",
+   "desc": "Generate a landing page from one sentence: an LLM writes the copy, Jev makes the judgement calls, code owns the rules *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "yldm-ai/loom",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "odev7-refleks-katmani",
+   "url": "https://github.com/Grabesss/odev7-refleks-katmani",
+   "desc": "MYAZ381 \u00d6dev 7 \u2014 BiletRefleks Jev/System One ince karar katman\u0131 MVP *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Grabesss/odev7-refleks-katmani",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "jev-ai-guide",
+   "url": "https://github.com/Jennifer249/jev-ai-guide",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Jennifer249/jev-ai-guide",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "sobisect-replication",
+   "url": "https://github.com/KutayDemiray/sobisect-replication",
+   "desc": "Offline replication package for SOBisect experiments on Defects4J and Live-kBench, with Jev and Clef Flash scores *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "KutayDemiray/sobisect-replication",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "pcyibk",
+   "url": "https://github.com/Spirittocrack/pcyibk",
+   "desc": "Terminal agent for Polymarket BTC Up/Down 5-minute markets that asks the TypeSafe Jev model for UP/DOWN calls; dry-run by default, opt-in fill-or-kill live orders. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Spirittocrack/pcyibk",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "cvpoxy",
+   "url": "https://github.com/Trackergroknit/cvpoxy",
+   "desc": "Crypto screening: quant signals in code (CoinGecko), news judgment via Jev (TypeSafe System One) \u2014 sentiment/catalyst/confirmed, not a trading bot \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Trackergroknit/cvpoxy",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "jev-runway",
+   "url": "https://github.com/camilothomas/jev-runway",
+   "desc": "Project Runway: starter repo for TypeSafe Jev via OpenRouter with a CSV enrichment CLI and interactive prediction web UI *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "camilothomas/jev-runway",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "coink-freeplanfinder",
+   "url": "https://github.com/coinksi/coink-freeplanfinder",
+   "desc": "\u5728\u672c\u673a\u641c\u7d22\u4ea7\u54c1\u514d\u8d39\u989d\u5ea6\uff0c\u5bf9\u6bd4\u5b98\u7f51\u3001\u793e\u533a\u6765\u6e90\u4e0e Jev \u8bc4\u5206\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "coinksi/coink-freeplanfinder",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "onlrys",
+   "url": "https://github.com/feralcloudshaft/onlrys",
+   "desc": "Crypto screening: quant signals in code (CoinGecko), news judgment via Jev (TypeSafe System One) \u2014 sentiment/catalyst/confirmed, not a trading bot \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "feralcloudshaft/onlrys",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "test-check",
+   "url": "https://github.com/gitmoot/test-check",
+   "desc": "Asks JEV whether a code change needs a regression test, a one-off check, or no test (gitmoot/gitmoot#2265) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gitmoot/test-check",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "clef-flash",
+   "url": "https://github.com/irr/clef-flash",
+   "desc": "Local Jev/System One server for Cloudflare/clef-flash \u2014 9B multimodal decision model, one forward pass per request *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "irr/clef-flash",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "s1-irrlab",
+   "url": "https://github.com/irr/s1-irrlab",
+   "desc": "Complexity-routing LLM proxy in Rust: a System One decision model (clef-flash) picks the top or the flash model for every request from OpenAI and Anthropic-compatible API *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "irr/s1-irrlab",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "s1z-irrlab",
+   "url": "https://github.com/irr/s1z-irrlab",
+   "desc": "S1 LLM router in Zig: a System One decision model (clef-flash) picks the top or the flash model for every request from OpenAI and Anthropic-compatible API *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "irr/s1z-irrlab",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "seb-9",
+   "url": "https://github.com/irr/seb-9",
+   "desc": "Local Jev/System One-compatible server for Seb-9B-v2 \u2014 a 9.65B multimodal decision model, one forward pass per question. Text/JSON API and AMD ROCm/Strix Halo supported *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "irr/seb-9",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "aur-diff-check",
+   "url": "https://github.com/kzhrv/aur-diff-check",
+   "desc": "Review AUR and Tangled packaging diffs with Jev through OpenRouter *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "kzhrv/aur-diff-check",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "stopline",
+   "url": "https://github.com/mdabydeen/stopline",
+   "desc": "A decision gate for browser agents: Jev or Laya classifies each proposed action, a policy in code decides whether it runs *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "mdabydeen/stopline",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "wbttqn",
+   "url": "https://github.com/rhythmanbusnips/wbttqn",
+   "desc": "AI-powered stock signals with Buy, Hold, Sell probabilities and severity scores using Olostep and TypeSafe Jev. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "rhythmanbusnips/wbttqn",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "jev-prompt-injection-detect",
+   "url": "https://github.com/thanhauco/jev-prompt-injection-detect",
+   "desc": "Using Jev for prompt injection classification *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "thanhauco/jev-prompt-injection-detect",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "copythat",
+   "url": "https://github.com/vinay3254/copythat",
+   "desc": "Query-aware context selection engine: ranks sources, scores evidence with calibrated Jev decisions, handles conflicts within a retrieval budget *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "vinay3254/copythat",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "kiln",
+   "url": "https://github.com/vkalipat/kiln",
+   "desc": "A terminal harness for research, ideation, and implementation with adaptive model routing and scoped agent teams *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "vkalipat/kiln",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "TypeSafe-AI",
+   "url": "https://github.com/zsd52780/TypeSafe-AI",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "zsd52780/TypeSafe-AI",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
   }
  ],
  "meta": {
-  "audited": "2026-12-24",
+  "audited": "2026-12-25",
   "source_lists": 9,
   "source_list_urls": [
    "[yibie/awesome-jev](https://github.com/yibie/awesome-jev)",
@@ -135724,6 +136167,6 @@
    "[madewithjev.com](https://madewithjev.com) (community directory, cross-referenced)"
   ],
   "method": "Entries merged from the source lists above, deduplicated by normalised URL. Every GitHub repository README fetched directly from raw.githubusercontent.com to check link liveness and Jev evidence. Screenshots captured live in a real browser.",
-  "last_discovery": "2026-12-24"
+  "last_discovery": "2026-12-25"
  }
 }
