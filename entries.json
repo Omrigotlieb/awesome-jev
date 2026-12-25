@@ -114492,9 +114492,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice",
-    "noul",
-    "score"
+    "noul"
    ],
    "extra_links": [],
    "discovered": "2026-12-02"
@@ -132871,8 +132869,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
@@ -135424,7 +135422,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "strong",
    "primitives": [
     "boolean"
    ],
@@ -135562,7 +135560,9 @@
    ],
    "link_status": "ok",
    "evidence": "none",
-   "primitives": [],
+   "primitives": [
+    "choice"
+   ],
    "extra_links": [],
    "discovered": "2026-12-24"
   },
@@ -136145,6 +136145,222 @@
    "primitives": [
     "choice",
     "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "Vue3_WUT_RAG",
+   "url": "https://github.com/L123121/Vue3_WUT_RAG",
+   "desc": "\u6b66\u7406\u5c0f\u7cbe\u7075\uff1a\u9762\u5411\u6b66\u6c49\u7406\u5de5\u5927\u5b66\u6821\u56ed\u573a\u666f\u7684\u5168\u6808 AI \u52a9\u624b\u3002Vue 3 + Pinia + Express + Qdrant + MySQL\uff08\u77e5\u8bc6\u5e93\u952e\u503c\u5b58 SQLite\uff09\uff0cJEV \u7ed3\u6784\u5316\u51b3\u7b56\u4e09\u6863\u8def\u7531\uff08\u5f71\u5b50/\u7070\u5ea6/\u5f3a\u5236\uff09\u5728\u5bf9\u8bdd\u3001RAG \u68c0\u7d22\u4e0e Agent \u5de5\u5177\u8c03\u7528\u95f4\u81ea\u52a8\u5206\u6d41\uff0cSSE \u6d41\u5f0f\u8fd4\u56de\u56de\u7b54\u3001\u6765\u6e90\u5f15\u7528\u4e0e\u6267\u884c\u8f68\u8ff9\u3002\u672c\u5730 ONNX BGE \u5411\u91cf\u4e0e\u91cd\u6392\uff08\u9664\u751f\u6210\u5916\u96f6\u6a21\u578b API\uff09\uff0c\u53d7\u63a7 Schema \u77e5\u8bc6\u56fe\u8c31 + \u4e09\u6001\u95f8\u95e8\u63a5\u5165 RAG \u4e3b\u94fe\u8def\uff0c\u542b\u6821\u56ed\u767e\u79d1\u3001\u6587\u4ef6 OCR\u3001\u8bed\u97f3\u4ea4\u4e92\u4e0e RAGAS/LLM-as-judge \u8bc4\u6d4b\u95ed\u73af\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "L123121/Vue3_WUT_RAG",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "Jev-as-a-Decision-Layer",
+   "url": "https://github.com/To-Data-Beyond/Jev-as-a-Decision-Layer",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "To-Data-Beyond/Jev-as-a-Decision-Layer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "CNA",
+   "url": "https://github.com/Dwemer-Dynamics/CNA",
+   "desc": "1:1 1979 SPI Campaign for North Africa (1940-43) tabletop wargame simulation with 3-round AI War Council, fast JEV stage decision models, and 1979 Operations Room UI for DwemerDistro *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Dwemer-Dynamics/CNA",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "jev-ai-resource",
+   "url": "https://github.com/Jennifer249/jev-ai-resource",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Jennifer249/jev-ai-resource",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "Arena-Jev-vs-Laya",
+   "url": "https://github.com/alexandresm0581-ux/Arena-Jev-vs-Laya",
+   "desc": "Simulador did\u00e1tico: a not\u00edcia \u00e9 **Fake ou Verdadeira**? Mesmo texto, dois modelos, 3 tentativas de an\u00e1lise para cada um *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "alexandresm0581-ux/Arena-Jev-vs-Laya",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "jev-color-canvas",
+   "url": "https://github.com/ezequielcutin/jev-color-canvas",
+   "desc": "Type a word, get a proportional color canvas driven by Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ezequielcutin/jev-color-canvas",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "00.Decision_Router",
+   "url": "https://github.com/gary3207/00.Decision_Router",
+   "desc": "Hermes decision-router plugin: per-task model and effort choice through a decision API (TypeSafe Jev) over user-allowed models *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gary3207/00.Decision_Router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "agent-guard-jev",
+   "url": "https://github.com/jblack541-sketch/agent-guard-jev",
+   "desc": "Open-source Jev-style structured probabilistic AI-agent safety classifier hardened against counterfeit-policy attacks, with a 50-case adversarial benchmark *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jblack541-sketch/agent-guard-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "laya-systemone",
+   "url": "https://github.com/kleinpanic/laya-systemone",
+   "desc": "A 0.44B model that answers typed questions about a text with calibrated probabilities: training code, scorers and results *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "kleinpanic/laya-systemone",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "decide-cli",
+   "url": "https://github.com/kongenpei/decide-cli",
+   "desc": "Fast, structured probabilistic decision CLI for System One APIs *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "kongenpei/decide-cli",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "mm3",
+   "url": "https://github.com/mvp-scale/mm3",
+   "desc": "The memory and decision layer for coding agents. Knows in ~20 ms, learns in ~500 ms, every answer citable. Tested to 100,000 runs. Claude Code plugin and CLI. Open source *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "mvp-scale/mm3",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-25"
+  },
+  {
+   "name": "jev-exploration",
+   "url": "https://github.com/pravinrajah14/jev-exploration",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "pravinrajah14/jev-exploration",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
     "score"
    ],
    "extra_links": [],
