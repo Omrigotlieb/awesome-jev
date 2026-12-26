@@ -9457,7 +9457,7 @@
    "extra_links": []
   },
   {
-   "name": "pi-jev-compact",
+   "name": "pi-jev-compact (ilkerulusoy)",
    "url": "https://github.com/ilkerulusoy/pi-jev-compact",
    "desc": "Selective, verbatim context compaction for Pi using Jev model",
    "category": "context-compaction",
@@ -40523,7 +40523,7 @@
    "discovered": "2026-10-07"
   },
   {
-   "name": "Codex-Decision",
+   "name": "Codex-Decision (PhilippElhaus)",
    "url": "https://github.com/PhilippElhaus/Codex-Decision",
    "desc": "Local Codex tool-output filtering with OpenAI Decisions by default and optional TypeSafe Jev support *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -124065,7 +124065,7 @@
    "discovered": "2026-12-12"
   },
   {
-   "name": "Jev-Router",
+   "name": "Jev-Router (haebich)",
    "url": "https://github.com/haebich/Jev-Router",
    "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -130122,7 +130122,7 @@
    "discovered": "2026-12-18"
   },
   {
-   "name": "model-tools",
+   "name": "model-tools (elricfd)",
    "url": "https://github.com/elricfd/model-tools",
    "desc": "Claude tooling: claude-pressure, sci-hub-mcp-server, jev-routing *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -130131,8 +130131,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-18"
@@ -136718,6 +136718,284 @@
    ],
    "link_status": "ok",
    "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "Codex-Decision (elhaus-tools)",
+   "url": "https://github.com/elhaus-tools/Codex-Decision",
+   "desc": "Local Codex tool-output filtering with OpenAI Decisions by default and optional TypeSafe Jev support *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "elhaus-tools/Codex-Decision",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "gigo-jev-probe",
+   "url": "https://github.com/besanson/gigo-jev-probe",
+   "desc": "Probabilistic Sensing, Deterministic Authority: Admitting Model-Produced Observations into Sufficiency-Checked Governance Contracts *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "besanson/gigo-jev-probe",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "hermes-jev-context-engine",
+   "url": "https://github.com/dryob/hermes-jev-context-engine",
+   "desc": "Lossless context compaction for Hermes Agent via the TypeSafe/Jev API \u2014 deletes or truncates stale tool calls instead of summarising. Python port of tamaratran/fast-jev-compaction *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "dryob/hermes-jev-context-engine",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "jev-router (TokenRhythm)",
+   "url": "https://github.com/TokenRhythm/jev-router",
+   "desc": "Intelligent model routing for AI harnesses with TokenRhythm NeoHorse-Jev-4B. TypeScript SDK and DeepSeek Harness plugin *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "TokenRhythm/jev-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "model-tools (elric)",
+   "url": "https://github.com/elric/model-tools",
+   "desc": "Claude tooling: claude-pressure, sci-hub-mcp-server, jev-routing *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "elric/model-tools",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "pi-agent-review",
+   "url": "https://github.com/everettmorgan/pi-agent-review",
+   "desc": "Two-way permission autopilot & secret-leak firewall for Pi: Claude Code-style allow/ask/deny inline approvals, persistent rules, native Jev/LLM review, and multimodal tool-output DLP *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "everettmorgan/pi-agent-review",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "super-mario-jev-test",
+   "url": "https://github.com/liuyang19900520/super-mario-jev-test",
+   "desc": "Clean-room Pygame Level 1-1 platformer piloted by 100% free local Jev / System One fast decision models (Ollama tev1:0.8b + bundled MLP, Structured + Pure-RGB Vision Box modes) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "liuyang19900520/super-mario-jev-test",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "pi-jev-compact (maccagnit)",
+   "url": "https://github.com/maccagnit/pi-jev-compact",
+   "desc": "Pi package: bounded Jev-assisted compaction with full history recall, plus a repeated tool-failure guard *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "maccagnit/pi-jev-compact",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "madoumaki",
+   "url": "https://github.com/madousho-ai/madoumaki",
+   "desc": "A low-code bot framework for Telegram groups: wire nodes into blueprints to handle messages, joins and join requests, with LLM decisions and a per-group KV store. Self-hosted. \uff5c \u9762\u5411 Telegram \u7fa4\u7684\u4f4e\u4ee3\u7801 bot \u6846\u67b6\uff0c\u7528\u84dd\u56fe\u5904\u7406\u6d88\u606f\u3001\u5165\u7fa4\u548c\u5165\u7fa4\u7533\u8bf7\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "madousho-ai/madoumaki",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "jev-polyglot",
+   "url": "https://github.com/md-augustolinhares/jev-polyglot",
+   "desc": "Does Jev speak Portuguese? Paired PT-BR vs English evaluation of TypeSafe Jev (jev-1.16.0) on agent decision tasks, with a label-language crossover. Bilingual README and method, open data *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "md-augustolinhares/jev-polyglot",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "kost-compass",
+   "url": "https://github.com/ramdhanhdy/kost-compass",
+   "desc": "Evidence-first, multi-source kost discovery with geospatial ranking and TypeSafe Jev classifiers *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ramdhanhdy/kost-compass",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "neon-ai-gateway-proxy-redaction-guardrails",
+   "url": "https://github.com/rishi-raj-jain/neon-ai-gateway-proxy-redaction-guardrails",
+   "desc": "Neon AI Gateway proxy on Neon Functions that redacts personal data and blocks secrets with Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "rishi-raj-jain/neon-ai-gateway-proxy-redaction-guardrails",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "tcxJev",
+   "url": "https://github.com/tettou771/tcxJev",
+   "desc": "TrussC addon for TYPESAFE AI Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "tettou771/tcxJev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "jev-feedback-classifier",
+   "url": "https://github.com/vishaljain987/jev-feedback-classifier",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "vishaljain987/jev-feedback-classifier",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "signal-sift",
+   "url": "https://github.com/wangjomes2-del/signal-sift",
+   "desc": "Collect from RSS, Hacker News and GitHub releases, dedupe, score with AI (Cloudflare Workers AI / TypeSafe Jev / keywords), and emit a Markdown briefing. Zero dependencies *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "wangjomes2-del/signal-sift",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "jev",
+   "url": "https://github.com/zhangzhaorui21/jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "zhangzhaorui21/jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-26"
