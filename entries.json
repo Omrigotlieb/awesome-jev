@@ -50699,8 +50699,10 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "none",
-   "primitives": [],
+   "evidence": "strong",
+   "primitives": [
+    "boolean"
+   ],
    "extra_links": [],
    "discovered": "2026-10-14"
   },
@@ -54931,7 +54933,7 @@
    "discovered": "2026-10-17"
   },
   {
-   "name": "bango-600m-nar",
+   "name": "bango-600m-nar (doggydon007)",
    "url": "https://github.com/doggydon007/bango-600m-nar",
    "desc": "Bango-600M-NAR: a 0.6B non-autoregressive decision model for typed 3-option decisions, with calibrated probabilities in a single forward pass *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -67693,7 +67695,6 @@
    "link_status": "ok",
    "evidence": "mentions",
    "primitives": [
-    "choice",
     "score"
    ],
    "extra_links": [],
@@ -92375,9 +92376,11 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
    "extra_links": [],
    "discovered": "2026-11-12"
   },
@@ -110059,7 +110062,7 @@
    "discovered": "2026-11-27"
   },
   {
-   "name": "laya-vs-jev",
+   "name": "laya-vs-jev (jupiutrera)",
    "url": "https://github.com/jupiutrera/laya-vs-jev",
    "desc": "Si una IA dice estar segura al 90 %, \u00bfacierta 9 de cada 10? Laya y Jev medidos con typed-decisions, contado en pixel art *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -115588,13 +115591,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-02"
   },
@@ -124059,12 +124058,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-12"
   },
@@ -134011,6 +134007,7 @@
    "link_status": "ok",
    "evidence": "mentions",
    "primitives": [
+    "choice",
     "score"
    ],
    "extra_links": [],
@@ -135073,12 +135070,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-24"
   },
@@ -135295,7 +135289,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "none",
+   "evidence": "strong",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-24"
@@ -136365,10 +136359,372 @@
    ],
    "extra_links": [],
    "discovered": "2026-12-25"
+  },
+  {
+   "name": "bango-600m-nar (subbit-labs)",
+   "url": "https://github.com/subbit-labs/bango-600m-nar",
+   "desc": "Bango-600M-NAR: a 0.6B non-autoregressive decision model for typed 3-option decisions, with calibrated probabilities in a single forward pass *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "subbit-labs/bango-600m-nar",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "jev-gemini-comparision-with-adk",
+   "url": "https://github.com/duke7able/jev-gemini-comparision-with-adk",
+   "desc": "Hands-on demos exploring Jev decision models, intelligent multi-agent routing with Google ADK, dynamic Gemini model selection, and live Jev vs Gemini benchmarks for latency, token consumption and cost. Built for DevFest *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "duke7able/jev-gemini-comparision-with-adk",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "copper-harness",
+   "url": "https://github.com/CopperConsulting/copper-harness",
+   "desc": "Harness of harnesses: one-shot prompts to Hermes, OpenCode, Kilo Code, Claude Code, Codex, Aider, Goose + OpenAI-compatible APIs, routed/scored by TypeSafe JEV *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "CopperConsulting/copper-harness",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "xnoiva",
+   "url": "https://github.com/CrossProductionSense/xnoiva",
+   "desc": "Four AI paper-trading bots racing on Jev (TypeSafe AI). Jev places the orders. Fork of imikerussell/beebots. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "CrossProductionSense/xnoiva",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "game-coach",
+   "url": "https://github.com/JoelLewis/game-coach",
+   "desc": "Browser chess coach on Cloudflare: Stockfish owns truth, Jev owns judgment *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "JoelLewis/game-coach",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "decision-router",
+   "url": "https://github.com/MizuRyu/decision-router",
+   "desc": "Zero-dependency TypeScript thin client and CLI for Decisions APIs across Google, Vertex AI, OpenAI, TypeSafe, OpenRouter, and Ollaya *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "MizuRyu/decision-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "hl-ladder",
+   "url": "https://github.com/SMatyi111/hl-ladder",
+   "desc": "Hyperliquid liquidation ladder in your terminal, with ladder-aware order placement *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "SMatyi111/hl-ladder",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "jev-lattice",
+   "url": "https://github.com/SuperInstance/jev-lattice",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "SuperInstance/jev-lattice",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "plzsjz",
+   "url": "https://github.com/UltraNecromancer/plzsjz",
+   "desc": "Self-rewriting Solana trade-test bot (von/System One decision loop + Jupiter + public experiment log) \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "UltraNecromancer/plzsjz",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "form-autofill-jev",
+   "url": "https://github.com/aikiyy/form-autofill-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "aikiyy/form-autofill-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "open-jev-decision-llm",
+   "url": "https://github.com/alpeshrocks/open-jev-decision-llm",
+   "desc": "Prefill-only permutation-invariant System-1 Decision LLM with Reinforcement Learning for Calibrated Decisions (RLCD) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "alpeshrocks/open-jev-decision-llm",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "jev-llm-compare",
+   "url": "https://github.com/ashutoshpandey/jev-llm-compare",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ashutoshpandey/jev-llm-compare",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "shiguang-album",
+   "url": "https://github.com/clementzhang29/shiguang-album",
+   "desc": "\u76f8\u518c\u62fe\u5149\uff1aMac \u672c\u673a\u7f51\u9875\u76f8\u518c\u6574\u7406\uff0cJev \u521d\u7b5b\u3001\u5927\u6a21\u578b\u590d\u6838\u3001\u81ea\u7136\u8bed\u8a00\u68c0\u7d22\u4e0e Apple Photos \u76f8\u7c3f\u540c\u6b65\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "clementzhang29/shiguang-album",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "laya-vs-jev (codingpipeline)",
+   "url": "https://github.com/codingpipeline/laya-vs-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "codingpipeline/laya-vs-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "JevArrOperator",
+   "url": "https://github.com/grdnkln/JevArrOperator",
+   "desc": "Jev AI powered operator of Sonarr and Radarr *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "grdnkln/JevArrOperator",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "soycre",
+   "url": "https://github.com/nadirblazesoar/soycre",
+   "desc": "Autonomous crypto signal-trading engine for AI agents: chat intel -> Jev judgment -> Bankr execution -> public alpha broadcast. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "nadirblazesoar/soycre",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "wouxea",
+   "url": "https://github.com/rhythmanbusnips/wouxea",
+   "desc": "An autonomous AI crypto trading floor: agents hold desk meetings, argue the tape, and place paper trades on live prices. Jev decides, llama3.1:8b speaks. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "rhythmanbusnips/wouxea",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "jev-spark-win-teacher-node",
+   "url": "https://github.com/tonicatOWO/jev-spark-win-teacher-node",
+   "desc": "Windows Docker six-label teacher node for jev-spark *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "tonicatOWO/jev-spark-win-teacher-node",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "AF-JEV",
+   "url": "https://github.com/yangliuav/AF-JEV",
+   "desc": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills (arXiv:2612.38166) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "yangliuav/AF-JEV",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-26"
+  },
+  {
+   "name": "jev-chat-deepseek",
+   "url": "https://github.com/zhengzhi123/jev-chat-deepseek",
+   "desc": "Jev \u804a\u5929\u52a9\u624b DeepSeek \u7248\uff1a\u5fae\u4fe1/QQ \u81ea\u52a8\u91c7\u96c6\u804a\u5929\u5185\u5bb9\uff0cDeepSeek \u751f\u6210\u4e09\u6761\u56de\u590d\u5efa\u8bae\uff0c\u652f\u6301\u4eba\u7269\u8bb0\u5fc6\u3001\u624b\u52a8\u751f\u6210\u4e0e\u7528\u91cf\u7edf\u8ba1\uff08\u57fa\u4e8e jev-chat-windows \u6539\u9020\uff09 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "zhengzhi123/jev-chat-deepseek",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-26"
   }
  ],
  "meta": {
-  "audited": "2026-12-25",
+  "audited": "2026-12-26",
   "source_lists": 9,
   "source_list_urls": [
    "[yibie/awesome-jev](https://github.com/yibie/awesome-jev)",
@@ -136383,6 +136739,6 @@
    "[madewithjev.com](https://madewithjev.com) (community directory, cross-referenced)"
   ],
   "method": "Entries merged from the source lists above, deduplicated by normalised URL. Every GitHub repository README fetched directly from raw.githubusercontent.com to check link liveness and Jev evidence. Screenshots captured live in a real browser.",
-  "last_discovery": "2026-12-25"
+  "last_discovery": "2026-12-26"
  }
 }
