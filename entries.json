@@ -14090,7 +14090,7 @@
    "extra_links": []
   },
   {
-   "name": "huncho",
+   "name": "huncho (edgardcham)",
    "url": "https://github.com/edgardcham/huncho",
    "desc": "TypeScript ecosystem: dependency-free SDK that turns Jev `Noul`, `Choice` and `Score` answers into named decisions with `enter`/`exit` thresholds (hysteresis), nested decision trees settled in one call, a JSONL journal, replay of a threshold change over recorded answers with no inference, and Brier/reliability calibration, over TypeSafe direct, OpenRouter or Vercel AI Gateway",
    "category": "sdks-integrations",
@@ -54235,6 +54235,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
+    "choice",
     "score"
    ],
    "extra_links": [],
@@ -67200,8 +67201,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-25"
@@ -122274,7 +122275,8 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice"
+    "choice",
+    "noul"
    ],
    "extra_links": [],
    "discovered": "2026-12-10"
@@ -135544,11 +135546,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "none",
-   "primitives": [
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-24"
   },
@@ -137334,7 +137334,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "none",
    "primitives": [
     "noul"
    ],
@@ -137351,10 +137351,192 @@
    "sources": [
     "auto-discovery"
    ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "x-vagueness-signal",
+   "url": "https://github.com/AlJ95/x-vagueness-signal",
+   "desc": "Firefox extension for classifying X posts as vague or not vague with TypeSafe Jev via OpenRouter *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "AlJ95/x-vagueness-signal",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "boolean"
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "veda",
+   "url": "https://github.com/Sravanjangam/veda",
+   "desc": "VEDA is a parallel System One decision model for tool selection and workflow routing in AI agents *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Sravanjangam/veda",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "jev-deprem",
+   "url": "https://github.com/brnalprn/jev-deprem",
+   "desc": "\u00c7evrim d\u0131\u015f\u0131 deprem mesaj\u0131 triyaj\u0131: s\u0131n\u0131fland\u0131rma, karar politikas\u0131, g\u00f6n\u00fcll\u00fclerden \u00f6\u011frenme, ekip \u00f6nerisi (T\u00dcB\u0130TAK 2204-A) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "brnalprn/jev-deprem",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "ReForest",
+   "url": "https://github.com/busra-nur-yuksel/ReForest",
+   "desc": "AI-powered collaborative reforestation canvas using JEV / System One *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "busra-nur-yuksel/ReForest",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "jev-kimi-exam",
+   "url": "https://github.com/chihyu-wang-tsmc/jev-kimi-exam",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "chihyu-wang-tsmc/jev-kimi-exam",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "langchain-course-jev",
+   "url": "https://github.com/djokhar05/langchain-course-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "djokhar05/langchain-course-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "huncho (grafuls)",
+   "url": "https://github.com/grafuls/huncho",
+   "desc": "Portable Rust serving engine for System One decision models with calibrated probabilities *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "grafuls/huncho",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "Krapao_sdm_v1",
+   "url": "https://github.com/maemon-noob/Krapao_sdm_v1",
+   "desc": "Krapao SDM v1 \u2014 a Jev-style decision router: context + question + 2-50 choices in, one strict pick out, one dispatch *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "maemon-noob/Krapao_sdm_v1",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "jev-client",
+   "url": "https://github.com/maokomioko/jev-client",
+   "desc": "Ruby client for TypeSafe Jev evaluations *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "maokomioko/jev-client",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "jev-sidecar",
+   "url": "https://github.com/trinhhaox/jev-sidecar",
+   "desc": "Unified Jev System-One MCP Sidecar for Antigravity & Claude Code: routing, planning, mixed primitives & verbatim compaction | Tr\u1ee3 l\u00fd MCP Sidecar ch\u1ea1y Jev \u0111\u1ecbnh tuy\u1ebfn & n\u00e9n ng\u1eef c\u1ea3nh nguy\u00ean v\u0103n *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "trinhhaox/jev-sidecar",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-12-27"
