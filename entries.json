@@ -52880,11 +52880,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-15"
   },
@@ -62783,11 +62781,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-22"
   },
@@ -66316,7 +66312,6 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice",
     "score"
    ],
    "extra_links": [],
@@ -80456,7 +80451,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "none",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-04"
@@ -107062,7 +107057,7 @@
    "discovered": "2026-11-24"
   },
   {
-   "name": "typesafe-go",
+   "name": "typesafe-go (northpolesec)",
    "url": "https://github.com/northpolesec/typesafe-go",
    "desc": "Go client for the TypeSafe AI System One API *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -135326,10 +135321,7 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [
-    "boolean",
-    "noul"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-24"
   },
@@ -136961,7 +136953,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "strong",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-26"
@@ -136985,7 +136977,7 @@
    "discovered": "2026-12-26"
   },
   {
-   "name": "jev",
+   "name": "jev (zhangzhaorui21)",
    "url": "https://github.com/zhangzhaorui21/jev",
    "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -136999,10 +136991,377 @@
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-26"
+  },
+  {
+   "name": "context-shield",
+   "url": "https://github.com/bojieli/context-shield",
+   "desc": "Screen tool output and subagent replies in Codex CLI and Claude Code with TypeSafe Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "bojieli/context-shield",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "relay",
+   "url": "https://github.com/anchorshell/relay",
+   "desc": "Fast. Flexible. Intuitive. Built for agents \u2014 and the people behind them. One API. 100+ LLM providers. System One Ready. Smarter routing, queue-first scheduling, limits & pacing, guardrails, cost tracking, and realtime visibility *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "anchorshell/relay",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "jevmory",
+   "url": "https://github.com/romiluz13/jevmory",
+   "desc": "Coding-agent memory where every fact is a verbatim quote graded by TypeSafe Jev's calibrated confidence. Local-first, SQLite receipts, zero dependencies *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "romiluz13/jevmory",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "typesafe-go (stacklok)",
+   "url": "https://github.com/stacklok/typesafe-go",
+   "desc": "A security-focused, idiomatic Go client for TypeSafe\u2019s System One API. Community-maintained; not an official TypeSafe SDK *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "stacklok/typesafe-go",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "chess-harness-jev",
+   "url": "https://github.com/AntimatterReactor/chess-harness-jev",
+   "desc": "Lichess chess bot in C that picks each move with one TypeSafe Jev request *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "AntimatterReactor/chess-harness-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "mrvjma",
+   "url": "https://github.com/ButterflyDive/mrvjma",
+   "desc": "Multi-agent AI trading-research desk: Grok macro/news/chart researchers + JEV portfolio manager & risk desk, Telegram YES/NO/LATE approval, fixed-dollar risk, prompt-injection defence. Paper by defaul \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ButterflyDive/mrvjma",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "joprbh",
+   "url": "https://github.com/HiddenDestroyer/joprbh",
+   "desc": "JEV Decision is a live demo that turns market data into structured decisions. It pulls real-time prices, valuation ratios and sector context, then runs a 20-question against TypeSafe Jev model to scor \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "HiddenDestroyer/joprbh",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "branch-match-lab",
+   "url": "https://github.com/Jiro227097/branch-match-lab",
+   "desc": "Japanese branch matching on synthetic records. Measure false merges, compare review policies and optionally score ambiguous pairs with TypeSafe Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Jiro227097/branch-match-lab",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "free-decision-router",
+   "url": "https://github.com/Mr-Destructive/free-decision-router",
+   "desc": "Free, key-less Jev/Clef-compatible decision API router with a self-updating provider registry *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Mr-Destructive/free-decision-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "llm-vs-jev-blog",
+   "url": "https://github.com/PandeyRahul/llm-vs-jev-blog",
+   "desc": "Code for my Medium post: local LLMs vs free zero-shot classifiers (judges that can't write) on 20 support tickets *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "PandeyRahul/llm-vs-jev-blog",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "nrojny",
+   "url": "https://github.com/huntersenseirope/nrojny",
+   "desc": "JEV-27B-Desktop local GGUF runner and Q4/Q8 VRAM quant planner for JEV 27B instruct and vision-language sessions via Ollama. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "huntersenseirope/nrojny",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "jev-mentalbench-study",
+   "url": "https://github.com/jcbritton23/jev-mentalbench-study",
+   "desc": "I tested whether Jev, an early general-purpose AI decision model, could make large-scale mental health research more affordable. I ran 49,500 classifications for about $17 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jcbritton23/jev-mentalbench-study",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "GlowTime",
+   "url": "https://github.com/lohitcode/GlowTime",
+   "desc": "Native macOS menu bar app and CLI for WiZ lighting, Jev text requests, and a custom focus timer. Built with Blood and SwiftUI *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "lohitcode/GlowTime",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "jev-preflight",
+   "url": "https://github.com/pingmurder/jev-preflight",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "pingmurder/jev-preflight",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "scaramucci-jev",
+   "url": "https://github.com/quinnjr/scaramucci-jev",
+   "desc": "Is this date range X Scaramuccis long? A zero-dependency ES module + CLI that asks the TypeSafe Jev decision model to settle it *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "quinnjr/scaramucci-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "party-prompt",
+   "url": "https://github.com/san81/party-prompt",
+   "desc": "A Guessing game in a party setup using the latest Jev Model *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "san81/party-prompt",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "systemone-organizer",
+   "url": "https://github.com/technicool/systemone-organizer",
+   "desc": "Group various skills into related categories using AI. (We are using System Type One models) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "technicool/systemone-organizer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "jev (vilinski)",
+   "url": "https://github.com/vilinski/jev",
+   "desc": "Use decision models from a Rust CLI without writing REST requests for each provider. Get typed answers as JSON *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "vilinski/jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "walsy-system1",
+   "url": "https://github.com/walsykerem/walsy-system1",
+   "desc": "npx walsy-system1 \u2014 Go/MCP proxy and loopback dashboard with explicit System One (advisory / enforcing) gating, multi-provider routing, and metadata-only audit trails *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "walsykerem/walsy-system1",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
+  },
+  {
+   "name": "herdr-zeroshot-old",
+   "url": "https://github.com/zeroshotordie/herdr-zeroshot-old",
+   "desc": "One shot. Right agent, right model, right effort. Smart multi-agent launcher & Jev router mod for Herdr *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "zeroshotordie/herdr-zeroshot-old",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-27"
   }
  ],
  "meta": {
-  "audited": "2026-12-26",
+  "audited": "2026-12-27",
   "source_lists": 9,
   "source_list_urls": [
    "[yibie/awesome-jev](https://github.com/yibie/awesome-jev)",
@@ -137017,6 +137376,6 @@
    "[madewithjev.com](https://madewithjev.com) (community directory, cross-referenced)"
   ],
   "method": "Entries merged from the source lists above, deduplicated by normalised URL. Every GitHub repository README fetched directly from raw.githubusercontent.com to check link liveness and Jev evidence. Screenshots captured live in a real browser.",
-  "last_discovery": "2026-12-26"
+  "last_discovery": "2026-12-27"
  }
 }
