@@ -20300,6 +20300,7 @@
    "evidence": "strong",
    "primitives": [
     "choice",
+    "noul",
     "score"
    ],
    "extra_links": [],
@@ -24160,13 +24161,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-09-25"
   },
@@ -65428,10 +65425,7 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-24"
   },
@@ -85520,12 +85514,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-07"
   },
@@ -88174,9 +88165,6 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "boolean",
-    "choice",
-    "noul",
     "score"
    ],
    "extra_links": [],
@@ -88927,12 +88915,8 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "evidence": "none",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-10"
   },
@@ -104443,7 +104427,7 @@
    "discovered": "2026-11-22"
   },
   {
-   "name": "voice-browser",
+   "name": "voice-browser (emoubarak)",
    "url": "https://github.com/emoubarak/voice-browser",
    "desc": "Talk to your browser: Claude plans the command, Jev carries it out in your own Chromium profile. A side-panel extension with no chrome.debugger and no remote-debugging port *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -109198,7 +109182,7 @@
    "discovered": "2026-11-26"
   },
   {
-   "name": "jev-claude-router",
+   "name": "jev-claude-router (tranminh1236)",
    "url": "https://github.com/tranminh1236/jev-claude-router",
    "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -110580,10 +110564,9 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "mentions",
    "primitives": [
     "choice",
-    "noul",
     "score"
    ],
    "extra_links": [],
@@ -113686,13 +113669,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-01"
   },
@@ -118441,7 +118420,7 @@
    "discovered": "2026-12-05"
   },
   {
-   "name": "jev-bridge",
+   "name": "jev-bridge (yashwanth941v)",
    "url": "https://github.com/yashwanth941v/jev-bridge",
    "desc": "Jev drives the browser, your LLM verifies, your agent takes over. Fast, cheap, verified web tasks *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -126418,8 +126397,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-15"
@@ -132118,13 +132097,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-21"
   },
@@ -132310,8 +132285,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
@@ -132556,8 +132531,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
@@ -132683,8 +132658,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
@@ -132828,12 +132803,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
   },
@@ -132897,8 +132869,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
@@ -132968,8 +132940,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
@@ -133230,8 +133202,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
@@ -133418,13 +133390,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
   },
@@ -133524,13 +133492,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
   },
@@ -133544,8 +133508,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
@@ -133628,13 +133592,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "boolean",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
   },
@@ -133667,11 +133627,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
   },
@@ -133807,8 +133765,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-23"
@@ -133823,13 +133781,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "boolean",
-    "choice",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-23"
   },
@@ -133843,8 +133797,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-23"
@@ -134056,13 +134010,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-23"
   },
@@ -134076,11 +134026,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-23"
   },
@@ -134372,11 +134320,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-23"
   },
@@ -134406,8 +134352,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-23"
@@ -134422,8 +134368,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-23"
@@ -134510,8 +134456,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-23"
@@ -134646,8 +134592,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-23"
@@ -134662,12 +134608,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-23"
   },
@@ -134719,8 +134662,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-23"
@@ -134801,12 +134744,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-24"
   },
@@ -134870,8 +134810,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-24"
@@ -135016,8 +134956,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-24"
@@ -135082,12 +135022,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-24"
   },
@@ -135120,13 +135057,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-24"
   },
@@ -135140,13 +135073,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-24"
   },
@@ -135160,11 +135089,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-24"
   },
@@ -135236,8 +135163,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-24"
@@ -135825,11 +135752,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-25"
   },
@@ -136038,12 +135963,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-25"
   },
@@ -136403,11 +136325,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-26"
   },
@@ -136497,11 +136417,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-26"
   },
@@ -136619,13 +136537,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-26"
   },
@@ -136639,8 +136553,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-26"
@@ -137070,11 +136984,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-27"
   },
@@ -137088,13 +137000,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-27"
   },
@@ -137162,11 +137070,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-27"
   },
@@ -137693,11 +137599,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-28"
   },
@@ -137711,11 +137615,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-28"
   },
@@ -137745,8 +137647,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-28"
@@ -137939,11 +137841,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "noul"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-28"
   },
@@ -138103,8 +138003,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-28"
@@ -138512,12 +138412,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-29"
   },
@@ -138567,8 +138464,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-29"
@@ -138625,6 +138522,506 @@
     "choice",
     "noul",
     "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "voice-browser (mahdidaemon)",
+   "url": "https://github.com/mahdidaemon/voice-browser",
+   "desc": "Chromium side panel that runs spoken or typed commands in your own browser: your engine plans, Jev acts, without chrome.debugger or a remote-debugging port *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "mahdidaemon/voice-browser",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "dsh-subagent-custom",
+   "url": "https://github.com/xingzhen199186/dsh-subagent-custom",
+   "desc": "DeepSeek Harness \u5b50\u4ee3\u7406\u6a21\u578b\u7ba1\u63a7\u4e0e Jev \u667a\u80fd\u5206\u6d41\u63d2\u4ef6\uff08\u5408\u5e76\u81ea vitas/dsh-jev-subagent-dispatch \u4e0e ringoage/dsh-subagent-model-picker\uff09 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "xingzhen199186/dsh-subagent-custom",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "SAJev-GraphRAG",
+   "url": "https://github.com/BoldHu/SAJev-GraphRAG",
+   "desc": "SA-Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "BoldHu/SAJev-GraphRAG",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jev-claude-router (Daltonganger)",
+   "url": "https://github.com/Daltonganger/jev-claude-router",
+   "desc": "Model router for Claude Code using Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Daltonganger/jev-claude-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "JEV-DOESNT-WORK-as-a-faster-search-for-natural-language",
+   "url": "https://github.com/DoviFeldman/JEV-DOESNT-WORK-as-a-faster-search-for-natural-language",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "DoviFeldman/JEV-DOESNT-WORK-as-a-faster-search-for-natural-language",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "gemini-decision-agent",
+   "url": "https://github.com/GiangDA881/gemini-decision-agent",
+   "desc": "Pure gemini-decision-2 Visual Desktop Agent, Warm Daemon, MCP Server & Voice HUD v7 \u2014 requires only a Gemini API key (0% Jev, 0 VRAM, 0 output tokens) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "GiangDA881/gemini-decision-agent",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "bomberman-x-jev",
+   "url": "https://github.com/JunLeonCha/bomberman-x-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "JunLeonCha/bomberman-x-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jevturn-lab",
+   "url": "https://github.com/LyLyTM/jevturn-lab",
+   "desc": "Exact toy models around Jev-Interaction turn-taking headlines (arXiv:2612.40556) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "LyLyTM/jevturn-lab",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "beat-jev",
+   "url": "https://github.com/StealthTensor/beat-jev",
+   "desc": "A 7.4M-weight chess model trained from zero overnight on a laptop. It beat Jev, an AI that only picks from a list, 12 games to 0 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "StealthTensor/beat-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "awesome-jev",
+   "url": "https://github.com/adityaaditya31198-sudo/awesome-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "adityaaditya31198-sudo/awesome-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "laya-strix",
+   "url": "https://github.com/alytaphoenix/laya-strix",
+   "desc": "Laya decision inference on the AMD XDNA2 NPU (Strix Halo), served over the Jev /v1/systemone protocol *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "alytaphoenix/laya-strix",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jev-lab",
+   "url": "https://github.com/arauf037/jev-lab",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "arauf037/jev-lab",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jev-bridge (delirious-yan)",
+   "url": "https://github.com/delirious-yan/jev-bridge",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "delirious-yan/jev-bridge",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "grill-by-jev",
+   "url": "https://github.com/imal1/grill-by-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "imal1/grill-by-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "decision-models-showdown",
+   "url": "https://github.com/ivipinmishra/decision-models-showdown",
+   "desc": "OpenAI Decisions vs TypeSafe Jev, side by side: two demo apps where decision models answer typed questions and plain code makes the call *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ivipinmishra/decision-models-showdown",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jev-format-study",
+   "url": "https://github.com/kofoworola/jev-format-study",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "kofoworola/jev-format-study",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "token-saver",
+   "url": "https://github.com/minBuild/token-saver",
+   "desc": "Compare estimated and measured savings when routing prompts to cheaper Claude models *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "minBuild/token-saver",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jev-ranks",
+   "url": "https://github.com/mori-go5/jev-ranks",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "mori-go5/jev-ranks",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "dsh-jev-suite",
+   "url": "https://github.com/qingsongcui/dsh-jev-suite",
+   "desc": "Zero-dependency Decisions API (Jev-style) plugin suite for DeepSeek Harness: dynamic reasoning effort, output spotlight trimming, guardrails, semantic_find & bilingual dashboard *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "qingsongcui/dsh-jev-suite",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "ant-signal",
+   "url": "https://github.com/reset980reset980/ant-signal",
+   "desc": "\uad6d\ub0b4\uc8fc\uc2dd \uad00\ucc30 \uc885\ubaa9\uacfc \uc2dc\uc7a5 \ubcc0\ud654\ub97c \ud55c \ud654\uba74\uc5d0 \ud45c\uc2dc\ud558\ub294 \ub85c\uceec \ub3c4\uad6c\uc785\ub2c8\ub2e4. \uae30\ubcf8 \uae30\ub2a5\uc740 \ud0a4 \uc5c6\uc774 \uc791\ub3d9\ud558\uace0 JEV \ube0c\ub9ac\ud551\uc744 \uc120\ud0dd\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "reset980reset980/ant-signal",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "test-triage",
+   "url": "https://github.com/stevenleon30/test-triage",
+   "desc": "Playwright failed-test triage bot. Jev (TypeSafe AI) sorts each failure into real bug, flaky, test issue, or environment, with a confidence score. Low confidence goes to a human. Posts results as a PR comment *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "stevenleon30/test-triage",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "ai-room-meeting-for-antigravity",
+   "url": "https://github.com/sunjongos/ai-room-meeting-for-antigravity",
+   "desc": "AI Room Meeting (/ai-room-meeting) for Antigravity: LUCA orchestrates Claude Code CLI, Codex CLI & Aside Browser under JEV x Gemini Decision 2 governance with Live War-Room & HTML/PDF Executive Reports *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sunjongos/ai-room-meeting-for-antigravity",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "tic-tac-toe-with-jev",
+   "url": "https://github.com/surajkushvaha/tic-tac-toe-with-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "surajkushvaha/tic-tac-toe-with-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jev-ai-emails-flow",
+   "url": "https://github.com/tarunchandel/jev-ai-emails-flow",
+   "desc": "AI-powered email flow automation *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "tarunchandel/jev-ai-emails-flow",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "doc",
+   "url": "https://github.com/turinglabsorg/doc",
+   "desc": "Doc, Scott's sidekick: Jev (TypeSafe) wired into every coding agent (Claude Code, Codex, Grok, Hermes) \u2014 checks comments before they're published, keeps effort estimates and secret requests out of replies, points each turn at the right skill, and routes easy work to a cheaper model *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "turinglabsorg/doc",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jev-langchain-examples",
+   "url": "https://github.com/vishaljain987/jev-langchain-examples",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "vishaljain987/jev-langchain-examples",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jev-train-agent",
+   "url": "https://github.com/ysp8121021/jev-train-agent",
+   "desc": "\u68c0\u67e5\u5927\u6a21\u578b\u9884\u8bad\u7ec3\u7684\u5404\u79cd\u6bdb\u75c5 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ysp8121021/jev-train-agent",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "maibot-content-guard",
+   "url": "https://github.com/yuweitk/maibot-content-guard",
+   "desc": "MaiBot \u5185\u5bb9\u5b89\u5168\u5ba1\u6838\u63d2\u4ef6\uff1a\u5165\u7ad9/\u8f93\u51fa/\u51fa\u7ad9\u4e09\u5c42\u5ba1\u6838\uff0c\u8bcd\u5e93+\u6b63\u5219\u5206\u5c42\u8fc7\u6ee4\uff0c\u63d2\u4ef6\u81ea\u5e26 System One \u51b3\u7b56\u6a21\u578b\uff0c\u6297\u7ed5\u8fc7\u5f52\u4e00\u5316\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "yuweitk/maibot-content-guard",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul"
    ],
    "extra_links": [],
    "discovered": "2026-12-29"
