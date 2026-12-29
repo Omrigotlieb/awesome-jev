@@ -7933,12 +7933,9 @@
     "Heman10x-NGU_awesome-jev",
     "hellogumbo_awesome-jev"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": []
   },
   {
@@ -25243,7 +25240,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "mentions",
    "primitives": [
     "choice",
     "noul",
@@ -25280,13 +25277,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-09-26"
   },
@@ -88915,8 +88908,12 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "none",
-   "primitives": [],
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-11-10"
   },
@@ -93948,7 +93945,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "none",
    "primitives": [
     "choice"
    ],
@@ -95831,7 +95828,9 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice"
+    "choice",
+    "noul",
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-11-14"
@@ -100246,7 +100245,7 @@
    "discovered": "2026-11-18"
   },
   {
-   "name": "typesafe-sdk-go",
+   "name": "typesafe-sdk-go (LMol-4)",
    "url": "https://github.com/LMol-4/typesafe-sdk-go",
    "desc": "Go SDK for TypeSafe AI, ported from the official JavaScript SDK *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -107462,12 +107461,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-25"
   },
@@ -130281,7 +130277,9 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice"
+    "choice",
+    "noul",
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-12-18"
@@ -133941,9 +133939,9 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "strong",
    "primitives": [
-    "choice",
+    "noul",
     "score"
    ],
    "extra_links": [],
@@ -137932,7 +137930,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice"
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-12-28"
@@ -137983,13 +137981,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-28"
   },
@@ -139023,6 +139017,286 @@
    "primitives": [
     "noul"
    ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "fact-checking-system-one",
+   "url": "https://github.com/lucasfrag/fact-checking-system-one",
+   "desc": "This repository contains the code to reproduce the work \"Thinking Fast About Claims: System One Models versus Small LLMs for Zero-Shot Fact-Checking Verdicts\" *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "lucasfrag/fact-checking-system-one",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jev-metrics-d",
+   "url": "https://github.com/Jennifer249/jev-metrics-d",
+   "desc": "D helpers for Brier score calibration and LLM token cost estimation *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Jennifer249/jev-metrics-d",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jev-metrics-go",
+   "url": "https://github.com/Jennifer249/jev-metrics-go",
+   "desc": "Lightweight Go classifier calibration and LLM token cost estimation helpers *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Jennifer249/jev-metrics-go",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "zeroday",
+   "url": "https://github.com/M4TTH3/zeroday",
+   "desc": "A static analysis tool with Jev & Agentic filtering. Use AI to build programmatic rules in Rust tuned for your codebase *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "M4TTH3/zeroday",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jev-quant-lab",
+   "url": "https://github.com/Nchodiaz/jev-quant-lab",
+   "desc": "Point-in-time data engineering and quantitative analytics lab: DuckDB, Polars, data quality, temporal validation and automated tests *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Nchodiaz/jev-quant-lab",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jev-plays-pokemon",
+   "url": "https://github.com/R055LE/jev-plays-pokemon",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "R055LE/jev-plays-pokemon",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "typesafe-sdk-go (RadixILS-Dev)",
+   "url": "https://github.com/RadixILS-Dev/typesafe-sdk-go",
+   "desc": "A typesafe.ai client written in golang *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "RadixILS-Dev/typesafe-sdk-go",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jevdevice",
+   "url": "https://github.com/Xopher00/jevdevice",
+   "desc": "MCP server that lets an LLM agent control a real Android phone, using TypeSafe's Jev to pick real, runtime-discovered targets instead of hardcoded automation *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Xopher00/jevdevice",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "gemini-decision2-goland-evaluator",
+   "url": "https://github.com/bazarum/gemini-decision2-goland-evaluator",
+   "desc": "Go CLI that evaluates and compares decision models (Gemini Decision 2, Jev and Nimble) on your own dataset, with fallback between models *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "bazarum/gemini-decision2-goland-evaluator",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jev-oneline",
+   "url": "https://github.com/cmtonkinson/jev-oneline",
+   "desc": "Single-row replacement for optim-jev's Claude Code dashboard *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "cmtonkinson/jev-oneline",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "datadigger",
+   "url": "https://github.com/herringblake/datadigger",
+   "desc": "Data classification tool using local AI model servers (LLM + System One embeddings) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "herringblake/datadigger",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "system-one-tool-search",
+   "url": "https://github.com/matteo8p/system-one-tool-search",
+   "desc": "Evaluating the effectiveness of System One models in tool search for agents *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "matteo8p/system-one-tool-search",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "omarchy-omacom-news",
+   "url": "https://github.com/ozdil/omarchy-omacom-news",
+   "desc": "Official Omarchy news dispatches, distro releases, category filters, and in-app ReaderModal with Jev AI summary *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ozdil/omarchy-omacom-news",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "jevrag-gate",
+   "url": "https://github.com/shakeel143/jevrag-gate",
+   "desc": "Interactive RAG evaluation platform for document retrieval, LLM response grounding, hallucination detection and structured decision-based AI guardrails powered by Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "shakeel143/jevrag-gate",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "nemu-llm-monid-jev",
+   "url": "https://github.com/synrdev/nemu-llm-monid-jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "synrdev/nemu-llm-monid-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-29"
+  },
+  {
+   "name": "resume-match",
+   "url": "https://github.com/t0ster/resume-match",
+   "desc": "Experimental resume matching with Effect, Restate, and Jev. Exploring durable AI workflows, typed classifiers, and evidence-based job assessments in a TypeScript modular monolith *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "t0ster/resume-match",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-29"
   }
