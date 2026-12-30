@@ -20297,7 +20297,6 @@
    "evidence": "strong",
    "primitives": [
     "choice",
-    "noul",
     "score"
    ],
    "extra_links": [],
@@ -22397,6 +22396,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
+    "boolean",
     "score"
    ],
    "extra_links": [],
@@ -25277,9 +25277,13 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-09-26"
   },
@@ -41039,9 +41043,7 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [
-    "score"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-07"
   },
@@ -60772,10 +60774,8 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "none",
-   "primitives": [
-    "choice"
-   ],
+   "evidence": "mentions",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-21"
   },
@@ -62512,12 +62512,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "none",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-22"
   },
@@ -80058,6 +80055,7 @@
    "evidence": "strong",
    "primitives": [
     "boolean",
+    "choice",
     "noul",
     "score"
    ],
@@ -81941,8 +81939,6 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "boolean",
-    "choice",
     "score"
    ],
    "extra_links": [],
@@ -87703,7 +87699,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-11-09"
   },
@@ -99407,14 +99405,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "boolean",
-    "choice",
-    "noul",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-17"
   },
@@ -100151,7 +100144,7 @@
    "discovered": "2026-11-18"
   },
   {
-   "name": "jev-play-games",
+   "name": "jev-play-games (Ege-BULUT)",
    "url": "https://github.com/Ege-BULUT/jev-play-games",
    "desc": "Watch TypeSafe's Jev model play browser games live, with the odds of every move on screen *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -107461,9 +107454,12 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-11-25"
   },
@@ -115476,7 +115472,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-02"
   },
@@ -116059,12 +116057,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "boolean",
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-03"
   },
@@ -128226,12 +128221,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-16"
   },
@@ -136758,7 +136750,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "none",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-26"
@@ -137437,7 +137429,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "mentions",
    "primitives": [
     "score"
    ],
@@ -137769,8 +137761,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
+   "link_status": "ok",
+   "evidence": "mentions",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-28"
@@ -139229,7 +139221,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "none",
+   "evidence": "mentions",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-29"
@@ -139299,10 +139291,351 @@
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-29"
+  },
+  {
+   "name": "decision-vision-bench",
+   "url": "https://github.com/ai-ecoverse/decision-vision-bench",
+   "desc": "Kev, cua-s1 and Jev-Omni on one mixed image decision set, in the browser on WebGPU *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ai-ecoverse/decision-vision-bench",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "EQReply",
+   "url": "https://github.com/li20240713/EQReply",
+   "desc": "\u9ad8\u60c5\u5546\u56de\u590d \u00b7 Windows \u5fae\u4fe1\u804a\u5929\u52a9\u624b\uff0c\u57fa\u4e8e jev-chat-windows \u4e8c\u6b21\u5f00\u53d1 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "li20240713/EQReply",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "blood-fall",
+   "url": "https://github.com/rchasman/blood-fall",
+   "desc": "Voice-first macOS desktop agent in 100% pure Blood 0.0.27. 53.3% Pass@1 (3-run mean) on Realtime-Bench 1.5. Signed 15 MB app, local Metal voice + async Jev autorouter *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "rchasman/blood-fall",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "askmydocs",
+   "url": "https://github.com/Mduduzi-Ndlovu1/askmydocs",
+   "desc": "Grounded RAG assistant with citations, guardrails, jev (TypeSafe System One) router, enterprise controls, 166 tests, 62-check enterprise E2E and an evaluation harness. Powers the 'Ask my portfolio' widget at mduduzi-ndlovu1.github.io *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Mduduzi-Ndlovu1/askmydocs",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "jev-csv",
+   "url": "https://github.com/Tanishqgoyal409/jev-csv",
+   "desc": "Ask Jev questions about every row of a CSV, with adjustable concurrency and resumable runs *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Tanishqgoyal409/jev-csv",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "dsh-memory-jev",
+   "url": "https://github.com/Towzai/dsh-memory-jev",
+   "desc": "Local-first cross-session memory plugin for DeepSeek Harness: BM25F + optional local Ollama embeddings, no cloud dependency (formerly Jev-gated) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Towzai/dsh-memory-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "langgraph-jev-agent-gate",
+   "url": "https://github.com/abbasali123/langgraph-jev-agent-gate",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "abbasali123/langgraph-jev-agent-gate",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "mantrap",
+   "url": "https://github.com/cagataycode/mantrap",
+   "desc": "malware scanner and guard for AI coding agents, powered by Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "cagataycode/mantrap",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "ferrite",
+   "url": "https://github.com/dioxuspress/ferrite",
+   "desc": "Zero-unwrap() pure-Rust dual-engine (Candle 0.11 + Burn 0.22.1 Flex + Tokio) LLM quantization & multi-tenant inference engine: GGUF Q4_K/Q8_0, AWQ SafeTensors, online FWHT W4A4, INT8 KV, lossless speculative decoding & Platt Jev guardrails *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "dioxuspress/ferrite",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "kinesis",
+   "url": "https://github.com/dioxuspress/kinesis",
+   "desc": "Zero-unwrap Pure-Rust dual-engine (Candle 0.11 + Burn 0.22.1 Flex) 5D spatiotemporal video generation and Tokio bounded-backpressure Jev director engine *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "dioxuspress/kinesis",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "tessera",
+   "url": "https://github.com/dioxuspress/tessera",
+   "desc": "Zero-unwrap() pure-Rust dual-engine (Candle 0.11 + Burn 0.22.1 Flex + Tokio) Block-Diffusion, Gated DeltaNet & BlockCoreset Sparse MoE inference engine: 2Lx2L staircase mask, LowConfidence unmasking, Delta=64 CoW pool & Jev self-healing *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "dioxuspress/tessera",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "codex-jev-advisor",
+   "url": "https://github.com/garrettsiegel/codex-jev-advisor",
+   "desc": "Quiet model and reasoning effort suggestions for each Codex message. You decide when to switch *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "garrettsiegel/codex-jev-advisor",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "swaraga",
+   "url": "https://github.com/hemanth/swaraga",
+   "desc": "Classify Hindustani and Carnatic ragas from human vocal audio using 12-swarasthana pitch telemetry and TypeSafe System One (Jev) or local OpenJev WASM *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "hemanth/swaraga",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "jev-deepseek-applicant-ranking",
+   "url": "https://github.com/jessieangelicauni/jev-deepseek-applicant-ranking",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jessieangelicauni/jev-deepseek-applicant-ranking",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "jevplay.games (jevplay-games)",
+   "url": "https://github.com/jevplay-games/jevplay.games",
+   "desc": "Jevplay.games: play nine browser games against Jev from one launcher, each linking to its own jevplay.games subdomain *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "jevplay-games/jevplay.games",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "offensive-name-filter",
+   "url": "https://github.com/josefaidt/offensive-name-filter",
+   "desc": "Use Jev to determine whether a user-provided \"name\" is considered offensive *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "josefaidt/offensive-name-filter",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "pi-roam-triage",
+   "url": "https://github.com/seed-swap/pi-roam-triage",
+   "desc": "Classifies every finished turn with Jev 1.16 and DeepSeek V4.1 Flash side by side, tie-breaks disagreements with GLM-5.3, and escalates unknowns to human eyes *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "seed-swap/pi-roam-triage",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "typesafe_jev_poc",
+   "url": "https://github.com/sureshmanem/typesafe_jev_poc",
+   "desc": "Proof of concept: insurance claim (FNOL) triage with TypeSafe AI's Jev System One model, confidence-gated routing in plain Python, and Claude-drafted adjuster briefings *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sureshmanem/typesafe_jev_poc",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "SillyTavern-NGB-Jev",
+   "url": "https://github.com/xiaoxiaoyu589-dev/SillyTavern-NGB-Jev",
+   "desc": "SillyTavern extension for Non-Godmodding Boundary detection with Jev (TypeSafe System One Decisions API): authorization-corrected EAV/IPB/PSI/DS scoring, nudge & auto-reroll, experiment logging. MIT *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "xiaoxiaoyu589-dev/SillyTavern-NGB-Jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
   }
  ],
  "meta": {
-  "audited": "2026-12-29",
+  "audited": "2026-12-30",
   "source_lists": 9,
   "source_list_urls": [
    "[yibie/awesome-jev](https://github.com/yibie/awesome-jev)",
@@ -139317,6 +139650,6 @@
    "[madewithjev.com](https://madewithjev.com) (community directory, cross-referenced)"
   ],
   "method": "Entries merged from the source lists above, deduplicated by normalised URL. Every GitHub repository README fetched directly from raw.githubusercontent.com to check link liveness and Jev evidence. Screenshots captured live in a real browser.",
-  "last_discovery": "2026-12-29"
+  "last_discovery": "2026-12-30"
  }
 }
