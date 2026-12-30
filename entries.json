@@ -32493,7 +32493,7 @@
    "discovered": "2026-10-01"
   },
   {
-   "name": "strands-decider",
+   "name": "strands-decider (strands-labs)",
    "url": "https://github.com/strands-labs/strands-decider",
    "desc": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -59202,7 +59202,7 @@
    "discovered": "2026-10-20"
   },
   {
-   "name": "SystemOne-Moderation",
+   "name": "SystemOne-Moderation (AliAkbariAlashti)",
    "url": "https://github.com/AliAkbariAlashti/SystemOne-Moderation",
    "desc": "jev based moderation service *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -63946,7 +63946,7 @@
    "discovered": "2026-10-23"
   },
   {
-   "name": "codex-router",
+   "name": "codex-router (alexei-led)",
    "url": "https://github.com/alexei-led/codex-router",
    "desc": "Codex CLI model router: picks the model and reasoning effort for each turn and shows it in Codex's footer *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -80625,7 +80625,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "strong",
    "primitives": [
     "choice",
     "noul",
@@ -90234,11 +90234,10 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "none",
    "primitives": [
-    "choice",
-    "noul",
-    "score"
+    "boolean",
+    "choice"
    ],
    "extra_links": [],
    "discovered": "2026-11-10"
@@ -97317,7 +97316,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "choice"
+   ],
    "extra_links": [],
    "discovered": "2026-11-15"
   },
@@ -99405,9 +99406,14 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-11-17"
   },
@@ -116149,7 +116155,8 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "choice"
+    "choice",
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-12-03"
@@ -133327,11 +133334,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-22"
   },
@@ -133399,7 +133404,8 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "noul"
+    "noul",
+    "score"
    ],
    "extra_links": [],
    "discovered": "2026-12-22"
@@ -136896,7 +136902,7 @@
    "discovered": "2026-12-27"
   },
   {
-   "name": "relay",
+   "name": "relay (anchorshell)",
    "url": "https://github.com/anchorshell/relay",
    "desc": "Fast. Flexible. Intuitive. Built for agents \u2014 and the people behind them. One API. 100+ LLM providers. System One Ready. Smarter routing, queue-first scheduling, limits & pacing, guardrails, cost tracking, and realtime visibility *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -137575,7 +137581,9 @@
    ],
    "link_status": "ok",
    "evidence": "mentions",
-   "primitives": [],
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-28"
   },
@@ -138973,8 +138981,11 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [],
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-29"
   },
@@ -139630,6 +139641,237 @@
     "noul",
     "score"
    ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "strands-decider (strands-agents)",
+   "url": "https://github.com/strands-agents/strands-decider",
+   "desc": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "strands-agents/strands-decider",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "parallel-constrained-decoding",
+   "url": "https://github.com/cgint/parallel-constrained-decoding",
+   "desc": "Evaluating Parallel Constrained Decoding, Jev, DSPy on classification tasks (black box) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "cgint/parallel-constrained-decoding",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "jev-battleship",
+   "url": "https://github.com/sah1l/jev-battleship",
+   "desc": "Battleship against Jev, a model that answers in probabilities instead of text. Web game plus a CLI arena that plays it against general-purpose LLMs on identical fleets *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sah1l/jev-battleship",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "vibes-machine",
+   "url": "https://github.com/Maurdekye/vibes-machine",
+   "desc": "Interactive Rust/egui explorer for mapping 1D and 2D TypeSafe System One (Jev) Noul probability surfaces with log scales, Voronoi-Gaussian smoothing, and Marching Squares isolines *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Maurdekye/vibes-machine",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "amazon_recsys",
+   "url": "https://github.com/Sepideh-Ahmadian/amazon_recsys",
+   "desc": "LLM review enrichment checked by a Jev judge for graph-based recommendation (All_Beauty) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Sepideh-Ahmadian/amazon_recsys",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "RestoreJev",
+   "url": "https://github.com/W2GenAI-Lab/RestoreJev",
+   "desc": "RestoreJev \u2014 Learning Agentic Image Restoration with System One Decisions *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "W2GenAI-Lab/RestoreJev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "codex-router (antoshatitov)",
+   "url": "https://github.com/antoshatitov/codex-router",
+   "desc": "\u042d\u043a\u0441\u043f\u0435\u0440\u0438\u043c\u0435\u043d\u0442\u0430\u043b\u044c\u043d\u044b\u0439 \u043c\u0430\u0440\u0448\u0440\u0443\u0442\u0438\u0437\u0430\u0442\u043e\u0440 \u0434\u043b\u044f Codex \u043d\u0430 macOS. \u0412\u044b\u0431\u0438\u0440\u0430\u0435\u0442 \u043b\u043e\u043a\u0430\u043b\u044c\u043d\u044b\u0439 \u043f\u0440\u043e\u0435\u043a\u0442, \u0447\u0430\u0442, \u043c\u043e\u0434\u0435\u043b\u044c \u0438 \u0443\u0440\u043e\u0432\u0435\u043d\u044c \u0440\u0430\u0441\u0441\u0443\u0436\u0434\u0435\u043d\u0438\u0439 \u043f\u043e \u0442\u0435\u043a\u0441\u0442\u0443 \u0437\u0430\u0434\u0430\u0447\u0438 \u0441 \u043f\u043e\u043c\u043e\u0449\u044c\u044e Jev \u0438 Codex App Server *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "antoshatitov/codex-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "system-one-moderation (kgonia)",
+   "url": "https://github.com/kgonia/system-one-moderation",
+   "desc": "Open-source self-hosted Discord moderation bot powered by System One (Jev) and optional OpenAI omni-moderation-latest *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "kgonia/system-one-moderation",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "hermes-opencode-jev",
+   "url": "https://github.com/krgauthi/hermes-opencode-jev",
+   "desc": "Explicit Jev (System One) decision tool for Hermes Agent, backed by OpenCode Go *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "krgauthi/hermes-opencode-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "jev-and-ai-sdk",
+   "url": "https://github.com/maivetrojanowskitubaxe20/jev-and-ai-sdk",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "maivetrojanowskitubaxe20/jev-and-ai-sdk",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "jeeves",
+   "url": "https://github.com/priyankark/jeeves",
+   "desc": "Open source desktop app for reusable AI workflows. Save the steps for writing, research, and browser tasks, then run them with new input *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "priyankark/jeeves",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "refund-recon-dual-process",
+   "url": "https://github.com/theostath/refund-recon-dual-process",
+   "desc": "Toy project: System 1 (Jev) and System 2 (OpenRouter) reconciling synthetic refunds, with DBOS and Langfuse *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "theostath/refund-recon-dual-process",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-30"
+  },
+  {
+   "name": "Relay (yxtzan)",
+   "url": "https://github.com/yxtzan/Relay",
+   "desc": "Relay \u00b7 \u57fa\u4e8e Jev \u5224\u65ad\u6a21\u578b\u7684\u591a\u7ea7\u8def\u7531\u7535\u5546\u5ba2\u670d Agent\uff0c\u652f\u6301\u8ba2\u5355\u67e5\u8be2\u3001\u552e\u540e\u529e\u7406\u4e0e\u4eba\u5de5\u63a5\u7ba1\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "yxtzan/Relay",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-30"
   }
