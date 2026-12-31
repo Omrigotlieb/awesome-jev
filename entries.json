@@ -17709,6 +17709,7 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
+    "boolean",
     "choice",
     "noul",
     "score"
@@ -39206,7 +39207,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "mentions",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-06"
@@ -41042,7 +41043,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "none",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-07"
@@ -76478,7 +76479,7 @@
    "discovered": "2026-11-01"
   },
   {
-   "name": "jev-judge",
+   "name": "jev-judge (Ridlo543)",
    "url": "https://github.com/Ridlo543/jev-judge",
    "desc": "Universal Model Context Protocol (MCP) server and CLI runner for TypeSafe Jev decision models. Calibrated evaluation for code reviews, acceptance gating, and agent guardrails across Claude Code, OMP, and Cursor *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -110474,8 +110475,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-11-28"
@@ -111785,8 +111786,9 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "mentions",
    "primitives": [
+    "choice",
     "score"
    ],
    "extra_links": [],
@@ -112461,8 +112463,9 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "mentions",
    "primitives": [
+    "choice",
     "score"
    ],
    "extra_links": [],
@@ -113595,8 +113598,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-01"
@@ -119239,7 +119242,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "none",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-06"
@@ -135132,7 +135135,7 @@
    "discovered": "2026-12-24"
   },
   {
-   "name": "jev-project",
+   "name": "jev-project (sahilsk91)",
    "url": "https://github.com/sahilsk91/jev-project",
    "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -136929,7 +136932,9 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-12-27"
   },
@@ -138501,7 +138506,7 @@
    "discovered": "2026-12-29"
   },
   {
-   "name": "Jev_Playground",
+   "name": "Jev_Playground (zero2infinity-dev)",
    "url": "https://github.com/zero2infinity-dev/Jev_Playground",
    "desc": "A minimal demo of System One models: Jev (TypeSafe, hosted API) and Laya (Convai Innovations, open weights, runs locally) *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -139596,9 +139601,10 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "strong",
    "primitives": [
     "choice",
+    "noul",
     "score"
    ],
    "extra_links": [],
@@ -139874,10 +139880,356 @@
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-30"
+  },
+  {
+   "name": "ironbee-gamer",
+   "url": "https://github.com/ironbee-ai/ironbee-gamer",
+   "desc": "Plays browser games live with a fast decision engine: Jev (hosted) or Laya (local). An LLM trains each game's profile from the games it plays, and Laya learns it *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ironbee-ai/ironbee-gamer",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "laya-micro",
+   "url": "https://github.com/gideonglago/laya-micro",
+   "desc": "Shrink Convai's Laya typed-decision model to run on single-board computers: BPE-merge-closed vocabulary pruning plus block-wise int8, evaluated on human-labelled robot commands with majority-class baselines *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gideonglago/laya-micro",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "qavo",
+   "url": "https://github.com/smaldd14/qavo",
+   "desc": "A QA agent that drives a real browser with Jev choices *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "smaldd14/qavo",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "jev-keitz",
+   "url": "https://github.com/EverAfterWeddingandEvents/jev-keitz",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "EverAfterWeddingandEvents/jev-keitz",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "job-finder",
+   "url": "https://github.com/GRIM4CE/job-finder",
+   "desc": "Reads job alerts from Gmail, filters and scores each posting with deterministic code, Jev and Claude, builds a tailored resume and tracks applications. Next.js, SQLite and a small worker, self-hosted for one user *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "GRIM4CE/job-finder",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "jev-project (Jenil-ranpura)",
+   "url": "https://github.com/Jenil-ranpura/jev-project",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Jenil-ranpura/jev-project",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "jev-judge (Juna1013)",
+   "url": "https://github.com/Juna1013/jev-judge",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Juna1013/jev-judge",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification",
+   "url": "https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification",
+   "desc": "Versioned reproduction materials for Selective Answer Replacement in Frozen Language Models. Latest paper and TeX source on arXiv:2612.48651 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "jev-guided-decoding",
+   "url": "https://github.com/OVRLab/jev-guided-decoding",
+   "desc": "Standalone SAR runner and study-source snapshots for Selective Answer Replacement in Frozen Language Models (arXiv:2612.48651) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "OVRLab/jev-guided-decoding",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "SlayTheSpire2-JEV",
+   "url": "https://github.com/OceanRama/SlayTheSpire2-JEV",
+   "desc": "Slay the Spire 2 AI agent | Local Qwen3.5-9B LLM post-training on one RTX 4090. A10 Ironclad double-boss clear on development seed D33, SpireNet S49 distillation, data and decision replay *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "OceanRama/SlayTheSpire2-JEV",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "intikhab49_open-jev-typed-decision-engine",
+   "url": "https://github.com/actions-marketplace-validations/intikhab49_open-jev-typed-decision-engine",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "actions-marketplace-validations/intikhab49_open-jev-typed-decision-engine",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "poke-platinum",
+   "url": "https://github.com/alektebel/poke-platinum",
+   "desc": "An AI that plays Pok\u00e9mon Platinum from text: Claude plans, Jev chooses, code walks. It never sees the screen *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "alektebel/poke-platinum",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "jev-mech-arena",
+   "url": "https://github.com/atx-xxb/jev-mech-arena",
+   "desc": "Jev \u673a\u7532\u7ade\u6280\u573a \u00b7 Unity \u5b9e\u65f6\u5bf9\u6218\u3001\u72ec\u7acb Python \u63a7\u5236\u5668\uff0c\u4ee5\u53ca Jev Lite \u4e0e\u8ddd\u79bb\u89c4\u5219\u7684\u62a4\u76fe\u51b3\u7b56\u5bf9\u7167\u5b9e\u9a8c\u3002 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "atx-xxb/jev-mech-arena",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "demo-jev",
+   "url": "https://github.com/darjihiren196-arch/demo-jev",
+   "desc": "DJ *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "darjihiren196-arch/demo-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "docmind",
+   "url": "https://github.com/dioxuspress/docmind",
+   "desc": "Pure-Rust 4-crate dual-engine (Candle 0.11 + Burn 0.22 Flex) fine-tuning production bridge, Ch01-Ch09 math verification kernels, zero-pickle SafeTensors pack, and Tokio calibrated Jev audit gateway *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "dioxuspress/docmind",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "Jev-Clipboard-Guard",
+   "url": "https://github.com/monkey-sking/Jev-Clipboard-Guard",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "monkey-sking/Jev-Clipboard-Guard",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "medgemma-Jev",
+   "url": "https://github.com/pauljeffrey/medgemma-Jev",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "pauljeffrey/medgemma-Jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "open-operator",
+   "url": "https://github.com/soumyacodes007/open-operator",
+   "desc": "Self-hosted Multiplayer Company Memory + Proactive AI Coworker platform (zero-embedding SQLite FTS5, Jev System-1 gates, Kanban + live SSE run drawer) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "soumyacodes007/open-operator",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "JEV",
+   "url": "https://github.com/thinhphan2313306/JEV",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "thinhphan2313306/JEV",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "jev-playground (wwwyo)",
+   "url": "https://github.com/wwwyo/jev-playground",
+   "desc": "Playground for TypeSafe AI's Jev: typed judgments (noul / choice / score) with probabilities *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "wwwyo/jev-playground",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-31"
   }
  ],
  "meta": {
-  "audited": "2026-12-30",
+  "audited": "2026-12-31",
   "source_lists": 9,
   "source_list_urls": [
    "[yibie/awesome-jev](https://github.com/yibie/awesome-jev)",
@@ -139892,6 +140244,6 @@
    "[madewithjev.com](https://madewithjev.com) (community directory, cross-referenced)"
   ],
   "method": "Entries merged from the source lists above, deduplicated by normalised URL. Every GitHub repository README fetched directly from raw.githubusercontent.com to check link liveness and Jev evidence. Screenshots captured live in a real browser.",
-  "last_discovery": "2026-12-30"
+  "last_discovery": "2026-12-31"
  }
 }
