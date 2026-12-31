@@ -17709,7 +17709,6 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "boolean",
     "choice",
     "noul",
     "score"
@@ -53265,11 +53264,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "mentions",
-   "primitives": [
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-15"
   },
@@ -79665,9 +79662,11 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "dead",
-   "evidence": "unchecked",
-   "primitives": [],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
    "extra_links": [],
    "discovered": "2026-11-03"
   },
@@ -119243,7 +119242,9 @@
    ],
    "link_status": "ok",
    "evidence": "none",
-   "primitives": [],
+   "primitives": [
+    "choice"
+   ],
    "extra_links": [],
    "discovered": "2026-12-06"
   },
@@ -126077,7 +126078,7 @@
    "discovered": "2026-12-14"
   },
   {
-   "name": "system-one",
+   "name": "system-one (tunsuy)",
    "url": "https://github.com/tunsuy/system-one",
    "desc": "System One \u2014 0.8B decision model for agent loops: tool selection, routing, calibrated candidate scoring (DI 0.3 index 21.27) *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -128753,7 +128754,10 @@
    ],
    "link_status": "ok",
    "evidence": "strong",
-   "primitives": [],
+   "primitives": [
+    "choice",
+    "noul"
+   ],
    "extra_links": [],
    "discovered": "2026-12-16"
   },
@@ -139354,7 +139358,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "strong",
+   "evidence": "mentions",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-30"
@@ -140217,6 +140221,153 @@
    "desc": "Playground for TypeSafe AI's Jev: typed judgments (noul / choice / score) with probabilities *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
    "repo": "wwwyo/jev-playground",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "rubberstamp",
+   "url": "https://github.com/sargunv/rubberstamp",
+   "desc": "Jev-powered code review automation as a GitHub App *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sargunv/rubberstamp",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "system-one (Hudger)",
+   "url": "https://github.com/Hudger/system-one",
+   "desc": "Call System One decision models (Jev, Liquid D1.3, compatible APIs) from Blood *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Hudger/system-one",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "jev-engineering-kit",
+   "url": "https://github.com/alphaonedev/jev-engineering-kit",
+   "desc": "Zero-dependency Apache-2.0 TypeSafe Jev (System One) engineering toolkit for AI coding agents: 11 high-ROI fast-path helpers, TOON codec, fail-closed security & empirical ROI *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "alphaonedev/jev-engineering-kit",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "Raku-WWW-TypeSafeAI",
+   "url": "https://github.com/antononcube/Raku-WWW-TypeSafeAI",
+   "desc": "Raku package that provides access to the models of TypeSafe AI (https://typesafe.ai) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "antononcube/Raku-WWW-TypeSafeAI",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "pi-bash-approval",
+   "url": "https://github.com/elvisdsz/pi-bash-approval",
+   "desc": "Classifier-backed approval for Pi\u2019s Bash tool, using local Laya or a compatible System One endpoint like Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "elvisdsz/pi-bash-approval",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "langgraph-bybit-testnet-jev",
+   "url": "https://github.com/quakeandy5-pixel/langgraph-bybit-testnet-jev",
+   "desc": "LangGraph + Bybit testnet trading agent prototype with Jev decision node and learning layer (testnet/paper only) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "quakeandy5-pixel/langgraph-bybit-testnet-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "openbrouter",
+   "url": "https://github.com/sambouli/openbrouter",
+   "desc": "Self-hosted multi-provider LLM router for request tiering and automatic model picking. Supports vision, text, jev, openAI and anthropic APIs *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "sambouli/openbrouter",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2026-12-31"
+  },
+  {
+   "name": "jagged",
+   "url": "https://github.com/zkousama/jagged",
+   "desc": "A pre-registered test of which parts of TypeSafe's advice for its Jev model change the answer *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "zkousama/jagged",
    "lists": 0,
    "sources": [
     "auto-discovery"
