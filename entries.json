@@ -6793,7 +6793,7 @@
    "extra_links": []
   },
   {
-   "name": "jev-ego",
+   "name": "jev-ego (romaluev)",
    "url": "https://github.com/romaluev/jev-ego",
    "desc": "TypeScript browser agent for ego lite: Jev Ultrafast indexed actions, TypeSafe Jev decisions, persistent observe/act CLI. No Chrome or Playwright",
    "category": "browser-computer-use",
@@ -64900,8 +64900,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-10-24"
@@ -120145,11 +120145,7 @@
    ],
    "link_status": "ok",
    "evidence": "none",
-   "primitives": [
-    "choice",
-    "noul",
-    "score"
-   ],
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-08"
   },
@@ -122626,8 +122622,8 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
+   "link_status": "dead",
+   "evidence": "unchecked",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-10"
@@ -123036,12 +123032,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "choice",
-    "score"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-10"
   },
@@ -139295,11 +139288,9 @@
    "sources": [
     "auto-discovery"
    ],
-   "link_status": "ok",
-   "evidence": "strong",
-   "primitives": [
-    "noul"
-   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-29"
   },
@@ -140741,6 +140732,184 @@
     "noul",
     "score"
    ],
+   "extra_links": [],
+   "discovered": "2027-01-01"
+  },
+  {
+   "name": "chamuy0",
+   "url": "https://github.com/tsu-ld/chamuy0",
+   "desc": "Feed slop classifier using Jev. LinkedIn only for now *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "tsu-ld/chamuy0",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-01"
+  },
+  {
+   "name": "MineNorns",
+   "url": "https://github.com/OedonLestrange42/MineNorns",
+   "desc": "This is a Jev based NPC management MOD for Minecraft. You can create, design, control your own NPC in your world with visual no-code dashboard. With Jev, you can design more flexible interaction *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "OedonLestrange42/MineNorns",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-01"
+  },
+  {
+   "name": "pig-jev",
+   "url": "https://github.com/Pi-in-Go/pig-jev",
+   "desc": "jev workspace & MCP Piglet for PiG *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Pi-in-Go/pig-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-01"
+  },
+  {
+   "name": "prewise-lead-automation",
+   "url": "https://github.com/anujjadhavdev/prewise-lead-automation",
+   "desc": "Event-driven agentic lead capture, qualification, scoring, and routing pipeline (FastAPI, Kafka/Redpanda, PostgreSQL, OpenRouter Jev + LLM, EmailJS) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "anujjadhavdev/prewise-lead-automation",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-01"
+  },
+  {
+   "name": "TraceScout",
+   "url": "https://github.com/bharatv258/TraceScout",
+   "desc": "AI-assisted 4G/5G/IMS/VoLTE PCAP analyzer with interactive call-flow ladders, synced Hex/Tree views, hybrid TShark checks, exact-match 3GPP RAG, privacy-sanitized AI review, and a local deterministic Jev verifier gate (<1 ms). Run locally, via hardened Docker, or on AWS EC2 with Caddy TLS 1.3 and built-in bot protection *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "bharatv258/TraceScout",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-01"
+  },
+  {
+   "name": "tern-x-bookmarks",
+   "url": "https://github.com/bisen/tern-x-bookmarks",
+   "desc": "A categorized X bookmarks inbox for Tern: fetch with xsh, classify by rules or a Jev-style decision model, route from a keyboard-driven list *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "bisen/tern-x-bookmarks",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-01"
+  },
+  {
+   "name": "jev-ego (hoshinoQAQ)",
+   "url": "https://github.com/hoshinoQAQ/jev-ego",
+   "desc": "TypeScript browser agent for ego lite: Jev Ultrafast indexed actions, TypeSafe Jev decisions, and a persistent observe/act stepper. No Chrome or Playwright *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "hoshinoQAQ/jev-ego",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-01"
+  },
+  {
+   "name": "proofguard_engine",
+   "url": "https://github.com/iliaskhattabi/proofguard_engine",
+   "desc": "Autonomous Neuro-Symbolic Vulnerability Scanner & Formal Verification Pipeline using AST/Jev Triage and Lean 4 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "iliaskhattabi/proofguard_engine",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-01"
+  },
+  {
+   "name": "mcp_jev",
+   "url": "https://github.com/pedroknigge/mcp_jev",
+   "desc": "Open MCP server to run TypeSafe Jev (System One) packs locally \u2014 Choice / Noul / Score for Cursor & agents *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "pedroknigge/mcp_jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "boolean",
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-01"
+  },
+  {
+   "name": "JEV-Loto-739",
+   "url": "https://github.com/quantum-srbija/JEV-Loto-739",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "quantum-srbija/JEV-Loto-739",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
    "extra_links": [],
    "discovered": "2027-01-01"
   }
