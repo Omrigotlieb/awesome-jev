@@ -15005,7 +15005,7 @@
    "extra_links": []
   },
   {
-   "name": "jev-recall",
+   "name": "jev-recall (samdotmak)",
    "url": "https://github.com/samdotmak/jev-recall",
    "desc": "Retrieve by relevance, not resemblance: filter an AI assistant's memories with TypeSafe's Jev",
    "category": "agent-decisions",
@@ -22176,7 +22176,6 @@
    "link_status": "ok",
    "evidence": "strong",
    "primitives": [
-    "boolean",
     "choice",
     "noul",
     "score"
@@ -92848,7 +92847,7 @@
    "discovered": "2026-11-12"
   },
   {
-   "name": "jev-town",
+   "name": "jev-town (khushi09-oss)",
    "url": "https://github.com/khushi09-oss/jev-town",
    "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -120342,7 +120341,7 @@
    "discovered": "2026-12-08"
   },
   {
-   "name": "MuseX",
+   "name": "MuseX (gogibeta)",
    "url": "https://github.com/gogibeta/MuseX",
    "desc": "MuseX \u2014 Privacy-hardened 100% BYOK AI Agent with Multi-Key Pool, Auto-Failover, InstaBox, JEV/DREX, Free Monid + DDG & Apify *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -129361,7 +129360,7 @@
    "discovered": "2026-12-17"
   },
   {
-   "name": "jev-fingerprint",
+   "name": "jev-fingerprint (EventumAI)",
    "url": "https://github.com/EventumAI/jev-fingerprint",
    "desc": "Jev describes, cosine decides: find the TypeSafe logo among 1,451 doodles from Jev answer fingerprints, without Jev making the decision *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -139241,7 +139240,7 @@
     "auto-discovery"
    ],
    "link_status": "ok",
-   "evidence": "mentions",
+   "evidence": "strong",
    "primitives": [],
    "extra_links": [],
    "discovered": "2026-12-29"
@@ -140198,7 +140197,7 @@
    "discovered": "2026-12-31"
   },
   {
-   "name": "JEV",
+   "name": "JEV (thinhphan2313306)",
    "url": "https://github.com/thinhphan2313306/JEV",
    "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
    "category": "unreviewed",
@@ -140912,10 +140911,591 @@
    "primitives": [],
    "extra_links": [],
    "discovered": "2027-01-01"
+  },
+  {
+   "name": "jevbot",
+   "url": "https://github.com/lyramakesmusic/jevbot",
+   "desc": "discord bot for jev that lets it talk *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "lyramakesmusic/jevbot",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-town (CeciliaW888)",
+   "url": "https://github.com/CeciliaW888/jev-town",
+   "desc": "A 3D town where 50 AI citizens each decide how to react to your broadcast, in parallel, in under a second - powered by TypeSafe's Jev decision model *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "CeciliaW888/jev-town",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-recall (gbesse)",
+   "url": "https://github.com/gbesse/jev-recall",
+   "desc": "Quarantine, audit and replay rejected AI decisions *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-recall",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-gate",
+   "url": "https://github.com/ruslanlap/jev-gate",
+   "desc": "Typed decision model judge for GitHub PRs \u2014 sub-second, ~$0.0001 per triage (TypeSafe Jev via OpenRouter) *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "ruslanlap/jev-gate",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-lint",
+   "url": "https://github.com/AustinDKB/jev-lint",
+   "desc": "Jev-powered linter: docstrings and comments give a why, never a what or how *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "AustinDKB/jev-lint",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "user-corpus",
+   "url": "https://github.com/CodeNomad42-0/user-corpus",
+   "desc": "\u7528\u6237\u63d0\u95ee\u8bed\u6599\u91c7\u96c6\u4e0e\u6e05\u6d17\uff1a\u591a\u6e90\u9002\u914d\u5668\u3001L0 \u89c4\u5219\u5c42\u3001JEV \u5224\u5b9a\u3001\u4f1a\u8bdd\u5355\u5143\u4e0e\u540c\u6e90\u8bb0\u5fc6\u56fe\u8c31\u3001MCP \u53cd\u601d\u4f19\u4f34\u63d2\u4ef6 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "CodeNomad42-0/user-corpus",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "dead",
+   "evidence": "unchecked",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-playground",
+   "url": "https://github.com/IlanKatzman/jev-playground",
+   "desc": "Playground harness for the model Jev by TypeSafe AI *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "IlanKatzman/jev-playground",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-ai",
+   "url": "https://github.com/JackZhong2017/jev-ai",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "JackZhong2017/jev-ai",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "JEV (JawadSher)",
+   "url": "https://github.com/JawadSher/JEV",
+   "desc": "The basic implementation of JEV with LLM *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "JawadSher/JEV",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "robby-voice-assistant",
+   "url": "https://github.com/LAION-AI/robby-voice-assistant",
+   "desc": "FastAPI voice assistant, browser demo, Humaneness Voice 1.8 input/output streaming, persistent speaker memory, active-speaker barge-in, and System-One JEV addressee decision server *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "LAION-AI/robby-voice-assistant",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "moral-switch",
+   "url": "https://github.com/Sugamdeol/moral-switch",
+   "desc": "The trolley problem, judged by Jev. Interactive moral lab on the Pollinations decisions API. Bring your own Pollen *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "Sugamdeol/moral-switch",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "MuseX (akasatwik)",
+   "url": "https://github.com/akasatwik/MuseX",
+   "desc": "MuseX \u2014 Privacy-hardened 100% BYOK AI Agent with Multi-Key Pool, Auto-Failover, InstaBox, JEV/DREX, Free Monid + DDG & Apify *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "akasatwik/MuseX",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-claude",
+   "url": "https://github.com/alienfacepalm/jev-claude",
+   "desc": "No description provided by the repository *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "alienfacepalm/jev-claude",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "minitest-impact",
+   "url": "https://github.com/bruno-costanzo/minitest-impact",
+   "desc": "Pick the Minitest tests a change is most likely to break, from a coverage map and, optionally, Jev *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "bruno-costanzo/minitest-impact",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "davinci-jev-review",
+   "url": "https://github.com/gbesse/davinci-jev-review",
+   "desc": "Exact-timecode typed Jev review for DaVinci Resolve *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/davinci-jev-review",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-aides-territoires-fit",
+   "url": "https://github.com/gbesse/jev-aides-territoires-fit",
+   "desc": "Classe des aides publiques selon leur ad\u00e9quation avec un projet territorial sourc\u00e9 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-aides-territoires-fit",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-avant-boamp",
+   "url": "https://github.com/gbesse/jev-avant-boamp",
+   "desc": "D\u00e9tecte dans les d\u00e9lib\u00e9rations locales des signaux d\u2019achat public avant la publication d\u2019un avis BOAMP *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-avant-boamp",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-bopi-watch",
+   "url": "https://github.com/gbesse/jev-bopi-watch",
+   "desc": "Priorise les d\u00e9p\u00f4ts de marques fran\u00e7aises potentiellement conflictuels apr\u00e8s filtrage par classe, territoire et statut *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-bopi-watch",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-cada-desk",
+   "url": "https://github.com/gbesse/jev-cada-desk",
+   "desc": "Pr\u00e9pare le triage des demandes de documents publics \u00e0 partir de pr\u00e9c\u00e9dents CADA sourc\u00e9s *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-cada-desk",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-dsn-norme-impact",
+   "url": "https://github.com/gbesse/jev-dsn-norme-impact",
+   "desc": "Relie les rubriques modifi\u00e9es \u00e0 un inventaire de r\u00e8gles et pr\u00e9pare des tests *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-dsn-norme-impact",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-fibre-readiness",
+   "url": "https://github.com/gbesse/jev-fibre-readiness",
+   "desc": "Qualifie la pr\u00e9paration d\u2019un local au raccordement fibre \u00e0 partir d\u2019\u00e9l\u00e9ments sourc\u00e9s *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-fibre-readiness",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-fingerprint (gbesse)",
+   "url": "https://github.com/gbesse/jev-fingerprint",
+   "desc": "Group errors by underlying cause after normalization and exact grouping, with representative comparisons *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-fingerprint",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "noul"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-france-services-router",
+   "url": "https://github.com/gbesse/jev-france-services-router",
+   "desc": "Oriente une demande administrative vers les partenaires et structures France Services pertinents *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-france-services-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-regwatch",
+   "url": "https://github.com/gbesse/jev-regwatch",
+   "desc": "Monitor official texts, relate changes to owned artifacts and preserve critical regulatory alerts *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-regwatch",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-rerank-server",
+   "url": "https://github.com/gbesse/jev-rerank-server",
+   "desc": "Drop-in rerank API served by Jev: speaks the Cohere, Jina and Voyage rerank protocols, so any RAG stack switches by changing a URL *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-rerank-server",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice",
+    "noul",
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-rne-material-change",
+   "url": "https://github.com/gbesse/jev-rne-material-change",
+   "desc": "Distingue les changements mat\u00e9riels des mises \u00e0 jour administratives dans un dossier d\u2019entreprise *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/jev-rne-material-change",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "otel-jev-log-signals",
+   "url": "https://github.com/gbesse/otel-jev-log-signals",
+   "desc": "Jev + OpenTelemetry : signaux de logs / log signals / se\u00f1ales de registros *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/otel-jev-log-signals",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "zulip-jev-router",
+   "url": "https://github.com/gbesse/zulip-jev-router",
+   "desc": "Routage Jev vers Zulip / Jev routing to Zulip / Enrutamiento Jev a Zulip *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gbesse/zulip-jev-router",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-browser",
+   "url": "https://github.com/gudangai2/jev-browser",
+   "desc": "Gudang.AI BYOK local edition of openqa-cn/jev-browser *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "gudangai2/jev-browser",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "prosper-jev",
+   "url": "https://github.com/joseluissaorin/prosper-jev",
+   "desc": "Recepcionista de voz con Jev (Sistema 1) y Gemini (Sistema 2) para el reto Prosper de HackSpain *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "joseluissaorin/prosper-jev",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "jev-credit-proxy-audit",
+   "url": "https://github.com/lensmith-ai/jev-credit-proxy-audit",
+   "desc": "Auditing proxy sensitivity in a decision model: a preregistered counterfactual study of Jev (typesafe/jev-1.13) on 1,000 synthetic credit applicants *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "lensmith-ai/jev-credit-proxy-audit",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "strong",
+   "primitives": [
+    "choice"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "wallet-echo",
+   "url": "https://github.com/tksarah/wallet-echo",
+   "desc": "Blockchain(Astar) + Jev + ChatGPT Images 2.5 *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "tksarah/wallet-echo",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "none",
+   "primitives": [],
+   "extra_links": [],
+   "discovered": "2027-01-02"
+  },
+  {
+   "name": "malay-english-decision-model",
+   "url": "https://github.com/zkchong/malay-english-decision-model",
+   "desc": "A Jev-style Malay vs. English decision model fine-tuned from Qwen3-0.6B with LoRA on Google Colab (T4 GPU) and quantized to 4-bit GGUF for fast offline CPU inference\u2014returning calibrated option probabilities and confidence scores in a single forward pass without text generation *(auto-discovered, description not yet written)*",
+   "category": "unreviewed",
+   "repo": "zkchong/malay-english-decision-model",
+   "lists": 0,
+   "sources": [
+    "auto-discovery"
+   ],
+   "link_status": "ok",
+   "evidence": "mentions",
+   "primitives": [
+    "score"
+   ],
+   "extra_links": [],
+   "discovered": "2027-01-02"
   }
  ],
  "meta": {
-  "audited": "2027-01-01",
+  "audited": "2027-01-02",
   "source_lists": 9,
   "source_list_urls": [
    "[yibie/awesome-jev](https://github.com/yibie/awesome-jev)",
@@ -140930,6 +141510,6 @@
    "[madewithjev.com](https://madewithjev.com) (community directory, cross-referenced)"
   ],
   "method": "Entries merged from the source lists above, deduplicated by normalised URL. Every GitHub repository README fetched directly from raw.githubusercontent.com to check link liveness and Jev evidence. Screenshots captured live in a real browser.",
-  "last_discovery": "2027-01-01"
+  "last_discovery": "2027-01-02"
  }
 }
